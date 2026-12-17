@@ -1,0 +1,155 @@
+StarCraft II   /   tandem   /   seconds from Freefall session start
+
+Messages show the text delivered on the wire, with the queue split into lines.
+A receipt confirms delivery. Silent reviews keep the current orders active.
+
+   9.02  Parent   set_plan · 8.41s review · receipt in 26 ms
+  [Planner] Directive: Play continuously to win using the visible game only. Follow the four-Barracks Marine rush brief, adapting to threats. Keep workers mining, production active and supply ahead. Regroup after failed pushes and target exposed expansions. No Pause, F4–F12, speed changes, scripts or APIs. Continue until match or session ends and report the visible result.
+    1. Select Command Center and train an SCV immediately. Keep training to 16 workers, reserving 100 minerals for Depot at 14 supply.
+    2. Build Depot on clear ground right of base. Start first Barracks at 23 cap and 150 minerals, then add up to four as funds allow.
+    3. Keep Marines training in every completed Barracks. Return idle builders to minerals and add Depots with six supply left.
+    4. Attack-move 16–20 Marines toward bottom right (134,676), reinforce every 25–30 seconds. Defend if attacked first.
+
+  13.63  Parent   wait_for_update · 3.00s review · no message
+  24.24  Parent   wait_for_update · 3.48s review · no message
+  35.07  Parent   update_queue · 4.21s review · receipt in 13 ms
+  [Planner] Directive: Play continuously to win using the visible game only. Follow the four-Barracks Marine rush brief, adapting to threats. Keep workers mining, production active and supply ahead. Regroup after failed pushes and target exposed expansions. No Pause, F4–F12, speed changes, scripts or APIs. Continue until match or session ends and report the visible result.
+    1. Stage an SCV below the Depot now. Start Barracks immediately at 23 cap and 150 minerals, then add a second with another worker.
+    2. Queue SCV 16 after first Barracks starts. Add third and fourth Barracks, Depot at 18 supply, and return idle builders to mining.
+    3. Train Marines continuously from completion. Attack-move 16–20 to (134,676) and reinforce every 25–30 seconds, defending if needed.
+
+  43.72  Parent   wait_for_update · 2.75s review · no message
+  54.09  Parent   wait_for_update · 3.01s review · no message
+  63.87  Parent   wait_for_update · 2.77s review · no message
+  74.27  Parent   wait_for_update · 3.06s review · no message
+  85.49  Parent   update_queue · 4.17s review · receipt in 22 ms
+  [Planner] Directive: Play continuously to win using the visible game only. Follow the four-Barracks Marine rush brief, adapting to threats. Keep workers mining, production active and supply ahead. Regroup after failed pushes and target exposed expansions. No Pause, F4–F12, speed changes, scripts or APIs. Continue until match or session ends and report the visible result.
+    1. Select a fresh mining SCV now and build fourth Barracks on open ground upper right of Depot. Current SCV is busy building third.
+    2. Check rightmost Barracks for completion around 1:40 and immediately train Marines from each as ready. Use free builders for Depot at 18 and mining.
+    3. Keep one Marine queued behind each training, add Depots six supply ahead. Attack-move 16–20 Marines to (134,676), reinforce every 25–30s.
+
+  94.33  Parent   wait_for_update · 2.99s review · no message
+ 104.26  Parent   wait_for_update · 2.90s review · no message
+ 114.65  Parent   wait_for_update · 3.19s review · no message
+ 125.62  Parent   update_queue · 4.04s review · receipt in 24 ms
+  [Planner] Directive: Play continuously to win using the visible game only. Follow the four-Barracks Marine rush brief, adapting to threats. Keep workers mining, production active and supply ahead. Regroup after failed pushes and target exposed expansions. No Pause, F4–F12, speed changes, scripts or APIs. Continue until match or session ends and report the visible result.
+    1. Train Marines now at newly finished lower-left Barracks (630,540), refill middle and right queues and send idle builders mining.
+    2. Start upper-right production on completion. Build next Depot at 24–25/31. Keep all four producing and Depots six supply ahead.
+    3. Check F2 count around 3:15. Attack-move 16–20 Marines to (134,676) and reinforce every 25–30 seconds.
+
+ 134.66  Parent   wait_for_update · 2.96s review · no message
+ 145.04  Parent   wait_for_update · 3.22s review · no message
+ 154.68  Parent   wait_for_update · 2.75s review · no message
+ 164.82  Parent   wait_for_update · 2.86s review · no message
+ 176.40  Parent   update_queue · 4.33s review · receipt in 25 ms
+  [Planner] Directive: Play continuously to win using the visible game only. Follow the four-Barracks Marine rush brief, adapting to threats. Keep workers mining, production active and supply ahead. Regroup after failed pushes and target exposed expansions. No Pause, F4–F12, speed changes, scripts or APIs. Continue until match or session ends and report the visible result.
+    1. Refill Marine queues now, prioritizing idle Barracks. Return idle SCVs to mining and start fourth Depot by 33/39.
+    2. Check F2 around 3:15 and launch at 16 Marines toward (134,676). Keep production running during march.
+    3. Reinforce every 25–30s, inspect front on arrival and pressure exposed expansion if main fortified.
+
+ 184.93  Parent   wait_for_update · 2.75s review · no message
+ 196.17  Parent   wait_for_update · 3.88s review · no message
+ 205.18  Skydive  [To Planner] 16 Marines attack-moving toward (134,676)
+ 205.42  Parent   wait_for_update · 3.01s review · no message
+ 210.66  Parent   wait_for_update · 3.20s review · no message
+ 222.32  Parent   update_queue · 4.74s review · receipt in 30 ms
+  [Planner] Directive: Play continuously to win using the visible game only. Follow the four-Barracks Marine rush brief, adapting to threats. Keep workers mining, production active and supply ahead. Regroup after failed pushes and target exposed expansions. No Pause, F4–F12, speed changes, scripts or APIs. Continue until match or session ends and report the visible result.
+    1. Train at selected idle Barracks now and spread minerals across other idle Barracks. Return finished Depot builder to mining.
+    2. Send home Marines to reinforce at 3:48 and check lead group on minimap for contact. Attack exposed workers and defenders.
+    3. Keep four Barracks producing and build next Depot at 41/47 if losses low. Reinforce every 25–30s while push works.
+
+ 230.86  Parent   wait_for_update · 3.26s review · no message
+ 235.69  Skydive  [To Planner] 16 Marines engaging defenders at enemy ramp; Depot started
+ 239.20  Parent   wait_for_update · 3.41s review · no message
+ 252.78  Parent   wait_for_update · 6.87s review · no message
+ 260.26  Parent   update_queue · 4.23s review · receipt in 31 ms
+  [Planner] Directive: Play continuously to win using the visible game only. Follow the four-Barracks Marine rush brief, adapting to threats. Keep workers mining, production active and supply ahead. Regroup after failed pushes and target exposed expansions. No Pause, F4–F12, speed changes, scripts or APIs. Continue until match or session ends and report the visible result.
+    1. Train Marine at selected idle Barracks now, then cycle all four and return idle builders to mining.
+    2. Consolidate scattered Marines near safe center (75,640). Check enemy ramp before committing more small groups.
+    3. Build to 25–30 Marines, hit exposed expansion or push together if defenders depleted. Maintain production and supply.
+
+ 267.90  Skydive  [To Planner] Enemy ramp defended; regrouping instead of reinforcing small groups
+ 269.04  Parent   wait_for_update · 2.89s review · no message
+ 274.32  Parent   wait_for_update · 3.12s review · no message
+ 284.46  Parent   wait_for_update · 3.14s review · no message
+ 296.92  Parent   wait_for_update · 5.48s review · no message
+ 307.51  Parent   update_queue · 5.96s review · receipt in 17 ms
+  [Planner] Directive: Play continuously to win using the visible game only. Follow the four-Barracks Marine rush brief, adapting to threats. Keep workers mining, production active and supply ahead. Regroup after failed pushes and target exposed expansions. No Pause, F4–F12, speed changes, scripts or APIs. Continue until match or session ends and report the visible result.
+    1. Return camera home and spend 105 minerals on Marines now. Rally all four Barracks to the gathering force west of enemy ramp.
+    2. Box full group once reinforcements arrive. Sweep south toward (60,688) for expansion, then push together with 25+ if clear.
+    3. Continue Marine production, add Depot by 49/55 and monitor front for siege fire.
+
+ 315.13  Parent   wait_for_update · 3.53s review · no message
+ 324.96  Parent   wait_for_update · 3.25s review · no message
+ 326.10  Skydive  [To Planner] Enemy ramp defended; withdrawing 19 Marines to regroup
+ 330.12  Parent   wait_for_update · 3.35s review · no message
+ 340.44  Parent   wait_for_update · 3.55s review · no message
+ 351.10  Parent   update_queue · 4.10s review · receipt in 26 ms
+  [Planner] Directive: Play continuously to win using the visible game only. Follow the four-Barracks Marine rush brief, adapting to threats. Keep workers mining, production active and supply ahead. Regroup after failed pushes and target exposed expansions. No Pause, F4–F12, speed changes, scripts or APIs. Continue until match or session ends and report the visible result.
+    1. Move selected 19 to meet reinforcements at (70,655) now. Bring home Marines there too and refill Barracks while they converge.
+    2. Box combined army of 25–30+ and attack-move past ramp toward (115,682) together. Watch defenders and pull back if facing siege fire.
+    3. Keep producing and reinforce successful push. Return Depot worker to minerals.
+
+ 357.99  Skydive  [To Planner] 21 Marines regrouped; reinforcements approaching
+ 361.11  Parent   wait_for_update · 4.00s review · no message
+ 363.46  Skydive  [To Planner] 25 Marines attack-moving toward enemy expansion
+ 365.45  Parent   wait_for_update · 3.27s review · no message
+ 370.62  Parent   wait_for_update · 3.37s review · no message
+ 371.26  Skydive  [To Planner] Defenders massed at ramp; withdrawing to regroup
+ 377.40  Parent   update_queue · 5.10s review · receipt in 29 ms
+  [Planner] Directive: Play continuously to win using the visible game only. Follow the four-Barracks Marine rush brief, adapting to threats. Keep workers mining, production active and supply ahead. Regroup after failed pushes and target exposed expansions. No Pause, F4–F12, speed changes, scripts or APIs. Continue until match or session ends and report the visible result.
+    1. Refill Barracks and add Depot by 57/63. Gather reinforcements and veterans together west of ramp outside enemy range.
+    2. Draw defenders onto open ground with a small Marine group, then attack-move the main force into pursuers. Avoid fighting from below the cliff.
+    3. After winning the field, push through toward (134,676) and reinforce. If they stay put, scout northeast minerals for expansion while massing 40+.
+
+ 385.72  Parent   wait_for_update · 3.40s review · no message
+ 398.21  Parent   wait_for_update · 5.78s review · no message
+ 407.34  Parent   update_queue · 4.79s review · receipt in 20 ms
+  [Planner] Directive: Play continuously to win using the visible game only. Follow the four-Barracks Marine rush brief, adapting to threats. Keep workers mining, production active and supply ahead. Regroup after failed pushes and target exposed expansions. No Pause, F4–F12, speed changes, scripts or APIs. Continue until match or session ends and report the visible result.
+    1. Spend 180 minerals immediately across idle Barracks, then center on (70,660) and box entire force including recent arrivals.
+    2. With ~40 Marines attack-move together through ramp to (117,684). Fight defenders first, advance toward mineral line if clear.
+    3. Check contact and reinforce from rally. Keep producing, retreat from heavy siege fire if present.
+
+ 411.76  Skydive  [To Planner] 38 Marines advancing together
+ 415.11  Parent   wait_for_update · 3.25s review · no message
+ 416.73  Skydive  [To Planner] Contact at ramp; defenders massed
+ 419.85  Parent   wait_for_update · 2.92s review · no message
+ 430.98  Parent   wait_for_update · 3.93s review · no message
+ 440.79  Parent   wait_for_update · 3.61s review · no message
+ 451.51  Parent   update_queue · 4.22s review · receipt in 29 ms
+  [Planner] Directive: Play continuously to win using the visible game only. Follow the four-Barracks Marine rush brief, adapting to threats. Keep workers mining, production active and supply ahead. Regroup after failed pushes and target exposed expansions. No Pause, F4–F12, speed changes, scripts or APIs. Continue until match or session ends and report the visible result.
+    1. Attack-move selected 22 through enemy production toward mineral line (145,683) now. Send rally group at (70,655) in behind them.
+    2. Refill four Barracks and send idle eastern Depot builder to mining. Keep reinforcing every 20s.
+    3. Check inside enemy base. Eliminate defenders, workers, production and both Orbitals, including western one at (95,674).
+
+ 458.70  Skydive  [To Planner] Western Orbital destroyed; Marines attacking second
+ 461.81  Parent   update_queue · 4.48s review · skipped because duplicate or stale
+ 466.66  Parent   update_queue · 4.28s review · receipt in 20 ms
+  [Planner] Directive: Play continuously to win using the visible game only. Follow the four-Barracks Marine rush brief, adapting to threats. Keep workers mining, production active and supply ahead. Regroup after failed pushes and target exposed expansions. No Pause, F4–F12, speed changes, scripts or APIs. Continue until match or session ends and report the visible result.
+    1. Send reinforcements west of ramp to attack-move the separate blue expansion at minimap (38,688). Check its mineral line.
+    2. Keep main army clearing SE Orbital, production, Depots and remaining structures. Watch for lift-offs.
+    3. Keep training Marines and sweep remaining blue locations until match ends.
+
+ 468.68  Skydive  [To Planner] Five Marines sent to western expansion; structure under construction
+ 471.87  Parent   wait_for_update · 3.11s review · no message
+ 473.79  Skydive  [To Planner] Southeast Orbital destroyed; clearing remaining structures
+ 477.54  Parent   wait_for_update · 3.72s review · no message
+ 487.66  Parent   wait_for_update · 3.72s review · no message
+ 497.94  Parent   update_queue · 3.97s review · receipt in 17 ms
+  [Planner] Directive: Play continuously to win using the visible game only. Follow the four-Barracks Marine rush brief, adapting to threats. Keep workers mining, production active and supply ahead. Regroup after failed pushes and target exposed expansions. No Pause, F4–F12, speed changes, scripts or APIs. Continue until match or session ends and report the visible result.
+    1. Check SE main at (134,675) now. Split nearby Marines to clear blue buildings along north, east and south edges including refineries.
+    2. Send free SW group to scout NE minerals for other bases, keep training Marines and pursue any lifted buildings.
+    3. Continue until visible result or session ends.
+
+ 507.63  Parent   wait_for_update · 3.54s review · no message
+ 517.68  Parent   wait_for_update · 3.47s review · no message
+ 528.59  Parent   update_queue · 4.35s review · receipt in 25 ms
+  [Planner] Directive: Play continuously to win using the visible game only. Follow the four-Barracks Marine rush brief, adapting to threats. Keep workers mining, production active and supply ahead. Regroup after failed pushes and target exposed expansions. No Pause, F4–F12, speed changes, scripts or APIs. Continue until match or session ends and report the visible result.
+    1. Center on remaining dark blue cluster along bottom edge (98,701). Attack-move nearby SE Marines there and clear those buildings.
+    2. Check for other revealed blue structures and pursue until match ends. Maintain supply and production while sweeping.
+
+ 537.65  Parent   wait_for_update · 3.31s review · no message
+ 538.82  Error    computer.ink: Unsupported ink tool: bg
+ 539.07  Skydive  [To Planner] Game screen went black after the last blue structure fell; result not visible
+ 539.07  Error    computer.ink: Unsupported ink tool: bg
+ 539.42  Skydive  [To Planner] Screen went black after the last blue structure fell; result not visible

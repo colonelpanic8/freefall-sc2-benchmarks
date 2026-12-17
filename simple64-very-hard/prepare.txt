@@ -1,0 +1,20 @@
+**One-base four-Barracks Marine rush**
+
+- **0:00** — Select Command Center, press S. Keep training SCVs until 16 workers. Skip gas and upgrades.
+- **14 supply, 100 minerals** — Select workers, B → S → click clear ground. Leave your exit open.
+- **23 supply cap, 150 minerals** — B → B → click ground. Add second and third Barracks whenever you accumulate another 150 minerals.
+- **18/23 supply** — Build another Depot. Add fourth Barracks when affordable. Start subsequent Depots whenever six supply remain.
+- **1:30 onward** — Select each completed Barracks and press A. Maintain one Marine training and one queued per Barracks. During waits, use F1 and right-click minerals to return idle builders. Check supply constantly.
+- **3:15–3:45** — Aim for 16–20 Marines. Press F2, A, then left-click the minimap diagonally opposite your green starting position. Keep producing Marines. Repeat attack-move every 25–30 seconds to reinforce.
+- **Under pressure** — Gather Marines near your ramp, attack-move against intruders, then counterattack.
+- **Failed push** — Retreat from siege fire. Regroup 25–30 Marines and attack the exposed expansion. Avoid repeatedly charging a fortified ramp.
+
+Timings are approximate. Prioritize uninterrupted production.
+
+**Sources**
+
+https://lotv.spawningtool.com/build/163961/
+
+https://lotv.spawningtool.com/build/65735/
+
+https://terrancraft.com/2013/11/05/tvt-banshee-into-stim-medivac-drop/

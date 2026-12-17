@@ -1,0 +1,11 @@
+.direnv/
+.worktrees/
+__pycache__/
+*.pyc
+.venv/
+*.log
+trace.jsonl
+ui.jsonl
+*.lock
+.envrc.local
+.envrc.override

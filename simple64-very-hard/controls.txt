@@ -1,0 +1,5 @@
+StarCraft II on Simple64. You control red Terran against a Very Hard Terran AI. Use only the visible game, mouse and keyboard. No scripts or game API. Leave speed, fog and Pause alone. Avoid F4–F12. Stop when the match or session ends.
+
+The top left shows resources, supply and available hotkeys. Selection is at the top right. Yellow text is a label. Left-click to select or drag to box-select. Right-click to move or gather. Press each hotkey separately. Use F1 for idle workers and F2 for the army without Fn.
+Command Center selected → S trains an SCV. SCV selected → B then S places a Supply Depot, B then B places a Barracks. Left-click clear ground to confirm placement. Barracks selected → A trains a Marine. Units selected → A then left-click to attack-move.
+The minimap is at bottom left. Green marks your starting area. Left-click the minimap to move the camera, right-click to send units. Confirm orders and targets on screen.
