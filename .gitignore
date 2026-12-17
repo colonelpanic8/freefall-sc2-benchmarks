@@ -6,6 +6,6 @@ __pycache__/
 *.log
 trace.jsonl
 ui.jsonl
-*.lock
+input.lock
 .envrc.local
 .envrc.override
