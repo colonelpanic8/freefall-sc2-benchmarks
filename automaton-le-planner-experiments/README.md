@@ -21,7 +21,7 @@ Charts: [experiments 1 and 2](charts/exp1_exp2_comparison.html), [experiment 4](
 
 - **Continuous beat Priorities.** Priorities mode gave Skydive a standing list to loop and mostly left it alone. Skydive still stopped, and stayed idle for half the match. The mode was not added to `freefall`. Its source is in the [patch](../patches/README.md).
 - **Experiment 1 does not show that frequent planning is better in itself.** Skydive's turn ends when it runs out of work, and little besides a new message restarts it. Every planner message was therefore also a wake-up call.
-- **Reminders fix long stalls.** After two quiet seconds, `freefall` resends a short routine without a model call. In v1 only 43 of 96 reminders restarted Skydive within 1.5 seconds, because it ignored messages that did not restate its directive. In v2 it was 93 of 95.
+- **Reminders fix long stalls.** They mainly suit games like this, so they stay in the [patch](../patches/README.md) and are not in `freefall`. After two quiet seconds, `freefall` resends a short routine without a model call. In v1 only 43 of 96 reminders restarted Skydive within 1.5 seconds, because it ignored messages that did not restate its directive. In v2 it was 93 of 95.
 - **Stronger play is unproven.** The final build led one match at the cutoff and was about even in the other. It issued fewer game orders in both. The parent also sent it about 20% fewer messages (58 vs 73 and 56 vs 72). That may be part of the reason, but it has not been tested.
 - **Reports were discarding good orders.** The old check treated "Depot foundation confirmed" and "under attack" as reasons to drop finished orders. Now only questions and blockers do.
 
@@ -47,5 +47,7 @@ RED_TIER=priority BLUE_TIER=priority SC2_MAX_MINUTES=15 \
 "$SC2_HOME/.venv/bin/python" ./scripts/analyze_tandem_h2h.py ./my-match
 python3 ./scripts/nudge_response.py my-match/*/trace.jsonl
 ```
+
+Priorities mode and reminders need a build from the [patch](../patches/README.md). Point `FREEFALL_REPO` at that checkout for the analysis, so its trace script counts reminders separately.
 
 Put `freefall-rtc` and `freefall-wayland` beside each `freefall` binary. The analysis needs the raw traces, which stay on the machine that ran the match.
