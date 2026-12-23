@@ -1,0 +1,26 @@
+StarCraft II 4.10 Simple64, Terran (red) vs Cheat Insane (level 10) Terran macro AI. You have only the game window, mouse and keyboard, at 1280x720. Play continuously. Do not press Pause, F4-F12, or change the game speed. Fog of war is on.
+The PySC2 human display lists AVAILABLE HOTKEYS top left and SELECTION top right. Yellow text is not clickable. Each hotkey letter is a separate keypress, followed by a left click on terrain to place buildings or target an attack. Check resource and food totals top left. Commands appear only when available.
+Left click your large red central Command Center, press S to train an SCV. Drag a small box around red workers among blue mineral crystals. Press B then S then left-click open ground for a Supply Depot. When supply cap reaches 23, select mining workers, press B then B then left-click clear ground for a Barracks. Keep building away from minerals. Left click finished Barracks and press A to train Marines. Right click minerals to send selected workers mining. F1 selects idle workers. F2 selects army. Use single function keys only, never hold Fn. If F2 is unavailable, drag a box around Marines. For attack-move press A then left-click the enemy on the minimap. Minimap is bottom left. Your starting position is green and the enemy is diagonally opposite. Left-click minimap to move camera, right-click to send units. Check Available Actions when in doubt.
+
+Pregame strategy brief (advisory, adjust to the screen):
+**Keep the no-gas Marine rush.** Build three Barracks at home, adding a fourth when affordable. Proxy rushes are stronger on paper but risk costly camera and placement errors at your input speed. Cheat Insane’s economic advantage makes prolonged macro unfavorable.
+
+**Opening**
+
+- **0:00** — Command Center → S. Train SCVs until 16 workers.
+- **13 supply, 100 minerals** — Worker → B → S → place Depot.
+- **23 cap, 150 minerals** — Worker → B → B → place Barracks.
+- Every subsequent 150 minerals, add another Barracks using a different worker.
+- **19/23 supply** — Second Depot. Thereafter build another whenever five supply remain.
+- **1:30–2:00** — Start Marines immediately. Click each finished Barracks → A repeatedly, keeping one or two queued.
+
+**Attack**
+
+- **2:45–3:15** — At 10–12 Marines, F2 → A → left-click diagonally opposite your green minimap position.
+- Keep producing throughout. Reinforce every 5–7 Marines. Target exposed workers and production.
+- During waits, check supply, queues and F1 idle workers. Right-click minerals.
+
+**Recovery**
+
+If attacked first, mass Marines behind buildings, pull four SCVs to absorb damage, then counterattack immediately. If entrenched Siege Tanks stop your advance, retreat and attack an exposed expansion instead.
+Play StarCraft II as Terran to win the skirmish. Use the opening brief to develop an economy, train Marines, attack and reinforce. Adapt if attacked first. React to the live screen. Continue until the match or session ends. Use only the visible window, mouse and keyboard. No game API or external input scripts.

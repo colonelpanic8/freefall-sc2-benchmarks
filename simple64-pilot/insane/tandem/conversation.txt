@@ -1,0 +1,114 @@
+StarCraft II   /   tandem   /   seconds from Freefall session start
+
+Messages show the text delivered on the wire, with the queue split into lines.
+A receipt confirms delivery. Silent reviews keep the current orders active.
+
+   9.37  Parent   set_plan · 8.79s review · receipt in 16 ms
+  [Planner] Directive: Play continuously to win until the match or session ends. Use only visible game controls, no Pause, F4–F12 or speed changes. Rush Marines without gas. Keep workers mining, Barracks producing and supply ahead by five. Add a fourth Barracks when affordable. If attacked, defend behind buildings with Marines and four SCVs, then counterattack. Bypass entrenched tanks for exposed expansions. Report the result or any blocker.
+    1. Select Command Center and press S now. At 100 minerals build a Supply Depot on clear ground right of base.
+    2. Keep training SCVs to 16. At 23 cap and 150 minerals start first Barracks, then two more with different workers as funds permit.
+    3. Train Marines from every finished Barracks. Start second Depot by 19/23 and return idle builders to minerals.
+    4. Attack-move 10–12 Marines to bottom right minimap (134,676), then reinforce every 5–7 while producing.
+
+  14.20  Parent   wait_for_update · 3.58s review · no message
+  23.78  Parent   wait_for_update · 3.04s review · no message
+  34.82  Parent   update_queue · 3.96s review · receipt in 35 ms
+  [Planner] Directive: Play continuously to win until the match or session ends. Use only visible game controls, no Pause, F4–F12 or speed changes. Rush Marines without gas. Keep workers mining, Barracks producing and supply ahead by five. Add a fourth Barracks when affordable. If attacked, defend behind buildings with Marines and four SCVs, then counterattack. Bypass entrenched tanks for exposed expansions. Report the result or any blocker.
+    1. Queue SCV 15 now if still missing. Select the Depot builder as it finishes and start Barracks below it at 150 minerals.
+    2. Train SCV 16, then use different workers for Barracks two and three each time 150 minerals accrue.
+    3. Queue Marines immediately on completion, add Depot at 18/23, return idle workers to mining.
+    4. Attack-move 10–12 Marines to minimap (134,676) and reinforce every 5–7.
+
+  44.85  Parent   wait_for_update · 3.87s review · no message
+  54.24  Parent   wait_for_update · 3.13s review · no message
+  64.95  Parent   wait_for_update · 3.72s review · no message
+  76.44  Parent   update_queue · 5.08s review · receipt in 29 ms
+  [Planner] Directive: Play continuously to win until the match or session ends. Use only visible game controls, no Pause, F4–F12 or speed changes. Rush Marines without gas. Keep workers mining, Barracks producing and supply ahead by five. Add a fourth Barracks when affordable. If attacked, defend behind buildings with Marines and four SCVs, then counterattack. Bypass entrenched tanks for exposed expansions. Report the result or any blocker.
+    1. Use selected SCV to build third Barracks now on clear ground around (710,610).
+    2. Check first Barracks (910,510) and start Marines as soon as A appears. Do likewise at (1090,460).
+    3. Use a finished builder for second Depot by 18/23, return others to minerals and keep training Marines.
+    4. Attack-move 10–12 Marines toward minimap (134,676), reinforcing every 5–7.
+
+  84.32  Parent   wait_for_update · 2.93s review · no message
+  94.46  Parent   wait_for_update · 2.97s review · no message
+ 104.56  Parent   wait_for_update · 3.04s review · no message
+ 117.35  Parent   update_queue · 5.80s review · receipt in 16 ms
+  [Planner] Directive: Play continuously to win until the match or session ends. Use only visible game controls, no Pause, F4–F12 or speed changes. Rush Marines without gas. Keep workers mining, Barracks producing and supply ahead by five. Add a fourth Barracks when affordable. If attacked, defend behind buildings with Marines and four SCVs, then counterattack. Bypass entrenched tanks for exposed expansions. Report the result or any blocker.
+    1. Spend 100 minerals topping up Marine queues at (910,500) and (1090,460) now.
+    2. Cycle all four Barracks as lower and upper right finish. Send idle builders mining and start another Depot at 25–26/31.
+    3. Check F2 count around 2:45. Attack-move 10–12 Marines to (134,676), keep producing and reinforce every 5–7.
+
+ 124.74  Parent   wait_for_update · 3.07s review · no message
+ 134.94  Parent   wait_for_update · 3.15s review · no message
+ 146.12  Parent   update_queue · 4.21s review · receipt in 19 ms
+  [Planner] Directive: Play continuously to win until the match or session ends. Use only visible game controls, no Pause, F4–F12 or speed changes. Rush Marines without gas. Keep workers mining, Barracks producing and supply ahead by five. Add a fourth Barracks when affordable. If attacked, defend behind buildings with Marines and four SCVs, then counterattack. Bypass entrenched tanks for exposed expansions. Report the result or any blocker.
+    1. Check lower and upper right Barracks now, queue Marines in each as available. Right Barracks already has two.
+    2. Use a worker for third Depot before supply exceeds 26/31. Keep all four producing.
+    3. F2 check around 2:45, attack-move 10–12 Marines to minimap (134,676), reinforce every 5–7.
+
+ 155.23  Parent   wait_for_update · 3.20s review · no message
+ 167.65  Parent   update_queue · 5.50s review · receipt in 26 ms
+  [Planner] Directive: Play continuously to win until the match or session ends. Use only visible game controls, no Pause, F4–F12 or speed changes. Rush Marines without gas. Keep workers mining, Barracks producing and supply ahead by five. Add a fourth Barracks when affordable. If attacked, defend behind buildings with Marines and four SCVs, then counterattack. Bypass entrenched tanks for exposed expansions. Report the result or any blocker.
+    1. Top up Marine production across Barracks now, prioritizing any empty queues. Third Depot already building.
+    2. Check F2 count and attack-move to (134,676) as soon as 10 Marines are ready.
+    3. While marching, resume production, add Depot by 34/39 and reinforce with 5–7 more Marines.
+
+ 177.13  Parent   wait_for_update · 4.86s review · no message
+ 186.10  Parent   wait_for_update · 3.71s review · no message
+ 195.79  Parent   wait_for_update · 3.29s review · no message
+ 205.81  Parent   wait_for_update · 3.28s review · no message
+ 216.86  Parent   update_queue · 4.21s review · receipt in 22 ms
+  [Planner] Directive: Play continuously to win until the match or session ends. Use only visible game controls, no Pause, F4–F12 or speed changes. Rush Marines without gas. Keep workers mining, Barracks producing and supply ahead by five. Add a fourth Barracks when affordable. If attacked, defend behind buildings with Marines and four SCVs, then counterattack. Bypass entrenched tanks for exposed expansions. Report the result or any blocker.
+    1. Regroup incoming Marines on safe ground near minimap (80,645). First wave lost most units at (95,680).
+    2. Keep four Barracks producing, return idle builders to minerals and mass 16–20 Marines before advancing together.
+    3. Check enemy approach for exposed workers or expansion. Avoid feeding small waves into the same defenses, defend home if blue pushes.
+
+ 226.12  Parent   wait_for_update · 3.35s review · no message
+ 236.13  Parent   wait_for_update · 3.23s review · no message
+ 246.11  Parent   wait_for_update · 3.11s review · no message
+ 256.38  Parent   wait_for_update · 3.25s review · no message
+ 266.28  Parent   wait_for_update · 3.03s review · no message
+ 277.50  Parent   update_queue · 4.13s review · receipt in 87 ms
+  [Planner] Directive: Play continuously to win until the match or session ends. Use only visible game controls, no Pause, F4–F12 or speed changes. Rush Marines without gas. Keep workers mining, Barracks producing and supply ahead by five. Add a fourth Barracks when affordable. If attacked, defend behind buildings with Marines and four SCVs, then counterattack. Bypass entrenched tanks for exposed expansions. Report the result or any blocker.
+    1. Use F2 to bring all Marines together at (65,618) now. Start a Depot at home with 100 minerals.
+    2. Advance the combined force by attack-move toward (80,655), checking for blue units and exposed expansion before pushing into defenses.
+    3. Keep four Barracks training and reinforce as a group. Fall back if outmatched.
+
+ 289.15  Parent   wait_for_update · 5.67s review · no message
+ 296.65  Parent   wait_for_update · 3.14s review · no message
+ 306.73  Parent   wait_for_update · 3.11s review · no message
+ 317.95  Parent   wait_for_update · 4.22s review · no message
+ 327.92  Parent   update_queue · 4.16s review · receipt in 363 ms
+  [Planner] Directive: Play continuously to win until the match or session ends. Use only visible game controls, no Pause, F4–F12 or speed changes. Rush Marines without gas. Keep workers mining, Barracks producing and supply ahead by five. Add a fourth Barracks when affordable. If attacked, defend behind buildings with Marines and four SCVs, then counterattack. Bypass entrenched tanks for exposed expansions. Report the result or any blocker.
+    1. Return camera home (47,584) now and spend minerals on Marines across all four Barracks.
+    2. Gather surviving Marines behind home buildings and rally new ones there to meet any counterattack. Return idle SCVs to minerals.
+    3. Build up 20+ Marines together, then counterattack the exposed blue expansion near (58,690) when defenders are cleared.
+
+ 336.94  Parent   wait_for_update · 3.16s review · no message
+ 347.21  Parent   wait_for_update · 3.31s review · no message
+ 357.34  Parent   wait_for_update · 3.32s review · no message
+ 367.44  Parent   wait_for_update · 3.31s review · no message
+ 378.40  Parent   update_queue · 4.20s review · receipt in 38 ms
+  [Planner] Directive: Play continuously to win until the match or session ends. Use only visible game controls, no Pause, F4–F12 or speed changes. Rush Marines without gas. Keep workers mining, Barracks producing and supply ahead by five. Add a fourth Barracks when affordable. If attacked, defend behind buildings with Marines and four SCVs, then counterattack. Bypass entrenched tanks for exposed expansions. Report the result or any blocker.
+    1. Attack-move the full home Marine group together now toward the blue expansion (58,690). Check selection includes 20+.
+    2. While marching, prioritize the other three Barracks for Marines. The central one already has four orders.
+    3. Watch the engagement, target exposed workers after defenders and reinforce with the next group.
+
+ 387.31  Parent   wait_for_update · 2.99s review · no message
+ 397.46  Parent   wait_for_update · 3.13s review · no message
+ 406.11  Skydive  [To Planner] Main group nearly wiped by entrenched defenders; six reinforcements marching.
+ 409.22  Parent   update_queue · 4.77s review · skipped because duplicate or stale
+ 413.48  Parent   update_queue · 3.97s review · receipt in 22 ms
+  [Planner] Directive: Play continuously to win until the match or session ends. Use only visible game controls, no Pause, F4–F12 or speed changes. Rush Marines without gas. Keep workers mining, Barracks producing and supply ahead by five. Add a fourth Barracks when affordable. If attacked, defend behind buildings with Marines and four SCVs, then counterattack. Bypass entrenched tanks for exposed expansions. Report the result or any blocker.
+    1. Recall the six reinforcements to the home Barracks now. Avoid the fortified southern approach.
+    2. Keep all four Barracks producing, gather defenders at home and check F1 for idle builders.
+    3. Scout the northeast mineral field (143,572) with one Marine for an alternate expansion while the main group rebuilds. Watch for a blue push.
+
+ 423.39  Parent   wait_for_update · 3.87s review · no message
+ 433.72  Parent   update_queue · 4.08s review · receipt in 25 ms
+  [Planner] Directive: Play continuously to win until the match or session ends. Use only visible game controls, no Pause, F4–F12 or speed changes. Rush Marines without gas. Keep workers mining, Barracks producing and supply ahead by five. Add a fourth Barracks when affordable. If attacked, defend behind buildings with Marines and four SCVs, then counterattack. Bypass entrenched tanks for exposed expansions. Report the result or any blocker.
+    1. Return camera home and spend 100 minerals on the shortest Barracks queues. Selected Barracks already has four orders.
+    2. Keep Marines grouped near the east entrance, watch for the blue unit from northeast and check idle workers.
+    3. Build a larger reserve of 25–30 Marines and intercept enemy movement before counterattacking. Northeast minerals are empty.
+
+ 443.13  Parent   wait_for_update · 3.37s review · no message

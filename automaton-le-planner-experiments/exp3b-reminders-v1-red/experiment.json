@@ -1,0 +1,9 @@
+{
+  "run": "exp3b-keepalive-red",
+  "map": "Melee/AutomatonLE.SC2Map",
+  "seed": 90421,
+  "max_minutes": 15,
+  "brief": "astra_tandem_plan_v2.md",
+  "red": {"label": "Keepalive", "mode": "continuous", "model": "gpt-6.3-astra", "effort": "low", "tier": "priority", "interval": 10, "bin": "bin/keepalive/freefall"},
+  "blue": {"label": "Baseline", "mode": "continuous", "model": "gpt-6.3-astra", "effort": "low", "tier": "priority", "interval": 10, "bin": "bin/baseline/freefall"}
+}

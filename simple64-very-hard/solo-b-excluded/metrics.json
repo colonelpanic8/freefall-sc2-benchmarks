@@ -1,0 +1,402 @@
+{
+  "settings": {
+    "seed": 384912683,
+    "difficulty": 7,
+    "ai_build": 5,
+    "map_checksum": 3529290087,
+    "speed": 4,
+    "races": [
+      "Terran",
+      "Terran"
+    ],
+    "spawn": {
+      "1": [
+        28,
+        60
+      ],
+      "2": [
+        59,
+        27
+      ]
+    }
+  },
+  "window": {
+    "seconds": 87.683,
+    "inputs": 50,
+    "apm": 34.21,
+    "overlap": 0,
+    "reviews": 0,
+    "maxgap": 26.74,
+    "first_input": 1.020466,
+    "excluded_after_end": 0,
+    "cutoff": 89.00088691711426
+  },
+  "map": "Simple Test Map 64x64",
+  "version": {
+    "m_flags": 1,
+    "m_major": 4,
+    "m_minor": 10,
+    "m_revision": 0,
+    "m_build": 75689,
+    "m_baseBuild": 75689
+  },
+  "result": "Unfinished",
+  "seconds": 88.79,
+  "totals": {
+    "scv": 4,
+    "marines": 0,
+    "depots": 2,
+    "barracks": 0,
+    "kills": 0,
+    "losses": 0,
+    "orders": 7,
+    "selections": 12
+  },
+  "checkpoints": {
+    "depot": 42.99,
+    "rax": null,
+    "three_rax": null,
+    "scv16": 75.18,
+    "scv19": null,
+    "ten_marines": null,
+    "sixteen_marines": null,
+    "first_marine": null,
+    "six_marines": null,
+    "first_kill": null,
+    "main": null,
+    "expansion": null
+  },
+  "initial": {
+    "CommandCenter": [
+      0.0
+    ],
+    "SCV": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "trained": {
+    "SCV": [
+      14.6,
+      26.7,
+      63.08,
+      75.18
+    ]
+  },
+  "started": {
+    "SupplyDepot": [
+      21.56,
+      59.78
+    ],
+    "Barracks": [
+      48.04,
+      52.28,
+      78.66
+    ]
+  },
+  "finished": {
+    "SupplyDepot": [
+      42.99,
+      81.21
+    ]
+  },
+  "killed": {},
+  "lost": {},
+  "orders": [
+    2.46,
+    18.71,
+    46.65,
+    50.94,
+    57.72,
+    62.46,
+    77.46
+  ],
+  "selections": [
+    2.01,
+    15.58,
+    47.81,
+    50.31,
+    52.99,
+    54.42,
+    54.78,
+    61.92,
+    72.19,
+    72.63,
+    84.15,
+    87.19
+  ],
+  "stats": [
+    {
+      "at": 0.04,
+      "workers": 12,
+      "killed_value": 0,
+      "lost_value": 0,
+      "army_value": 0,
+      "minerals": 50,
+      "supply": 12.0,
+      "cap": 15.0
+    },
+    {
+      "at": 7.14,
+      "workers": 12,
+      "killed_value": 0,
+      "lost_value": 0,
+      "army_value": 0,
+      "minerals": 30,
+      "supply": 13.0,
+      "cap": 15.0
+    },
+    {
+      "at": 14.29,
+      "workers": 12,
+      "killed_value": 0,
+      "lost_value": 0,
+      "army_value": 0,
+      "minerals": 70,
+      "supply": 13.0,
+      "cap": 15.0
+    },
+    {
+      "at": 21.43,
+      "workers": 13,
+      "killed_value": 0,
+      "lost_value": 0,
+      "army_value": 0,
+      "minerals": 45,
+      "supply": 14.0,
+      "cap": 15.0
+    },
+    {
+      "at": 28.57,
+      "workers": 14,
+      "killed_value": 0,
+      "lost_value": 0,
+      "army_value": 0,
+      "minerals": 120,
+      "supply": 14.0,
+      "cap": 15.0
+    },
+    {
+      "at": 35.71,
+      "workers": 14,
+      "killed_value": 0,
+      "lost_value": 0,
+      "army_value": 0,
+      "minerals": 215,
+      "supply": 14.0,
+      "cap": 15.0
+    },
+    {
+      "at": 42.86,
+      "workers": 14,
+      "killed_value": 0,
+      "lost_value": 0,
+      "army_value": 0,
+      "minerals": 290,
+      "supply": 14.0,
+      "cap": 15.0
+    },
+    {
+      "at": 50.0,
+      "workers": 14,
+      "killed_value": 0,
+      "lost_value": 0,
+      "army_value": 0,
+      "minerals": 85,
+      "supply": 14.0,
+      "cap": 23.0
+    },
+    {
+      "at": 57.14,
+      "workers": 14,
+      "killed_value": 0,
+      "lost_value": 0,
+      "army_value": 0,
+      "minerals": 120,
+      "supply": 15.0,
+      "cap": 23.0
+    },
+    {
+      "at": 64.29,
+      "workers": 15,
+      "killed_value": 0,
+      "lost_value": 0,
+      "army_value": 0,
+      "minerals": 50,
+      "supply": 16.0,
+      "cap": 23.0
+    },
+    {
+      "at": 71.43,
+      "workers": 15,
+      "killed_value": 0,
+      "lost_value": 0,
+      "army_value": 0,
+      "minerals": 130,
+      "supply": 16.0,
+      "cap": 23.0
+    },
+    {
+      "at": 78.57,
+      "workers": 16,
+      "killed_value": 0,
+      "lost_value": 0,
+      "army_value": 0,
+      "minerals": 50,
+      "supply": 16.0,
+      "cap": 23.0
+    },
+    {
+      "at": 85.71,
+      "workers": 16,
+      "killed_value": 0,
+      "lost_value": 0,
+      "army_value": 0,
+      "minerals": 145,
+      "supply": 16.0,
+      "cap": 31.0
+    }
+  ],
+  "opponent": [
+    {
+      "at": 0.04,
+      "workers": 12,
+      "killed_value": 0,
+      "lost_value": 0,
+      "army_value": 0,
+      "minerals": 50,
+      "supply": 12.0,
+      "cap": 15.0
+    },
+    {
+      "at": 7.14,
+      "workers": 12,
+      "killed_value": 0,
+      "lost_value": 0,
+      "army_value": 0,
+      "minerals": 25,
+      "supply": 13.0,
+      "cap": 15.0
+    },
+    {
+      "at": 14.29,
+      "workers": 13,
+      "killed_value": 0,
+      "lost_value": 0,
+      "army_value": 0,
+      "minerals": 70,
+      "supply": 14.0,
+      "cap": 15.0
+    },
+    {
+      "at": 21.43,
+      "workers": 13,
+      "killed_value": 0,
+      "lost_value": 0,
+      "army_value": 0,
+      "minerals": 40,
+      "supply": 14.0,
+      "cap": 15.0
+    },
+    {
+      "at": 28.57,
+      "workers": 14,
+      "killed_value": 0,
+      "lost_value": 0,
+      "army_value": 0,
+      "minerals": 75,
+      "supply": 15.0,
+      "cap": 15.0
+    },
+    {
+      "at": 35.71,
+      "workers": 14,
+      "killed_value": 0,
+      "lost_value": 0,
+      "army_value": 0,
+      "minerals": 170,
+      "supply": 15.0,
+      "cap": 15.0
+    },
+    {
+      "at": 42.86,
+      "workers": 15,
+      "killed_value": 0,
+      "lost_value": 0,
+      "army_value": 0,
+      "minerals": 55,
+      "supply": 16.0,
+      "cap": 23.0
+    },
+    {
+      "at": 50.0,
+      "workers": 15,
+      "killed_value": 0,
+      "lost_value": 0,
+      "army_value": 0,
+      "minerals": 95,
+      "supply": 16.0,
+      "cap": 23.0
+    },
+    {
+      "at": 57.14,
+      "workers": 16,
+      "killed_value": 0,
+      "lost_value": 0,
+      "army_value": 0,
+      "minerals": 185,
+      "supply": 17.0,
+      "cap": 23.0
+    },
+    {
+      "at": 64.29,
+      "workers": 16,
+      "killed_value": 0,
+      "lost_value": 0,
+      "army_value": 0,
+      "minerals": 240,
+      "supply": 17.0,
+      "cap": 23.0
+    },
+    {
+      "at": 71.43,
+      "workers": 17,
+      "killed_value": 0,
+      "lost_value": 0,
+      "army_value": 0,
+      "minerals": 335,
+      "supply": 18.0,
+      "cap": 23.0
+    },
+    {
+      "at": 78.57,
+      "workers": 18,
+      "killed_value": 0,
+      "lost_value": 0,
+      "army_value": 0,
+      "minerals": 290,
+      "supply": 19.0,
+      "cap": 23.0
+    },
+    {
+      "at": 85.71,
+      "workers": 18,
+      "killed_value": 0,
+      "lost_value": 0,
+      "army_value": 0,
+      "minerals": 270,
+      "supply": 19.0,
+      "cap": 23.0
+    }
+  ]
+}

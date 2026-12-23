@@ -38,6 +38,9 @@ TEXT_EXTENSIONS = {
     ".yml",
     ".yaml",
     ".toml",
+    ".patch",
+    ".template",
+    ".ass",
 }
 
 MD_LINK_RE = re.compile(r"!?\[[^\]]*\]\(([^)#]+)(?:#[^)]*)?\)")
@@ -99,6 +102,22 @@ def main() -> int:
         ROOT / "automaton-le-h2h/game-2-aborted-planner-bug/match.SC2Replay",
         ROOT / "automaton-le-h2h/game-3/match.SC2Replay",
         ROOT / "automaton-le-h2h/game-4/match.SC2Replay",
+        ROOT
+        / "automaton-le-planner-experiments/exp1-continuous-vs-priorities/match.SC2Replay",
+        ROOT / "automaton-le-planner-experiments/exp2-sol-vs-astra/match.SC2Replay",
+        ROOT
+        / "automaton-le-planner-experiments/exp3a-reminders-v1-blue/match.SC2Replay",
+        ROOT
+        / "automaton-le-planner-experiments/exp3b-reminders-v1-red/match.SC2Replay",
+        ROOT
+        / "automaton-le-planner-experiments/exp4a-reminders-v2-blue/match.SC2Replay",
+        ROOT
+        / "automaton-le-planner-experiments/exp4b-reminders-v2-red/match.SC2Replay",
+        ROOT / "simple64-pilot/continuous/game.SC2Replay",
+        ROOT / "simple64-pilot/insane/tandem/game.SC2Replay",
+        ROOT / "simple64-pilot/solo/game.SC2Replay",
+        ROOT / "simple64-pilot/solo2/game.SC2Replay",
+        ROOT / "simple64-pilot/tandem/game.SC2Replay",
     ]
     for replay in required_replays:
         if not replay.is_file() or replay.stat().st_size < 1024:

@@ -1,0 +1,86 @@
+[
+  [
+    0.0,
+    3.5714285714285716,
+    "Skydive",
+    "16 Marines engaging defenders at enemy ramp",
+    235.69
+  ],
+  [
+    3.5714285714285716,
+    7.946428571428572,
+    "Codex",
+    "Check enemy ramp before committing more small groups.",
+    260.26
+  ],
+  [
+    7.946428571428572,
+    12.366071428571429,
+    "Skydive",
+    "Enemy ramp defended; regrouping instead of reinforcing small groups",
+    267.9
+  ],
+  [
+    12.366071428571429,
+    16.696428571428573,
+    "Codex",
+    "Rally all four Barracks to the gathering force west of enemy ramp.",
+    307.51
+  ],
+  [
+    16.696428571428573,
+    19.776785714285715,
+    "Skydive",
+    "Defenders massed at ramp; withdrawing to regroup",
+    371.26
+  ],
+  [
+    19.776785714285715,
+    24.375,
+    "Codex",
+    "With ~40 Marines attack-move together through ramp to (117,684).",
+    407.34
+  ],
+  [
+    24.375,
+    27.67857142857143,
+    "Skydive",
+    "38 Marines advancing together",
+    411.76
+  ],
+  [
+    27.67857142857143,
+    34.642857142857146,
+    "Skydive",
+    "Contact at ramp; defenders massed",
+    416.73
+  ],
+  [
+    34.642857142857146,
+    38.4375,
+    "Codex",
+    "Eliminate defenders, workers, production and both Orbitals",
+    451.51
+  ],
+  [
+    38.4375,
+    44.41964285714286,
+    "Skydive",
+    "Western Orbital destroyed; Marines attacking second",
+    458.7
+  ],
+  [
+    44.41964285714286,
+    50.22321428571429,
+    "Skydive",
+    "Southeast Orbital destroyed; clearing remaining structures",
+    473.79
+  ],
+  [
+    50.22321428571429,
+    54.0625,
+    "Codex",
+    "Continue until visible result or session ends.",
+    497.94
+  ]
+]

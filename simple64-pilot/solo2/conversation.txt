@@ -1,0 +1,5 @@
+StarCraft II   /   solo2   /   seconds from Freefall session start
+
+Messages show the text delivered on the wire, with the queue split into lines.
+A receipt confirms delivery. Silent reviews keep the current orders active.
+

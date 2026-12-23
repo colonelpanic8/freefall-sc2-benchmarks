@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>StarCraft II · Simple64</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font:13px/1.42 var(--font-sans,system-ui),sans-serif;color:var(--foreground);font-variant-numeric:tabular-nums}
+main{--dim:var(--muted-foreground,GrayText);--tandem:var(--chart-2,teal);--solo:var(--chart-3,darkorange)}
+select{font:inherit;font-weight:580;background:var(--card);color:var(--foreground);border:1px solid var(--border);border-radius:var(--radius);padding:5px 7px;max-width:100%}
+.controls,.legend{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.controls{justify-content:space-between;gap:6px 10px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend b{font-weight:620}
+.dot{background:var(--line);width:9px;height:9px;border-radius:50%;display:inline-block}
+.legend span:nth-of-type(2) .dot{border-radius:1px}
+small,.muted,#units{font-size:12px;color:var(--dim)}
+#plot{height:177px;margin:4px 0 5px}
+svg{display:block;width:100%;height:177px;overflow:visible}
+svg text{font-size:11px;font-family:var(--font-sans);fill:var(--dim)}
+table{width:100%;border-spacing:0;white-space:nowrap;text-align:right}
+th,td{border-bottom:1px solid var(--border);padding:7px 4px}
+th{color:var(--dim);font-size:12px;font-weight:460}
+td:first-child,th:first-child{text-align:left;padding-left:0}
+td:last-child,th:last-child{padding-right:0}
+td:first-child{font-weight:590}
+#pick{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+#pick select{max-width:min(310px,100%)}
+tbody tr[data-active="yes"] td:first-child{color:var(--foreground)}
+tbody tr[data-active="no"]{color:var(--dim)}
+td:first-child .dot{margin-right:6px}
+tr.solo .dot{border-radius:1px}
+.tandem{--line:var(--tandem)}.solo{--line:var(--solo)}
+#note{margin:8px 0 10px;line-height:1.45}
+details{border-top:1px solid var(--border);padding:6px 0}
+summary{cursor:pointer;font-weight:550;line-height:1.8}
+#opening{white-space:pre-line;line-height:1.5;font-size:12.5px;margin:7px 0}
+#feed{max-height:262px;overflow-y:auto;overscroll-behavior:contain}
+.entry{display:grid;grid-template-columns:43px 1fr;border-bottom:1px solid var(--border);gap:8px;font-size:12px;padding:9px 3px 9px 0}
+.entry time{font:11px/1.7 var(--font-mono);text-align:right;color:var(--dim)}
+.entry span{font-size:11.5px;margin-left:7px;color:var(--dim)}
+.entry p{white-space:pre-line;overflow-wrap:anywhere;margin:4px 0 0}
+label{cursor:pointer}
+details .controls{margin:6px 0 1px}
+@media(max-width:490px){body{font-size:12px}.controls{gap:6px 8px}small,#units,.muted,th{font-size:11px}th,td{padding:5px 2px}#plot,svg{height:160px}th:nth-child(4),td:nth-child(4),th:nth-child(2),td:nth-child(2){display:none}.legend{gap:9px}.legend span{gap:4px}select{padding:4px}#units{line-height:1.25}}
+@media(max-width:335px){th:nth-child(3),td:nth-child(3){display:none}}
+#steps th,#steps td{display:table-cell!important}#steps td:first-child{font-weight:400}#steps td:nth-child(2){text-align:right}.muted{overflow-wrap:anywhere}#steps{margin-bottom:6px}
+.player0{--line:var(--chart-2,teal)}.player1{--line:var(--chart-3,darkorange)}.player2{--line:var(--chart-1,royalblue)}
+.player1 .dot{border-radius:1px}.player2 .dot{border-radius:1px;transform:rotate(45deg)}
+#plot,svg{height:184px}
+tr td:first-child{color:var(--foreground)}
+#legend{column-gap:15px}#hint{min-height:18px}
+#note{line-height:1.43;font-size:12px}
+#steps td:first-child{max-width:156px;white-space:normal}
+#steps{white-space:normal}
+#plot{cursor:crosshair;touch-action:pan-y}
+#plot:focus-visible{outline:2px solid var(--ring);outline-offset:2px;border-radius:4px}
+#score{white-space:normal;margin-bottom:6px}
+#score td:first-child{font-weight:400;text-align:left}
+#score td,#score th{display:table-cell}
+#stamp{color:var(--dim)}
+@media(max-width:520px){
+  #legend{width:100%;justify-content:space-between;gap:3px 6px;font-size:11.5px}
+  #metric{max-width:100%}
+  #plot,svg{height:155px}
+  #results th,#results td{display:table-cell}
+  #results td:nth-child(3),#results th:nth-child(3){display:none}
+  #results td:first-child .dot{margin-right:4px}
+  #results tr{font-size:11.5px}#note{font-size:11px}
+}
+@media(max-width:336px){#results th,#results td{font-size:10.5px}#results .dot{display:none}#steps td:first-child{max-width:105px}}
+</style></head>
+<body><main>
+<div class="controls"><select id="metric" aria-label="Metric">
+<option value="army_value">Army value</option><option value="killed_value">Enemy value destroyed</option><option value="lost_value">Own value lost</option><option value="net">Net value destroyed</option><option value="workers">Workers</option><option value="supply">Supply used</option><option value="minerals">Unspent minerals</option><option value="marines">Marines trained</option><option value="barracks">Barracks completed</option><option value="orders">Orders recorded by the game</option><option value="inputs">Mouse and keyboard inputs</option></select>
+<div class="legend" id="legend"></div></div>
+<div id="plot" tabindex="0" role="group" aria-label="Replay timeline. Use arrow keys to inspect the values or Escape to return to the summary."></div>
+<div class="controls"><small id="hint"></small><small id="stamp"></small></div>
+<table id="results"><thead><tr><th>Player</th><th>Input APM</th><th>16 Marines</th><th title="Minerals and gas destroyed">Destroyed</th><th title="Minerals and gas lost">Lost</th><th>Result</th></tr></thead><tbody id="rows"></tbody></table>
+<p class="muted" id="note"></p>
+<details><summary>Economy, combat and input efficiency</summary><table id="score"><thead><tr id="scoreNames"></tr></thead><tbody id="scoreRows"></tbody></table><small id="scoreNote"></small></details>
+<details><summary>Build and attack timings</summary><table id="steps"><thead><tr id="players"></tr></thead><tbody id="milestones"></tbody></table><small>Base times mark the destruction of the enemy command building. A dash means that milestone wasn’t reached.</small></details>
+<details><summary id="openingLabel">Shared opening</summary><div id="opening"></div></details>
+<details><summary id="heading"></summary><div class="controls"><label><input type="checkbox" id="waits"> Include silent reviews</label><small>Elapsed session time</small></div><div id="feed" tabindex="0" role="region" aria-label="Parent messages and reports"></div></details>
+</main>
+<script>
+const data=__DATA__,runs=data.runs;
+const q=id=>document.getElementById(id);
+q('stamp').textContent='Simple64 · '+data.level+' Terran';
+for(let [key,name] of Object.entries({delta_army_value:'Army value vs AI',delta_workers:'Workers vs AI',delta_supply:'Supply used vs AI'})){
+  const before=q('metric').querySelector('[value="'+key.slice(6)+'"]');
+  before.after(new Option(name,key));
+}
+function node(tag,parent,text,css){let elem=document.createElement(tag);if(text!=null)elem.textContent=text;if(css)elem.className=css;parent.append(elem);return elem}
+function clock(t){if(t==null)return '—';const s=Math.round(t);return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')}
+function fmt(n){return n.toLocaleString('en-US',{maximumFractionDigits:0})}
+const raw=new Set(['marines','orders','inputs','barracks']);
+function plot(){
+  const metric=q('metric').value, isInput=metric==='inputs',cum=raw.has(metric);
+  const relative=metric.startsWith('delta_')||metric==='net';
+  const box=q('plot'),w=box.clientWidth,h=box.clientHeight,L=38,R=w-11,T=10,B=h-23;
+  const series=runs.map(r=>cum?r.lines[metric].map((v,i)=>[v,i+1]):r.lines[metric]);
+  const hint=relative?'Final · positive favors player':(cum?'Total':'Peak')+' · '+(isInput?'wall time':'game time')+' · select a time';
+  q('hint').textContent=hint;
+  box.replaceChildren();q('legend').replaceChildren();
+  const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
+  svg.setAttribute('role','img');svg.setAttribute('aria-label',q('metric').selectedOptions[0].textContent+' by player over time');box.append(svg);
+  function mark(tag,attrs,txt){
+    const el=document.createElementNS(svg.namespaceURI,tag);
+    for(let [k,v] of Object.entries(attrs))el.setAttribute(k,v);
+    if(txt!=null)el.textContent=txt;
+    svg.append(el);return el;
+  }
+  const values=series.flatMap(line=>line.map(p=>p[1]));
+  let low=Math.min(0,...values),high=Math.max(0,...values);
+  const rawStep=Math.max(1,(high-low)/5),mag=10**Math.floor(Math.log10(rawStep));
+  const step=mag*[1,1.5,2,2.5,3,4,5,6,7.5,8,10].find(x=>x>=rawStep/mag && Number.isInteger(x*mag));
+  const top=Math.ceil(high/step)*step,bottom=Math.floor(low/step)*step;
+  const end=r=>isInput?r.duration:r.game;
+  const secs=Math.max(1,Math.ceil(Math.max(...runs.map(end))/10)*10);
+  const X=t=>L+(R-L)*t/secs,Y=n=>B-(B-T)*(n-bottom)/Math.max(1,top-bottom);
+  for(let val=bottom;val<=top;val+=step){
+    mark('path',{d:'M'+L+' '+Y(val)+'H'+R,stroke:relative&&val===0?'var(--muted-foreground)':'var(--border)','stroke-width':val===0?1.5:1,fill:'none'});
+    mark('text',{x:L-6,y:Y(val)+4,'text-anchor':'end'},Math.abs(val)>=1000?(val/1000)+'k':val);
+  }
+  const tick=[15,30,60,90,120,180,240,300].find(t=>secs/t<(w-40)/46)||300;
+  for(let t=0;t<=secs;t+=tick)mark('text',{x:X(t),y:h-4,'text-anchor':secs-t<25?'end':'middle'},clock(t));
+  for(let [idx,d] of runs.entries()){
+    const vals=series[idx],col=['var(--chart-2,teal)','var(--chart-3,darkorange)','var(--chart-1,royalblue)'][idx];
+    const peak=Math.max(0,...vals.map(t=>t[1]));
+    let legend=node('span',q('legend'),null,'player'+idx);node('i',legend,null,'dot');legend.append((idx===2&&w<395?'Sol':d.name)+' ');node('b',legend,fmt(relative?(vals.at(-1)?.[1]||0):peak));
+    let path='M'+L+' '+Y(cum?0:(vals[0]?.[1]||0));
+    for (let [x,y] of vals)path+='H'+X(x)+'V'+Y(y);
+    path+='H'+X(end(d));
+    const line=mark('path',{d:path,stroke:col,'stroke-width':2,'stroke-linejoin':'round',fill:'none'});
+    if(idx)line.setAttribute('stroke-dasharray',idx===1?'6 2':'2.8 2.8');
+    const x=X(end(d)),y=Y(vals.at(-1)?.[1]||0);
+    if(!idx)mark('circle',{cx:x,cy:y,r:3.6,fill:col});
+    else mark('rect',{x:x-3.3,y:y-3.3,width:6.6,height:6.6,fill:col,transform:'rotate('+(idx===2?45:0)+' '+x+' '+y+')'});
+  }
+  const cursor=mark('path',{stroke:'var(--muted-foreground)','stroke-width':1,'stroke-dasharray':'2 2',fill:'none'});
+  const legend=[...q('legend').querySelectorAll('b')],defaults=legend.map(e=>e.textContent);
+  let pos=null;
+  function inspect(t){
+    pos=t===null?null:Math.min(secs,Math.max(0,Math.round(t)));
+    q('hint').textContent=pos===null?hint:clock(pos)+' · '+(isInput?'wall time':'game time');
+    cursor.setAttribute('d',pos===null?'':'M'+X(pos)+' '+T+'V'+B);
+    for(const [i,line] of series.entries()){
+      const v=line.findLast(pair=>pair[0]<=pos)?.[1];
+      legend[i].textContent=pos===null?defaults[i]:pos>Math.ceil(end(runs[i]))?'—':fmt(v??(cum?0:(line[0]?.[1]??0)));
+    }
+  }
+  box.onpointerdown=box.onpointermove=e=>inspect((e.clientX-svg.getBoundingClientRect().left-L)/(R-L)*secs);
+  box.onpointerleave=box.onblur=()=>inspect(null);
+  box.onkeydown=e=>{
+    if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
+      e.preventDefault();inspect((pos??0)+(e.key==='ArrowLeft'?-5:5));
+    }else if(e.key==='Escape')inspect(null);
+  };
+}
+node('th',q('players'),'Milestone');
+node('th',q('scoreNames'),'Measure');
+for(let [idx,r] of runs.entries()){
+  node('th',q('players'),idx===2?'Sol':r.name);
+  node('th',q('scoreNames'),idx===2?'Sol':r.name);
+  const tr=node('tr',q('rows'),null,'player'+idx);
+  const who=node('td',tr);node('i',who,'','dot');who.append(r.name);
+  let result=({Unfinished:'Cutoff',Victory:'Win',Defeat:'Loss',Tie:'Tie'})[r.result]||r.result;
+  for(let val of [r.apm.toFixed(1),clock(r.check.sixteen_marines),fmt(r.end.killed_value),fmt(r.end.lost_value),result+' '+clock(r.game)])node('td',tr,val);
+}
+for(let [key,label] of Object.entries({depot:'First Depot',rax:'First Barracks',scv16:'16th worker',three_rax:'Third Barracks',first_marine:'First Marine',six_marines:'Sixth Marine',ten_marines:'Tenth Marine',sixteen_marines:'16th Marine',first_kill:'First kill',main:'Enemy main destroyed',expansion:'Enemy expansion destroyed'})){
+  const row=node('tr',q('milestones'));node('td',row,label);
+  for(let r of runs)node('td',row,clock(r.check[key]));
+}
+for(let [label,measure] of [
+  ['Value destroyed per 100 lost',r=>r.end.lost_value?fmt(100*r.end.killed_value/r.end.lost_value):'—'],
+  ['Army value, player / AI',r=>fmt(r.end.army_value)+' / '+fmt(r.opponent.army_value)],
+  ['Workers, player / AI',r=>r.end.workers+' / '+r.opponent.workers],
+  ['Marines trained',r=>fmt(r.total.marines)],
+  ['Orders in replay',r=>fmt(r.total.orders)],
+  ['Orders per game minute',r=>(r.total.orders*60/r.game).toFixed(1)],
+  ['Successful inputs',r=>fmt(r.lines.inputs.length)],
+  ['Longest input gap',r=>r.gap.toFixed(1)+'s'],
+]){
+  const row=node('tr',q('scoreRows'));node('td',row,label);
+  for(const r of runs)node('td',row,measure(r));
+}
+q('scoreNote').textContent='Army and workers use each replay’s last recorded snapshot. Orders count SC2 command events, which can include unsuccessful orders. The game clock and wall clock may differ.'+(runs.length===3?' Sol used screenshot batches. Skydive used streamed video.':'');
+q('note').textContent='One game each, seed '+data.seed+(data.plannerOnly?'. Only the planner received the build brief.':' and the same build brief.')+' Value counts minerals plus gas, including buildings. Input APM counts successful clicks, drags, keypresses and holds per real minute.'+(runs.some(r=>r.result==='Unfinished')?' Cutoff means play ended without a result.':'');
+if(data.plannerOnly)q('openingLabel').textContent='Planner-only opening';
+const a=runs[0];
+q('heading').textContent='Parent log · '+a.accepted+' of '+a.sent+' messages received';
+q('opening').textContent=data.opening;
+function showMessages(){
+  const feed=q('feed');feed.replaceChildren();
+  for(let [sec,speaker,detail,message] of a.messages){
+    if(!message && !q('waits').checked)continue;
+    let row=node('div',feed,null,'entry');node('time',row,clock(sec));
+    let item=node('div',row);node('strong',item,speaker);node('span',item,detail);
+    if(message)node('p',item,message);
+  }
+  feed.scrollTop=0;
+}
+q('waits').onchange=showMessages;q('metric').onchange=plot;
+new ResizeObserver(plot).observe(q('plot'));plot();showMessages();
+</script></body></html>

@@ -1,0 +1,153 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 960
+ScaledBorderAndShadow: yes
+WrapStyle: 2
+YCbCr Matrix: TV.709
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Base,Inter,36,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 1,0:00:00.00,0:00:57.71,Base,,0,0,0,,{\pos(32,36)\an4\fnInter SemiBold\fs37\c&HFAF8F6&\fsp0}StarCraft II
+Dialogue: 0,0:00:00.00,0:00:57.71,Base,,0,0,0,,{\an7\pos(233,21)\p1\c&H52433B&}m 0 0 l 2 0 2 31 0 31
+Dialogue: 0,0:00:00.00,0:00:57.71,Base,,0,0,0,,{\an7\pos(266,29)\p1\c&H615DFF&}m 0 0 l 14 0 14 14 0 14
+Dialogue: 1,0:00:00.00,0:00:57.71,Base,,0,0,0,,{\pos(296,36)\an4\fnInter SemiBold\fs30\c&HFAF8F6&\fsp0}Codex + Skydive
+Dialogue: 0,0:00:00.00,0:00:57.71,Base,,0,0,0,,{\an7\pos(576,29)\p1\c&HFF9050&}m 0 0 l 14 0 14 14 0 14
+Dialogue: 1,0:00:00.00,0:00:57.71,Base,,0,0,0,,{\pos(606,36)\an4\fnInter SemiBold\fs30\c&HFAF8F6&\fsp0}Very Hard AI
+Dialogue: 1,0:00:00.00,0:00:57.71,Base,,0,0,0,,{\pos(1090,36)\an6\fnInter SemiBold\fs21\c&HC3B5A8&\fsp2}REPLAY
+Dialogue: 0,0:00:00.00,0:00:57.71,Base,,0,0,0,,{\an7\pos(0,790)\p1\c&H46382F&}m 0 0 l 1280 0 1280 2 0 2
+Dialogue: 1,0:00:00.00,0:00:00.58,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}3:56
+Dialogue: 1,0:00:00.58,0:00:01.47,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}4:00
+Dialogue: 1,0:00:01.47,0:00:02.01,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}4:01
+Dialogue: 1,0:00:02.01,0:00:02.99,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}4:05
+Dialogue: 1,0:00:02.99,0:00:03.57,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}4:06
+Dialogue: 1,0:00:03.57,0:00:03.75,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}4:20
+Dialogue: 1,0:00:03.75,0:00:04.73,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}4:21
+Dialogue: 1,0:00:04.73,0:00:05.54,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}4:22
+Dialogue: 1,0:00:05.54,0:00:06.47,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}4:28
+Dialogue: 1,0:00:06.47,0:00:06.88,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}4:29
+Dialogue: 1,0:00:06.88,0:00:07.63,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}4:32
+Dialogue: 1,0:00:07.63,0:00:07.95,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}4:33
+Dialogue: 1,0:00:07.95,0:00:08.71,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}4:55
+Dialogue: 1,0:00:08.71,0:00:09.69,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}4:56
+Dialogue: 1,0:00:09.69,0:00:10.67,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}4:57
+Dialogue: 1,0:00:10.67,0:00:11.70,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}4:58
+Dialogue: 1,0:00:11.70,0:00:12.37,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}4:59
+Dialogue: 1,0:00:12.37,0:00:12.41,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}5:08
+Dialogue: 1,0:00:12.41,0:00:13.39,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}5:09
+Dialogue: 1,0:00:13.39,0:00:14.42,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}5:10
+Dialogue: 1,0:00:14.42,0:00:15.40,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}5:11
+Dialogue: 1,0:00:15.40,0:00:16.43,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}5:12
+Dialogue: 1,0:00:16.43,0:00:16.70,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}5:13
+Dialogue: 1,0:00:16.70,0:00:17.50,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}6:14
+Dialogue: 1,0:00:17.50,0:00:18.53,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}6:15
+Dialogue: 1,0:00:18.53,0:00:19.24,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}6:18
+Dialogue: 1,0:00:19.24,0:00:19.78,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}6:19
+Dialogue: 1,0:00:19.78,0:00:19.82,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}6:47
+Dialogue: 1,0:00:19.82,0:00:20.85,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}6:48
+Dialogue: 1,0:00:20.85,0:00:21.83,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}6:49
+Dialogue: 1,0:00:21.83,0:00:22.86,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}6:50
+Dialogue: 1,0:00:22.86,0:00:23.84,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}6:51
+Dialogue: 1,0:00:23.84,0:00:24.38,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}6:52
+Dialogue: 1,0:00:24.38,0:00:25.00,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}6:55
+Dialogue: 1,0:00:25.00,0:00:25.94,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}6:56
+Dialogue: 1,0:00:25.94,0:00:26.88,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}6:59
+Dialogue: 1,0:00:26.88,0:00:27.68,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}7:00
+Dialogue: 1,0:00:27.68,0:00:28.66,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}7:02
+Dialogue: 1,0:00:28.66,0:00:29.64,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}7:03
+Dialogue: 1,0:00:29.64,0:00:30.09,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}7:04
+Dialogue: 1,0:00:30.09,0:00:30.36,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}7:05
+Dialogue: 1,0:00:30.36,0:00:31.34,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}7:06
+Dialogue: 1,0:00:31.34,0:00:32.23,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}7:07
+Dialogue: 1,0:00:32.23,0:00:32.77,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}7:12
+Dialogue: 1,0:00:32.77,0:00:33.75,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}7:13
+Dialogue: 1,0:00:33.75,0:00:34.64,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}7:14
+Dialogue: 1,0:00:34.64,0:00:34.91,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}7:32
+Dialogue: 1,0:00:34.91,0:00:35.62,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}7:33
+Dialogue: 1,0:00:35.62,0:00:35.89,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}7:37
+Dialogue: 1,0:00:35.89,0:00:36.92,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}7:38
+Dialogue: 1,0:00:36.92,0:00:37.90,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}7:39
+Dialogue: 1,0:00:37.90,0:00:38.88,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}7:40
+Dialogue: 1,0:00:38.88,0:00:39.87,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}7:41
+Dialogue: 1,0:00:39.87,0:00:40.85,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}7:42
+Dialogue: 1,0:00:40.85,0:00:41.21,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}7:43
+Dialogue: 1,0:00:41.21,0:00:42.05,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}7:51
+Dialogue: 1,0:00:42.05,0:00:43.04,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}7:52
+Dialogue: 1,0:00:43.04,0:00:44.06,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}7:53
+Dialogue: 1,0:00:44.06,0:00:44.42,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}7:54
+Dialogue: 1,0:00:44.42,0:00:44.87,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}8:00
+Dialogue: 1,0:00:44.87,0:00:45.85,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}8:01
+Dialogue: 1,0:00:45.85,0:00:46.83,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}8:02
+Dialogue: 1,0:00:46.83,0:00:47.23,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}8:03
+Dialogue: 1,0:00:47.23,0:00:47.50,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}8:11
+Dialogue: 1,0:00:47.50,0:00:48.48,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}8:12
+Dialogue: 1,0:00:48.48,0:00:49.51,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}8:13
+Dialogue: 1,0:00:49.51,0:00:50.22,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}8:14
+Dialogue: 1,0:00:50.22,0:00:50.27,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}8:40
+Dialogue: 1,0:00:50.27,0:00:51.25,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}8:41
+Dialogue: 1,0:00:51.25,0:00:52.28,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}8:42
+Dialogue: 1,0:00:52.28,0:00:52.59,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}8:43
+Dialogue: 1,0:00:52.59,0:00:52.95,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}8:49
+Dialogue: 1,0:00:52.95,0:00:53.97,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}8:50
+Dialogue: 1,0:00:53.97,0:00:54.06,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}8:55
+Dialogue: 0,0:00:00.00,0:00:03.57,Base,,0,0,0,,{\an7\pos(31,818)\p1\c&H68BFFF&}m 0 0 l 6 0 6 111 0 111
+Dialogue: 1,0:00:00.00,0:00:03.57,Base,,0,0,0,,{\pos(59,829)\an4\fnInter SemiBold\fs25\c&H68BFFF&\fsp1.2}SKYDIVE   /   OPERATOR
+Dialogue: 1,0:00:00.00,0:00:03.57,Base,,0,0,0,,{\pos(1246,829)\an6\fnHack\fs23\c&HCAB8A9&\fsp0}MESSAGE   3:56
+Dialogue: 1,0:00:00.00,0:00:03.57,Base,,0,0,0,,{\pos(57,886.0)\an4\fnInter Medium\fs42\c&HFAF8F6&\fsp0}16 Marines engaging defenders at enemy ramp
+Dialogue: 0,0:00:03.57,0:00:07.95,Base,,0,0,0,,{\an7\pos(31,818)\p1\c&HFFDB76&}m 0 0 l 6 0 6 111 0 111
+Dialogue: 1,0:00:03.57,0:00:07.95,Base,,0,0,0,,{\pos(59,829)\an4\fnInter SemiBold\fs25\c&HFFDB76&\fsp1.2}CODEX   /   PLANNER
+Dialogue: 1,0:00:03.57,0:00:07.95,Base,,0,0,0,,{\pos(1246,829)\an6\fnHack\fs23\c&HCAB8A9&\fsp0}MESSAGE   4:20
+Dialogue: 1,0:00:03.57,0:00:07.95,Base,,0,0,0,,{\pos(57,886.0)\an4\fnInter Medium\fs38\c&HFAF8F6&\fsp0}Check enemy ramp before committing more small groups.
+Dialogue: 0,0:00:07.95,0:00:12.37,Base,,0,0,0,,{\an7\pos(31,818)\p1\c&H68BFFF&}m 0 0 l 6 0 6 111 0 111
+Dialogue: 1,0:00:07.95,0:00:12.37,Base,,0,0,0,,{\pos(59,829)\an4\fnInter SemiBold\fs25\c&H68BFFF&\fsp1.2}SKYDIVE   /   OPERATOR
+Dialogue: 1,0:00:07.95,0:00:12.37,Base,,0,0,0,,{\pos(1246,829)\an6\fnHack\fs23\c&HCAB8A9&\fsp0}MESSAGE   4:28
+Dialogue: 1,0:00:07.95,0:00:12.37,Base,,0,0,0,,{\pos(57,864.5)\an4\fnInter Medium\fs42\c&HFAF8F6&\fsp0}Enemy ramp defended; regrouping
+Dialogue: 1,0:00:07.95,0:00:12.37,Base,,0,0,0,,{\pos(57,907.5)\an4\fnInter Medium\fs42\c&HFAF8F6&\fsp0}instead of reinforcing small groups
+Dialogue: 0,0:00:12.37,0:00:16.70,Base,,0,0,0,,{\an7\pos(31,818)\p1\c&HFFDB76&}m 0 0 l 6 0 6 111 0 111
+Dialogue: 1,0:00:12.37,0:00:16.70,Base,,0,0,0,,{\pos(59,829)\an4\fnInter SemiBold\fs25\c&HFFDB76&\fsp1.2}CODEX   /   PLANNER
+Dialogue: 1,0:00:12.37,0:00:16.70,Base,,0,0,0,,{\pos(1246,829)\an6\fnHack\fs23\c&HCAB8A9&\fsp0}MESSAGE   5:08
+Dialogue: 1,0:00:12.37,0:00:16.70,Base,,0,0,0,,{\pos(57,864.5)\an4\fnInter Medium\fs42\c&HFAF8F6&\fsp0}Rally all four Barracks to the
+Dialogue: 1,0:00:12.37,0:00:16.70,Base,,0,0,0,,{\pos(57,907.5)\an4\fnInter Medium\fs42\c&HFAF8F6&\fsp0}gathering force west of enemy ramp.
+Dialogue: 0,0:00:16.70,0:00:19.78,Base,,0,0,0,,{\an7\pos(31,818)\p1\c&H68BFFF&}m 0 0 l 6 0 6 111 0 111
+Dialogue: 1,0:00:16.70,0:00:19.78,Base,,0,0,0,,{\pos(59,829)\an4\fnInter SemiBold\fs25\c&H68BFFF&\fsp1.2}SKYDIVE   /   OPERATOR
+Dialogue: 1,0:00:16.70,0:00:19.78,Base,,0,0,0,,{\pos(1246,829)\an6\fnHack\fs23\c&HCAB8A9&\fsp0}MESSAGE   6:11
+Dialogue: 1,0:00:16.70,0:00:19.78,Base,,0,0,0,,{\pos(57,886.0)\an4\fnInter Medium\fs42\c&HFAF8F6&\fsp0}Defenders massed at ramp; withdrawing to regroup
+Dialogue: 0,0:00:19.78,0:00:24.38,Base,,0,0,0,,{\an7\pos(31,818)\p1\c&HFFDB76&}m 0 0 l 6 0 6 111 0 111
+Dialogue: 1,0:00:19.78,0:00:24.38,Base,,0,0,0,,{\pos(59,829)\an4\fnInter SemiBold\fs25\c&HFFDB76&\fsp1.2}CODEX   /   PLANNER
+Dialogue: 1,0:00:19.78,0:00:24.38,Base,,0,0,0,,{\pos(1246,829)\an6\fnHack\fs23\c&HCAB8A9&\fsp0}MESSAGE   6:47
+Dialogue: 1,0:00:19.78,0:00:24.38,Base,,0,0,0,,{\pos(57,864.5)\an4\fnInter Medium\fs42\c&HFAF8F6&\fsp0}With ~40 Marines attack-move
+Dialogue: 1,0:00:19.78,0:00:24.38,Base,,0,0,0,,{\pos(57,907.5)\an4\fnInter Medium\fs42\c&HFAF8F6&\fsp0}together through ramp to (117,684).
+Dialogue: 0,0:00:24.38,0:00:27.68,Base,,0,0,0,,{\an7\pos(31,818)\p1\c&H68BFFF&}m 0 0 l 6 0 6 111 0 111
+Dialogue: 1,0:00:24.38,0:00:27.68,Base,,0,0,0,,{\pos(59,829)\an4\fnInter SemiBold\fs25\c&H68BFFF&\fsp1.2}SKYDIVE   /   OPERATOR
+Dialogue: 1,0:00:24.38,0:00:27.68,Base,,0,0,0,,{\pos(1246,829)\an6\fnHack\fs23\c&HCAB8A9&\fsp0}MESSAGE   6:52
+Dialogue: 1,0:00:24.38,0:00:27.68,Base,,0,0,0,,{\pos(57,886.0)\an4\fnInter Medium\fs42\c&HFAF8F6&\fsp0}38 Marines advancing together
+Dialogue: 0,0:00:27.68,0:00:34.64,Base,,0,0,0,,{\an7\pos(31,818)\p1\c&H68BFFF&}m 0 0 l 6 0 6 111 0 111
+Dialogue: 1,0:00:27.68,0:00:34.64,Base,,0,0,0,,{\pos(59,829)\an4\fnInter SemiBold\fs25\c&H68BFFF&\fsp1.2}SKYDIVE   /   OPERATOR
+Dialogue: 1,0:00:27.68,0:00:34.64,Base,,0,0,0,,{\pos(1246,829)\an6\fnHack\fs23\c&HCAB8A9&\fsp0}MESSAGE   6:57
+Dialogue: 1,0:00:27.68,0:00:34.64,Base,,0,0,0,,{\pos(57,886.0)\an4\fnInter Medium\fs42\c&HFAF8F6&\fsp0}Contact at ramp; defenders massed
+Dialogue: 0,0:00:34.64,0:00:38.44,Base,,0,0,0,,{\an7\pos(31,818)\p1\c&HFFDB76&}m 0 0 l 6 0 6 111 0 111
+Dialogue: 1,0:00:34.64,0:00:38.44,Base,,0,0,0,,{\pos(59,829)\an4\fnInter SemiBold\fs25\c&HFFDB76&\fsp1.2}CODEX   /   PLANNER
+Dialogue: 1,0:00:34.64,0:00:38.44,Base,,0,0,0,,{\pos(1246,829)\an6\fnHack\fs23\c&HCAB8A9&\fsp0}MESSAGE   7:32
+Dialogue: 1,0:00:34.64,0:00:38.44,Base,,0,0,0,,{\pos(57,864.5)\an4\fnInter Medium\fs42\c&HFAF8F6&\fsp0}Eliminate defenders, workers,
+Dialogue: 1,0:00:34.64,0:00:38.44,Base,,0,0,0,,{\pos(57,907.5)\an4\fnInter Medium\fs42\c&HFAF8F6&\fsp0}production and both Orbitals
+Dialogue: 0,0:00:38.44,0:00:44.42,Base,,0,0,0,,{\an7\pos(31,818)\p1\c&H68BFFF&}m 0 0 l 6 0 6 111 0 111
+Dialogue: 1,0:00:38.44,0:00:44.42,Base,,0,0,0,,{\pos(59,829)\an4\fnInter SemiBold\fs25\c&H68BFFF&\fsp1.2}SKYDIVE   /   OPERATOR
+Dialogue: 1,0:00:38.44,0:00:44.42,Base,,0,0,0,,{\pos(1246,829)\an6\fnHack\fs23\c&HCAB8A9&\fsp0}MESSAGE   7:39
+Dialogue: 1,0:00:38.44,0:00:44.42,Base,,0,0,0,,{\pos(57,886.0)\an4\fnInter Medium\fs42\c&HFAF8F6&\fsp0}Western Orbital destroyed; Marines attacking second
+Dialogue: 0,0:00:44.42,0:00:50.22,Base,,0,0,0,,{\an7\pos(31,818)\p1\c&H68BFFF&}m 0 0 l 6 0 6 111 0 111
+Dialogue: 1,0:00:44.42,0:00:50.22,Base,,0,0,0,,{\pos(59,829)\an4\fnInter SemiBold\fs25\c&H68BFFF&\fsp1.2}SKYDIVE   /   OPERATOR
+Dialogue: 1,0:00:44.42,0:00:50.22,Base,,0,0,0,,{\pos(1246,829)\an6\fnHack\fs23\c&HCAB8A9&\fsp0}MESSAGE   7:54
+Dialogue: 1,0:00:44.42,0:00:50.22,Base,,0,0,0,,{\pos(57,864.5)\an4\fnInter Medium\fs42\c&HFAF8F6&\fsp0}Southeast Orbital destroyed;
+Dialogue: 1,0:00:44.42,0:00:50.22,Base,,0,0,0,,{\pos(57,907.5)\an4\fnInter Medium\fs42\c&HFAF8F6&\fsp0}clearing remaining structures
+Dialogue: 0,0:00:50.22,0:00:54.06,Base,,0,0,0,,{\an7\pos(31,818)\p1\c&HFFDB76&}m 0 0 l 6 0 6 111 0 111
+Dialogue: 1,0:00:50.22,0:00:54.06,Base,,0,0,0,,{\pos(59,829)\an4\fnInter SemiBold\fs25\c&HFFDB76&\fsp1.2}CODEX   /   PLANNER
+Dialogue: 1,0:00:50.22,0:00:54.06,Base,,0,0,0,,{\pos(1246,829)\an6\fnHack\fs23\c&HCAB8A9&\fsp0}MESSAGE   8:18
+Dialogue: 1,0:00:50.22,0:00:54.06,Base,,0,0,0,,{\pos(57,886.0)\an4\fnInter Medium\fs42\c&HFAF8F6&\fsp0}Continue until visible result or session ends.
+Dialogue: 1,0:00:54.06,0:00:57.71,Base,,0,0,0,,{\pos(1245,36)\an6\fnHack\fs33\c&HFAF8F6&\fsp0}8:55
+Dialogue: 0,0:00:54.06,0:00:57.71,Base,,0,0,0,,{\an7\pos(31,818)\p1\c&HB3E979&}m 0 0 l 6 0 6 111 0 111
+Dialogue: 1,0:00:54.06,0:00:57.71,Base,,0,0,0,,{\pos(59,829)\an4\fnInter SemiBold\fs25\c&HB3E979&\fsp1.2}REPLAY RESULT
+Dialogue: 1,0:00:54.06,0:00:57.71,Base,,0,0,0,,{\pos(55,888)\an4\fnInter SemiBold\fs57\c&HFAF8F6&\fsp0}Victory in 8:55
+Dialogue: 1,0:00:54.06,0:00:57.71,Base,,0,0,0,,{\pos(1245,851)\an6\fnInter Medium\fs30\c&HFAF8F6&\fsp0}Codex planned. Skydive drove the mouse and keyboard.
+Dialogue: 1,0:00:54.06,0:00:57.71,Base,,0,0,0,,{\pos(1245,894)\an6\fnInter Medium\fs27\c&HD4C3B7&\fsp0}Screen only   /   626 inputs   /   70.1 input APM

@@ -16,7 +16,7 @@ fmt-check:
 # Lint shell and Python scripts
 lint:
     ruff check scripts/
-    shellcheck -S warning automaton-le-h2h/scripts/run_h2h.sh
+    shellcheck -S warning automaton-le-h2h/scripts/run_h2h.sh automaton-le-planner-experiments/scripts/*.sh
 
 # Validate benchmark JSON, transcripts, links, and hygiene (no secrets or raw traces)
 verify:
