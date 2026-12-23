@@ -1,0 +1,231 @@
+{
+  "map": "Simple Test Map 64x64",
+  "version": {
+    "m_flags": 1,
+    "m_major": 4,
+    "m_minor": 10,
+    "m_revision": 0,
+    "m_build": 75689,
+    "m_baseBuild": 75689
+  },
+  "result": "Unfinished",
+  "seconds": 112.19,
+  "totals": {
+    "scv": 7,
+    "marines": 1,
+    "depots": 2,
+    "barracks": 2,
+    "kills": 0,
+    "losses": 0,
+    "orders": 11,
+    "selections": 14
+  },
+  "checkpoints": {
+    "depot": 37.1,
+    "rax": 88.62,
+    "three_rax": null,
+    "scv19": 105.49,
+    "first_marine": 106.83,
+    "six_marines": null,
+    "first_kill": null
+  },
+  "initial": {
+    "CommandCenter": [
+      0.0
+    ],
+    "SCV": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "trained": {
+    "SCV": [
+      22.9,
+      35.0,
+      48.08,
+      60.18,
+      72.28,
+      84.38,
+      105.49
+    ],
+    "Marine": [
+      106.83
+    ]
+  },
+  "started": {
+    "SupplyDepot": [
+      15.67,
+      84.51
+    ],
+    "Barracks": [
+      42.19,
+      60.98,
+      78.84
+    ]
+  },
+  "finished": {
+    "SupplyDepot": [
+      37.1,
+      105.94
+    ],
+    "Barracks": [
+      88.62,
+      107.41
+    ]
+  },
+  "killed": {},
+  "lost": {},
+  "orders": [
+    10.76,
+    13.44,
+    18.97,
+    41.12,
+    42.19,
+    58.79,
+    60.13,
+    75.04,
+    81.74,
+    88.97,
+    93.35
+  ],
+  "selections": [
+    10.13,
+    11.74,
+    14.15,
+    37.81,
+    38.26,
+    41.74,
+    57.01,
+    59.42,
+    74.15,
+    75.76,
+    80.76,
+    83.71,
+    89.51,
+    93.79
+  ],
+  "stats": [
+    {
+      "at": 0.04,
+      "workers": 12,
+      "minerals": 50,
+      "supply": 12.0,
+      "cap": 15.0
+    },
+    {
+      "at": 7.14,
+      "workers": 12,
+      "minerals": 75,
+      "supply": 12.0,
+      "cap": 15.0
+    },
+    {
+      "at": 14.29,
+      "workers": 12,
+      "minerals": 15,
+      "supply": 13.0,
+      "cap": 15.0
+    },
+    {
+      "at": 21.43,
+      "workers": 12,
+      "minerals": 30,
+      "supply": 13.0,
+      "cap": 15.0
+    },
+    {
+      "at": 28.57,
+      "workers": 13,
+      "minerals": 105,
+      "supply": 14.0,
+      "cap": 15.0
+    },
+    {
+      "at": 35.71,
+      "workers": 14,
+      "minerals": 200,
+      "supply": 14.0,
+      "cap": 15.0
+    },
+    {
+      "at": 42.86,
+      "workers": 14,
+      "minerals": 20,
+      "supply": 15.0,
+      "cap": 23.0
+    },
+    {
+      "at": 50.0,
+      "workers": 15,
+      "minerals": 115,
+      "supply": 16.0,
+      "cap": 23.0
+    },
+    {
+      "at": 57.14,
+      "workers": 15,
+      "minerals": 200,
+      "supply": 16.0,
+      "cap": 23.0
+    },
+    {
+      "at": 64.29,
+      "workers": 16,
+      "minerals": 45,
+      "supply": 17.0,
+      "cap": 23.0
+    },
+    {
+      "at": 71.43,
+      "workers": 16,
+      "minerals": 130,
+      "supply": 17.0,
+      "cap": 23.0
+    },
+    {
+      "at": 78.57,
+      "workers": 17,
+      "minerals": 70,
+      "supply": 18.0,
+      "cap": 23.0
+    },
+    {
+      "at": 85.71,
+      "workers": 18,
+      "minerals": 65,
+      "supply": 18.0,
+      "cap": 23.0
+    },
+    {
+      "at": 92.86,
+      "workers": 18,
+      "minerals": 55,
+      "supply": 19.0,
+      "cap": 23.0
+    },
+    {
+      "at": 100.0,
+      "workers": 18,
+      "minerals": 95,
+      "supply": 20.0,
+      "cap": 23.0
+    },
+    {
+      "at": 107.14,
+      "workers": 19,
+      "minerals": 205,
+      "supply": 21.0,
+      "cap": 31.0
+    }
+  ]
+}

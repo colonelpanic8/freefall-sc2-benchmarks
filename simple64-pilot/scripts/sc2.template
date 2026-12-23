@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>StarCraft II · Simple64</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font:13px/1.42 var(--font-sans,system-ui),sans-serif;color:var(--foreground);font-variant-numeric:tabular-nums}
+main{--dim:var(--muted-foreground,GrayText);--tandem:var(--chart-2,teal);--solo:var(--chart-3,darkorange)}
+select{font:inherit;font-weight:580;background:var(--card);color:var(--foreground);border:1px solid var(--border);border-radius:var(--radius);padding:5px 7px;max-width:100%}
+.controls,.legend{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.controls{justify-content:space-between;gap:6px 10px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend b{font-weight:620}
+.dot{background:var(--line);width:9px;height:9px;border-radius:50%;display:inline-block}
+.legend span:nth-of-type(2) .dot{border-radius:1px}
+small,.muted,#units{font-size:12px;color:var(--dim)}
+#plot{height:177px;margin:4px 0 5px}
+svg{display:block;width:100%;height:177px;overflow:visible}
+svg text{font-size:11px;font-family:var(--font-sans);fill:var(--dim)}
+table{width:100%;border-spacing:0;white-space:nowrap;text-align:right}
+th,td{border-bottom:1px solid var(--border);padding:7px 4px}
+th{color:var(--dim);font-size:12px;font-weight:460}
+td:first-child,th:first-child{text-align:left;padding-left:0}
+td:last-child,th:last-child{padding-right:0}
+td:first-child{font-weight:590}
+#pick{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+#pick select{max-width:min(310px,100%)}
+tbody tr[data-active="yes"] td:first-child{color:var(--foreground)}
+tbody tr[data-active="no"]{color:var(--dim)}
+td:first-child .dot{margin-right:6px}
+tr.solo .dot{border-radius:1px}
+.tandem{--line:var(--tandem)}.solo{--line:var(--solo)}
+#note{margin:8px 0 10px;line-height:1.45}
+details{border-top:1px solid var(--border);padding:6px 0}
+summary{cursor:pointer;font-weight:550;line-height:1.8}
+#opening{white-space:pre-line;line-height:1.5;font-size:12.5px;margin:7px 0}
+#feed{max-height:262px;overflow-y:auto;overscroll-behavior:contain}
+.entry{display:grid;grid-template-columns:43px 1fr;border-bottom:1px solid var(--border);gap:8px;font-size:12px;padding:9px 3px 9px 0}
+.entry time{font:11px/1.7 var(--font-mono);text-align:right;color:var(--dim)}
+.entry span{font-size:11.5px;margin-left:7px;color:var(--dim)}
+.entry p{white-space:pre-line;overflow-wrap:anywhere;margin:4px 0 0}
+label{cursor:pointer}
+details .controls{margin:6px 0 1px}
+@media(max-width:490px){body{font-size:12px}.controls{gap:6px 8px}small,#units,.muted,th{font-size:11px}th,td{padding:5px 2px}#plot,svg{height:160px}th:nth-child(4),td:nth-child(4),th:nth-child(2),td:nth-child(2){display:none}.legend{gap:9px}.legend span{gap:4px}select{padding:4px}#units{line-height:1.25}}
+@media(max-width:335px){th:nth-child(3),td:nth-child(3){display:none}}
+#steps th,#steps td{display:table-cell!important}#steps td:first-child{font-weight:400}#steps td:nth-child(2){text-align:right}.muted{overflow-wrap:anywhere}#steps{margin-bottom:6px}
+</style></head>
+<body><main>
+<div class="controls"><div id="pick"><select id="round" aria-label="Match pair"></select><select id="metric" aria-label="Cumulative counts">
+<option value="marines">Marines trained</option><option value="barracks">Barracks completed</option><option value="scvs">SCVs trained</option><option value="kills">Enemy units and buildings destroyed</option><option value="orders">Orders in the replay</option><option value="inputs">Freefall inputs</option></select></div><div class="legend" id="legend"></div></div>
+<div id="plot"></div>
+<div class="controls"><span id="units"></span><small>Simple64 · Terran vs. Very Easy Terran</small></div>
+<table><thead><tr><th>Mode</th><th title="Completion of first Barracks">Barracks</th><th title="Sixth Marine trained">6 Marines</th><th title="Enemy units and structures destroyed versus own lost">Kills / losses</th><th title="Completed mouse and keyboard inputs per minute">Input APM</th><th>Result</th></tr></thead><tbody id="rows"></tbody></table>
+<p class="muted" id="note"></p>
+<details><summary id="steps-label">Build and attack timings</summary><table id="steps"><thead><tr><th>Milestone</th><th>Tandem</th><th>Solo</th></tr></thead><tbody id="milestones"></tbody></table><small>Base times mark the destruction of the enemy command building. A dash means that milestone wasn’t recorded.</small></details>
+<details><summary>Opening shared by both players</summary><div id="opening"></div></details>
+<details><summary id="heading"></summary><div class="controls"><label><input type="checkbox" id="waits"> Include silent reviews</label><small>Elapsed session time</small></div><div id="feed" tabindex="0" role="region" aria-label="Messages between the parent and Skydive"></div></details>
+</main>
+<script>
+const data=__DATA__;
+const q=id=>document.getElementById(id);
+function node(tag,parent,text,css){let elem=document.createElement(tag); if(text!=null)elem.textContent=text;if(css)elem.className=css;parent.append(elem);return elem}
+function clock(t){if(t==null)return '—';const s=Math.round(t);return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')}
+let runs=data.pairs[0].runs;
+data.pairs.forEach((pair,i)=>node('option',q('round'),'Pair '+(i+1)+' · '+pair.order+' first').value=i);
+if(data.pairs.length===1)q('round').hidden=true;
+function plot(){
+  const metric=q('metric').value, isInput=metric==='inputs';
+  q('units').textContent=isInput?'Time since connection':'Game time';
+  const box=q('plot'),w=box.clientWidth,h=box.clientHeight,L=29,R=w-10,T=10,B=h-23;
+  box.replaceChildren();q('legend').replaceChildren();
+  const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
+  svg.setAttribute('role','img');svg.setAttribute('aria-label',q('metric').selectedOptions[0].textContent+' over time for both modes');
+  box.append(svg);
+  function mark(tag,attrs,text){
+    const el=document.createElementNS(svg.namespaceURI,tag);
+    for(let [k,v] of Object.entries(attrs))el.setAttribute(k,v);
+    if(text!=null)el.textContent=text;
+    svg.append(el);return el;
+  }
+  const lengths=runs.map(d=>d.lines[metric].length);
+  const raw=Math.max(1,...lengths);
+  const step=[1,2,3,4,5,6,8,10,12,15,20,25,30,40,50,75,100,150,200,250,500,1000].find(s=>s*4>=raw)||Math.ceil(raw/4);
+  const top=Math.ceil(raw/step)*step;
+  const end=d=>isInput?d.duration:d.game;
+  const secs=Math.ceil(Math.max(...runs.map(end))/10)*10;
+  const X=t=>L+(R-L)*t/secs,Y=n=>B-(B-T)*n/top;
+  for(let qty=0;qty<=top;qty+=step){
+    mark('path',{d:'M'+L+' '+Y(qty)+'H'+R,stroke:'var(--border)',fill:'none'});
+    mark('text',{x:L-6,y:Y(qty)+4,'text-anchor':'end'},qty);
+  }
+  const tick=secs>340&&w<430?120:secs<130?30:60;
+  for(let t=0;t<=secs;t+=tick)mark('text',{x:X(t),y:h-4,'text-anchor':secs-t<20?'end':'middle'},clock(t));
+  for(let [index,d] of runs.entries()){
+    const vals=d.lines[metric],key=d.name.toLowerCase(),col='var(--'+key+')';
+    let legend=node('span',q('legend'),null,key);node('i',legend,null,'dot');legend.append(d.name+' ');node('b',legend,vals.length);
+    let path='M'+L+' '+B;vals.forEach((t,i)=>path+='H'+X(t)+'V'+Y(i+1));path+='H'+X(end(d));
+    const line=mark('path',{d:path,stroke:col,'stroke-width':2.15,'stroke-linejoin':'round',fill:'none'});
+    if(index)line.setAttribute('stroke-dasharray','5 2');
+    const x=X(end(d)),y=Y(vals.length);
+    if(!index)mark('circle',{cx:x,cy:y,r:3.6,fill:col});
+    else mark('rect',{x:x-3.3,y:y-3.3,width:6.6,height:6.6,fill:col});
+  }
+}
+function showRound(){
+  const index=Number(q('round').value);
+  runs=data.pairs[index].runs;
+  q('rows').replaceChildren();
+  for(let [idx,pair] of data.pairs.entries()){
+    for(let run of pair.runs){
+      const tr=node('tr',q('rows'),null,run.name.toLowerCase());
+      tr.dataset.active=idx===index?'yes':'no';
+      const who=node('td',tr);
+      node('i',who,'','dot');who.append((data.pairs.length===1?'':(idx+1)+' · ')+run.name);
+      for(let txt of [clock(run.check.rax),clock(run.check.six_marines),run.total.kills+' / '+run.total.losses,run.apm.toFixed(1),run.result==='Unfinished'?'Open':(run.result==='Victory'?'Win ':run.result+' ')+clock(run.game)])node('td',tr,txt);
+    }
+  }
+  const a=runs[0];
+  q('steps-label').textContent=(data.pairs.length===1?'':'Pair '+(index+1)+' · ')+'Build and attack timings';
+  q('milestones').replaceChildren();
+  for (let [key,label] of Object.entries({depot:'First Depot',rax:'First Barracks',scv19:'19th worker',three_rax:'Third Barracks',first_marine:'First Marine',six_marines:'Sixth Marine',first_kill:'First kill',main:'Enemy main destroyed',expansion:'Enemy expansion destroyed'})) {
+    const row=node('tr',q('milestones'));node('td',row,label);
+    for (let r of runs) node('td',row,clock(r.check[key]));
+  }
+  q('heading').textContent=(data.pairs.length===1?'':'Pair '+(index+1)+' · ')+'Parent log · '+a.accepted+' of '+a.sent+' messages received';
+  q('units').title='Seed '+data.pairs[index].seed;
+  showMessages();plot();
+}
+q('note').textContent=(data.pairs.length===1?'One game each. ':'Same opening for all games. ')+
+  'Each pair uses the same seed. Input APM counts clicks, presses, drags and holds per wall-clock minute through the end of play. The replays supply build times and results.'+(data.pairs.some(p=>p.runs.some(r=>r.result==='Unfinished'))?' Open means the match was still going at cutoff.':'');
+q('opening').textContent=data.opening;
+function showMessages(){
+  const feed=q('feed');feed.replaceChildren();
+  for(let [sec,speaker,detail,message] of runs[0].messages){
+    if(!message && !q('waits').checked)continue;
+    let row=node('div',feed,null,'entry');node('time',row,clock(sec));
+    let item=node('div',row);node('strong',item,speaker);node('span',item,detail);
+    if(message)node('p',item,message);
+  }
+  feed.scrollTop=0;
+}
+q('round').onchange=showRound;q('waits').onchange=showMessages;q('metric').onchange=plot;
+new ResizeObserver(plot).observe(q('plot'));showRound();
+</script></body></html>

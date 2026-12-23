@@ -1,0 +1,9 @@
+{
+  "run": "exp1-cont-vs-prio",
+  "map": "Melee/AutomatonLE.SC2Map",
+  "seed": 90421,
+  "max_minutes": 15,
+  "brief": "astra_tandem_plan_v2.md",
+  "red": {"label": "AstraContinuous", "mode": "continuous", "model": "gpt-6.3-astra", "effort": "low", "tier": "priority", "interval": 10},
+  "blue": {"label": "AstraPriorities", "mode": "priorities", "model": "gpt-6.3-astra", "effort": "low", "tier": "priority", "interval": 10}
+}

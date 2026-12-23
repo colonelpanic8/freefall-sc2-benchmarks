@@ -1,0 +1,9 @@
+{
+  "run": "exp2-sol-vs-astra",
+  "map": "Melee/AutomatonLE.SC2Map",
+  "seed": 90421,
+  "max_minutes": 15,
+  "brief": "astra_tandem_plan_v2.md",
+  "red": {"label": "SolUltrafast", "mode": "continuous", "model": "gpt-6.2-sol", "effort": "low", "tier": "ultrafast", "interval": 5},
+  "blue": {"label": "AstraPriority", "mode": "continuous", "model": "gpt-6.3-astra", "effort": "low", "tier": "priority", "interval": 10}
+}

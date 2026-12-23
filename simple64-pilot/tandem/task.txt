@@ -1,0 +1,23 @@
+StarCraft II 4.10 Simple64, Terran (red) vs Very Easy Terran AI. You have only the game window, mouse and keyboard, at 1280x720. Play continuously. Do not press Pause, F4-F12, or change the game speed. Fog of war is on.
+The PySC2 human display lists AVAILABLE HOTKEYS top left and SELECTION top right. Yellow text is not clickable. Each hotkey letter is a separate keypress, followed by a left click on terrain to place buildings or target an attack. Check resource and food totals top left. Commands appear only when available.
+Left click your large red central Command Center, press S to train an SCV. Drag a small box around red workers among blue mineral crystals. Press B then S then left-click open ground for a Supply Depot. When supply cap reaches 23, select mining workers, press B then B then left-click clear ground for a Barracks. Keep building away from minerals. Left click finished Barracks and press A to train Marines. Right click minerals to send selected workers mining. F1 selects idle workers. F2 selects army. For attack-move press A then left-click the enemy on the minimap. Minimap is bottom left. Your starting position is green and the enemy is diagonally opposite. Left-click minimap to move camera, right-click to send units. Check Available Actions when in doubt.
+
+Pregame strategy brief (advisory, adjust to the screen):
+**Opening — one-base mass Marines**
+
+- Immediately train SCVs (50 minerals each). Rally to minerals and maintain continuous production until 19–20 workers.
+- At 14/15 supply, build a Supply Depot (100 minerals, +8 supply). Leave the exit open.
+- Once it finishes, build a Barracks (150 minerals). Add a second and third whenever you have 150 spare minerals.
+- Skip gas, upgrades and expansion. Return builders to mining.
+- Scout with one SCV toward the diagonally opposite corner. Simple64 spawns are northwest and southeast.
+
+**Production and attack**
+
+- Train Marines (50 minerals, 1 supply) continuously from every completed Barracks. Rally them together outside your base.
+- Check production every 10–15 seconds. Start another Depot whenever four supply remain.
+- Attack-move toward the enemy with 6–8 Marines, ideally around 3 minutes. Continue producing and send reinforcements in groups.
+- If supply-blocked, immediately build a Depot. If placement fails, try open ground nearby. If accumulating 300+ minerals, add another Barracks.
+- If repelled, regroup with 10–12 Marines and attack again.
+
+**Sources**
+Play StarCraft II as Terran to win the skirmish. Use the opening brief to develop an economy and mass Marines, attack the enemy base and reinforce. React to the live screen. Continue until the match or session ends. Use only the visible window, mouse and keyboard. No game API or external input scripts.

@@ -1,0 +1,36 @@
+StarCraft II   /   continuous   /   seconds from Freefall session start
+
+Messages show the text delivered on the wire, with the queue split into lines.
+A receipt confirms delivery. Silent reviews keep the current orders active.
+
+   8.85  Parent   set_plan · 8.27s review · receipt in 20 ms
+  [Planner] Directive: Play continuously to win using only visible game controls. No pause, F4–F12 or speed changes. Maintain SCVs to 19–20, mining and Marine production from all Barracks. Check supply and queues every 10–15 seconds. Skip gas. Reinforce attacks at SE minimap (134,676), regroup if repelled and clear remaining enemy buildings. Adapt to threats and keep playing until match or session ends. Report result.
+    1. Select Command Center and press S now. Rally to minerals and queue another SCV when affordable.
+    2. Build Depot on clear ground east of Command Center at 100 minerals. Keep training SCVs.
+    3. At 23 cap start Barracks immediately, then add two more as funds allow. Return idle builders to minerals.
+    4. Queue Marines continuously, add Depots with four supply left and attack-move SE with 6–8 Marines.
+
+  13.68  Parent   wait_for_update · 3.07s review · no message
+  23.78  Parent   wait_for_update · 3.04s review · no message
+  35.65  Parent   update_queue · 4.79s review · receipt in 16 ms
+  [Planner] Directive: Play continuously to win using only visible game controls. No pause, F4–F12 or speed changes. Maintain SCVs to 19–20, mining and Marine production from all Barracks. Check supply and queues every 10–15 seconds. Skip gas. Reinforce attacks at SE minimap (134,676), regroup if repelled and clear remaining enemy buildings. Adapt to threats and keep playing until match or session ends. Report result.
+    1. Press S now for next SCV, then use finished Depot builder to start Barracks on open ground southeast at 150 minerals.
+    2. Keep SCVs going to 19–20 and add second and third Barracks as funds allow. Build Depot at 19/23.
+    3. Train Marines from every finished Barracks and attack-move SE (134,676) at 6–8 Marines. Keep reinforcing.
+
+  44.43  Parent   wait_for_update · 3.54s review · no message
+  55.05  Parent   update_queue · 4.13s review · receipt in 221 ms
+  [Planner] Directive: Play continuously to win using only visible game controls. No pause, F4–F12 or speed changes. Maintain SCVs to 19–20, mining and Marine production from all Barracks. Check supply and queues every 10–15 seconds. Skip gas. Reinforce attacks at SE minimap (134,676), regroup if repelled and clear remaining enemy buildings. Adapt to threats and keep playing until match or session ends. Report result.
+    1. Select a mining SCV now and place second Barracks around (720,600) at 150 minerals.
+    2. Queue next SCVs to 19–20, add third Barracks and Depot at 19/23. Return finished builders to mining.
+    3. Start Marines as each Barracks finishes, maintain queues and attack-move SE (134,676) with 6–8.
+
+  64.04  Parent   wait_for_update · 3.00s review · no message
+  76.49  Parent   update_queue · 5.42s review · receipt in 22 ms
+  [Planner] Directive: Play continuously to win using only visible game controls. No pause, F4–F12 or speed changes. Maintain SCVs to 19–20, mining and Marine production from all Barracks. Check supply and queues every 10–15 seconds. Skip gas. Reinforce attacks at SE minimap (134,676), regroup if repelled and clear remaining enemy buildings. Adapt to threats and keep playing until match or session ends. Report result.
+    1. Select miner and place third Barracks near (1100,280) at 150 minerals.
+    2. Start second Depot at next 100 minerals. Queue Marines immediately when east Barracks finishes, then south. Finish 19–20 SCVs.
+    3. Keep all Barracks training, send idle builders mining, F2 attack-move SE (134,676) with 6–8 Marines and reinforce.
+
+  84.42  Parent   wait_for_update · 3.23s review · no message
+  94.31  Parent   wait_for_update · 2.99s review · no message

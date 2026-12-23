@@ -1,0 +1,121 @@
+StarCraft II   /   tandem   /   seconds from Freefall session start
+
+Messages show the text delivered on the wire, with the queue split into lines.
+A receipt confirms delivery. Silent reviews keep the current orders active.
+
+   9.03  Parent   set_plan · 8.43s review · receipt in 34 ms
+  [Planner] Directive: Play continuously to win this match using only the visible game window and normal mouse and keyboard. Follow the brief and adapt to live conditions. No pause, F4–F12, speed changes, scripts or APIs. Check supply, idle SCVs and production every 10–15 seconds. Spend spare minerals on Barracks and Marines. Regroup with 10–12 if repelled. Clear remaining enemy buildings and stop on match or session end, reporting the result.
+    1. Select Command Center and press S now. Rally to blue minerals and keep SCVs training to 19–20 workers.
+    2. At 100 minerals send one worker to build a Depot on open ground east of the Command Center. Keep others mining.
+    3. At 23 cap build Barracks immediately, then add two more as funds allow. Return idle workers to minerals.
+    4. Train Marines continuously, add Depots with four supply left and scout southeast with one worker.
+    5. Attack-move 6–8 Marines to southeast minimap (134,676). Keep training and reinforcing until victory.
+
+  13.57  Parent   wait_for_update · 2.93s review · no message
+  25.54  Parent   wait_for_update · 4.87s review · no message
+  36.23  Parent   update_queue · 5.44s review · receipt in 33 ms
+  [Planner] Directive: Play continuously to win this match using only the visible game window and normal mouse and keyboard. Follow the brief and adapt to live conditions. No pause, F4–F12, speed changes, scripts or APIs. Check supply, idle SCVs and production every 10–15 seconds. Spend spare minerals on Barracks and Marines. Regroup with 10–12 if repelled. Clear remaining enemy buildings and stop on match or session end, reporting the result.
+    1. Press S now to queue the next SCV. Use the Depot builder for a Barracks as soon as cap reaches 23 and minerals reach 150.
+    2. Keep SCVs training to 19–20 and add second and third Barracks. Start next Depot at 19/23.
+    3. Train Marines from each Barracks, scout SE and attack-move 6–8 Marines to (134,676). Reinforce continuously.
+
+  44.84  Parent   wait_for_update · 4.02s review · no message
+  54.66  Parent   update_queue · 3.72s review · receipt in 27 ms
+  [Planner] Directive: Play continuously to win this match using only the visible game window and normal mouse and keyboard. Follow the brief and adapt to live conditions. No pause, F4–F12, speed changes, scripts or APIs. Check supply, idle SCVs and production every 10–15 seconds. Spend spare minerals on Barracks and Marines. Regroup with 10–12 if repelled. Clear remaining enemy buildings and stop on match or session end, reporting the result.
+    1. Take a mining SCV now and start second Barracks on clear ground south of CC at 150 minerals.
+    2. Queue SCVs to 19–20, build third Barracks and next Depot before cap. Scout southeast with a spare SCV.
+    3. Start Marines at first Barracks around 1:30 and keep all producing. Attack-move 6–8 to (134,676) then reinforce.
+
+  66.42  Parent   update_queue · 5.36s review · receipt in 18 ms
+  [Planner] Directive: Play continuously to win this match using only the visible game window and normal mouse and keyboard. Follow the brief and adapt to live conditions. No pause, F4–F12, speed changes, scripts or APIs. Check supply, idle SCVs and production every 10–15 seconds. Spend spare minerals on Barracks and Marines. Regroup with 10–12 if repelled. Clear remaining enemy buildings and stop on match or session end, reporting the result.
+    1. Use selected SCVs to place second Barracks near (675,590) with B B and left click. Check for 150 mineral drop.
+    2. Queue two SCVs at Command Center. Use another worker for third Barracks and start next Depot at 19 supply.
+    3. Train Marines continuously as Barracks finish. Scout and attack SE (134,676) with 6–8 Marines, reinforce.
+
+  73.91  Parent   wait_for_update · 2.82s review · no message
+  83.87  Parent   wait_for_update · 2.76s review · no message
+  94.65  Parent   wait_for_update · 3.43s review · no message
+ 104.66  Parent   wait_for_update · 3.40s review · no message
+ 114.55  Parent   wait_for_update · 3.23s review · no message
+ 126.35  Parent   update_queue · 4.91s review · receipt in 20 ms
+  [Planner] Directive: Play continuously to win this match using only the visible game window and normal mouse and keyboard. Follow the brief and adapt to live conditions. No pause, F4–F12, speed changes, scripts or APIs. Check supply, idle SCVs and production every 10–15 seconds. Spend spare minerals on Barracks and Marines. Regroup with 10–12 if repelled. Clear remaining enemy buildings and stop on match or session end, reporting the result.
+    1. Press A twice at selected idle Barracks now, then queue Marines at upper right (1000,280). Keep all three training.
+    2. Return idle builders to minerals, start another Depot at 26–27 supply.
+    3. Check F2 count around 2:35. Attack-move 6–8 Marines to SE (134,676), keep producing and send reinforcements.
+
+ 134.33  Parent   wait_for_update · 2.86s review · no message
+ 144.91  Parent   wait_for_update · 3.32s review · no message
+ 155.77  Parent   update_queue · 4.06s review · receipt in 22 ms
+  [Planner] Directive: Play continuously to win this match using only the visible game window and normal mouse and keyboard. Follow the brief and adapt to live conditions. No pause, F4–F12, speed changes, scripts or APIs. Check supply, idle SCVs and production every 10–15 seconds. Spend spare minerals on Barracks and Marines. Regroup with 10–12 if repelled. Clear remaining enemy buildings and stop on match or session end, reporting the result.
+    1. Top up Marine queues at lower and middle Barracks now. Check F2 count and attack-move to (134,676) with next batch at 6–8.
+    2. While marching keep all three producing, send idle SCVs mining and add Depot at 34/39.
+    3. Reinforce via F2 attack-move every batch and check the southeast fight.
+
+ 165.61  Parent   wait_for_update · 3.78s review · no message
+ 175.39  Parent   wait_for_update · 3.53s review · no message
+ 185.83  Parent   update_queue · 3.86s review · receipt in 27 ms
+  [Planner] Directive: Play continuously to win this match using only the visible game window and normal mouse and keyboard. Follow the brief and adapt to live conditions. No pause, F4–F12, speed changes, scripts or APIs. Check supply, idle SCVs and production every 10–15 seconds. Spend spare minerals on Barracks and Marines. Regroup with 10–12 if repelled. Clear remaining enemy buildings and stop on match or session end, reporting the result.
+    1. Queue two Marines at selected Barracks, then F2 A minimap (134,676) to bring fresh Marines into the push.
+    2. Return NW (46,583), start Depot now, refill other Barracks and add fourth Barracks with spare minerals.
+    3. Check battle, keep sending batches to attack through blue base and clear all buildings.
+
+ 197.35  Parent   wait_for_update · 5.25s review · no message
+ 207.46  Parent   update_queue · 5.24s review · receipt in 28 ms
+  [Planner] Directive: Play continuously to win this match using only the visible game window and normal mouse and keyboard. Follow the brief and adapt to live conditions. No pause, F4–F12, speed changes, scripts or APIs. Check supply, idle SCVs and production every 10–15 seconds. Spend spare minerals on Barracks and Marines. Regroup with 10–12 if repelled. Clear remaining enemy buildings and stop on match or session end, reporting the result.
+    1. Queue 2–3 Marines per finished Barracks while home. Spend remaining 150 on fourth Barracks in open area east of base.
+    2. Send all fresh Marines toward (134,676) with F2 A or box groups if F2 fails. Inspect front for surviving defenders.
+    3. Maintain production, add supply before 43/47 and press through enemy base.
+
+ 216.80  Parent   update_queue · 4.46s review · receipt in 24 ms
+  [Planner] Directive: Play continuously to win this match using only the visible game window and normal mouse and keyboard. Follow the brief and adapt to live conditions. No pause, F4–F12, speed changes, scripts or APIs. Check supply, idle SCVs and production every 10–15 seconds. Spend spare minerals on Barracks and Marines. Regroup with 10–12 if repelled. Clear remaining enemy buildings and stop on match or session end, reporting the result.
+    1. Confirm fourth Barracks starts, refill Marine queues and set common rally for all Barracks to safe ground on route near (106,610).
+    2. First wave took heavy losses. Gather 10–12 Marines together before advancing again. Avoid feeding small groups.
+    3. Attack-move the concentrated force through west entrance toward (134,676). Watch fight, maintain production and Depots.
+
+ 225.63  Parent   wait_for_update · 3.16s review · no message
+ 238.11  Parent   update_queue · 5.52s review · receipt in 21 ms
+  [Planner] Directive: Play continuously to win this match using only the visible game window and normal mouse and keyboard. Follow the brief and adapt to live conditions. No pause, F4–F12, speed changes, scripts or APIs. Check supply, idle SCVs and production every 10–15 seconds. Spend spare minerals on Barracks and Marines. Regroup with 10–12 if repelled. Clear remaining enemy buildings and stop on match or session end, reporting the result.
+    1. Check surviving Marines at enemy west ramp (96,686) and attack-move into nearby blue units if still engaged.
+    2. Keep gathering next 10–12 at (106,610). Clear nearby blue scout if threatening. Refill Barracks and add supply while gathering.
+    3. Box rallied Marines and attack-move together to (134,676), reinforce from all four Barracks.
+
+ 245.65  Parent   wait_for_update · 2.94s review · no message
+ 255.96  Parent   wait_for_update · 3.13s review · no message
+ 267.87  Parent   update_queue · 4.92s review · receipt in 21 ms
+  [Planner] Directive: Play continuously to win this match using only the visible game window and normal mouse and keyboard. Follow the brief and adapt to live conditions. No pause, F4–F12, speed changes, scripts or APIs. Check supply, idle SCVs and production every 10–15 seconds. Spend spare minerals on Barracks and Marines. Regroup with 10–12 if repelled. Clear remaining enemy buildings and stop on match or session end, reporting the result.
+    1. Send the rallied Marines at (106,610) now to reinforce the six already inside. Attack-move through (134,676) toward blue mineral line.
+    2. Keep training at all four Barracks. Send each new group in and add another Depot before 50/55.
+    3. Clear enemy defenders and workers, then production, Command Center, Refineries and Depots.
+
+ 276.06  Parent   wait_for_update · 2.99s review · no message
+ 288.33  Parent   update_queue · 5.14s review · receipt in 21 ms
+  [Planner] Directive: Play continuously to win this match using only the visible game window and normal mouse and keyboard. Follow the brief and adapt to live conditions. No pause, F4–F12, speed changes, scripts or APIs. Check supply, idle SCVs and production every 10–15 seconds. Spend spare minerals on Barracks and Marines. Regroup with 10–12 if repelled. Clear remaining enemy buildings and stop on match or session end, reporting the result.
+    1. Box arriving Marines with front group and attack-move beyond the repairing workers toward (143,681). Clear defenders and mineral line.
+    2. Send more rallied Marines, maintain four Barracks and supply. Destroy southeast buildings.
+    3. Blue expansion spotted at southwest (38,688). Send a fresh group there to clear it too.
+
+ 297.55  Parent   wait_for_update · 4.24s review · no message
+ 307.04  Parent   wait_for_update · 3.60s review · no message
+ 321.52  Parent   wait_for_update · 7.96s review · no message
+ 329.54  Parent   wait_for_update · 5.85s review · no message
+ 338.74  Parent   update_queue · 4.93s review · receipt in 29 ms
+  [Planner] Directive: Play continuously to win this match using only the visible game window and normal mouse and keyboard. Follow the brief and adapt to live conditions. No pause, F4–F12, speed changes, scripts or APIs. Check supply, idle SCVs and production every 10–15 seconds. Spend spare minerals on Barracks and Marines. Regroup with 10–12 if repelled. Clear remaining enemy buildings and stop on match or session end, reporting the result.
+    1. Check SW (38,688) now and send rallied reinforcements to clear that base including west Refinery (19,679).
+    2. After SE Refineries fall, direct SE Marines to both lowered Depots (123,660). Check for lifted buildings.
+    3. Maintain Marine production and supply while sweeping remaining blue markers to victory.
+
+ 347.73  Parent   wait_for_update · 3.80s review · no message
+ 357.76  Parent   wait_for_update · 3.80s review · no message
+ 368.85  Parent   update_queue · 4.77s review · receipt in 21 ms
+  [Planner] Directive: Play continuously to win this match using only the visible game window and normal mouse and keyboard. Follow the brief and adapt to live conditions. No pause, F4–F12, speed changes, scripts or APIs. Check supply, idle SCVs and production every 10–15 seconds. Spend spare minerals on Barracks and Marines. Regroup with 10–12 if repelled. Clear remaining enemy buildings and stop on match or session end, reporting the result.
+    1. Inspect bottom edge of southwest base near minimap (17,714) for partial building visible at screen x250. Sweep with local Marines.
+    2. Send rallied group to scout northeast minerals (144,570) for hidden expansion. Sweep center and map edges with separate groups.
+    3. Check southeast for any surviving or lifted buildings, focus any blue markers and continue until game ends.
+
+ 375.94  Skydive  [To Planner] Game display went black; result not visible.
+ 377.54  Parent   message_skydive · 3.33s review · receipt in 30 ms
+  [Planner] Message: Screen turned black after both blue bases disappeared. Report any observed match result or session end. Do not send inputs on a blank screen or start another match.
+
+ 382.81  Parent   finish_task · 3.54s review · receipt in 23 ms
+  [Planner] Hold. Stop work, release held inputs and wait for a new directive.
+

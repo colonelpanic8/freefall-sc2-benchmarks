@@ -14,6 +14,10 @@ reproducible harness scripts evaluating `freefall`'s continuous strategic planne
   vs. Solo Skydive, both `--reasoning-effort none`) across Games 1–4, with blind pre-game
   strategy plans (`plans/`), 2-player loopback harness scripts (`scripts/`), replays,
   metrics, transcripts, screenshots, and standalone HTML/PNG charts.
+- `automaton-le-planner-experiments/` — Suite 3: planner-vs-planner matches on Automaton LE comparing
+  modes, models and `freefall` builds, with the build-vs-build harness.
+- `simple64-pilot/` — Early Very Easy and Insane runs. Not a ranking.
+- `launcher/` — NixOS launcher for the engine. `patches/` — unmerged experimental `freefall` source.
 - `scripts/verify_repo.py` — Offline integrity, link, and secret/hygiene validator.
 - `flake.nix`, `.envrc`, `justfile` — Nix development shell and verification recipes.
 

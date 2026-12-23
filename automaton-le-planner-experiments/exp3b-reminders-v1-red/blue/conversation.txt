@@ -1,0 +1,487 @@
+   6.28s  Review   5.58s · set_plan
+   6.28s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Train SCVs continuously now, rally to minerals and confirm workers mining. Locate ramp toward western natural. 2. At 14 supply start raised Depot at top of ramp leaving space for adjacent Barracks. Use [ for idle workers. 3. At 16 start Barracks tight against Depot then Refinery near CC; put 3 SCVs on gas when built. Report ramp and build progress.
+   6.32s  Receipt  34 ms for message at 6.28s
+  12.64s  Review   1.89s · wait_for_update
+  20.97s  Skydive  SCVs mining; one queued. Depot started at western plateau edge; ramp exact location still unclear in fog.
+  22.56s  Review   1.78s · wait_for_update
+  29.60s  Review   3.76s · wait_for_update
+  40.19s  Review   4.23s · update_queue
+  40.19s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Move an SCV toward west Depot now; start Barracks adjacent as soon as Depot finishes and 150 minerals available. 2. Resume SCVs at 23 cap and start Refinery on nearest geyser at 75 minerals. Add 2 miners to builder upon completion. 3. Use [ for idle builders; check west ramp location and report Barracks progress.
+  40.22s  Receipt  34 ms for message at 40.19s
+  48.80s  Review   2.82s · wait_for_update
+  59.50s  Review   3.50s · update_queue
+  59.50s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Selected SCV: start Barracks immediately on open ground right of Depot; confirm foundation. 2. Return to main, queue 3 SCVs and build Refinery now. Assign 3 miners once complete. 3. Use [ for idle builders; start second Depot at 18 supply. Queue Marine when Barracks completes.
+  59.56s  Receipt  55 ms for message at 59.50s
+  62.21s  Skydive  Barracks foundation started beside Depot.
+  65.08s  Review   2.80s · wait_for_update
+  67.06s  Skydive  Refinery started; 3 SCVs queued. Barracks building.
+  71.86s  Review   4.52s · update_queue
+  71.86s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Start second raised Depot closing west approach beside Barracks. Use [ to return idle builders to mining. 2. Assign two more SCVs to first Refinery on completion for 3 total; check gas rises. 3. Train Marine immediately on Barracks completion, rally inside west approach. Upgrade CC to Orbital as SCV queue clears, then MULE minerals.
+  71.87s  Receipt  16 ms for message at 71.86s
+  73.97s  Skydive  Second Depot ordered beside Barracks.
+  76.58s  Review   2.57s · wait_for_update
+  88.36s  Review   4.33s · update_queue
+  88.36s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Set first Refinery to 3 miners as it completes; verify gas rising. Return spare idle builders via [ to minerals. 2. Train first Marine when Barracks finishes and rally inside west approach. Start Orbital as soon as CC free and Barracks done. 3. MULE safe minerals on Orbital completion; continue Marines and SCVs. Reserve 150 minerals for Factory at 100 gas.
+  88.41s  Receipt  48 ms for message at 88.36s
+  94.75s  Skydive  Refinery complete; gas rising (4). Two workers directed in; selecting third.
+  97.02s  Review   2.97s · wait_for_update
+ 102.43s  Skydive  Waiting for directive; SCV selected. 465 minerals, 24 gas, 18/31 supply.
+ 102.49s  Review   3.37s · wait_for_update
+ 108.41s  Review   4.22s · update_queue
+ 108.41s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Use selected SCV to build second Refinery on geyser above CC. Check first gas has 3 miners. 2. Select west Barracks and queue 3 Marines on completion; rally inside west approach. Upgrade CC to Orbital immediately once available. 3. At 100 gas start Factory southwest of CC leaving add-on space right. Use [ to return idle builders to mining; MULE and resume SCVs when Orbital ready.
+ 108.45s  Receipt  48 ms for message at 108.41s
+ 113.71s  Skydive  Refinery building; Orbital morph started. Barracks rally set; one Marine started, repeat presses did not queue more. First gas worker count not displayed; gas income is ticking.
+ 117.80s  Review   3.99s · update_queue
+ 117.80s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Send selected idle SCV and one mineral miner to second Refinery when complete, plus its builder. Train another Marine. 2. At 100 gas start Factory southwest of CC with clear add-on space right. Start Tech Lab when built. 3. MULE safe minerals and train SCVs once Orbital ready. Use [ for idle builders, ] to gather Marines inside west approach.
+ 117.85s  Receipt  47 ms for message at 117.80s
+ 126.75s  Review   2.82s · wait_for_update
+ 131.12s  Skydive  Factory placed southwest with space east; Orbital and second refinery still morphing/building. Two SCVs ordered toward second gas; one Marine completed, another queued.
+ 136.18s  Review   4.97s · update_queue
+ 136.18s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. When Orbital completes MULE safe minerals and queue 2 SCVs. Check second gas mining and use [ to return idle workers to minerals. 2. Locate west ramp near Barracks, gather Marines via ] just inside and keep training Marines. Report wall gaps. 3. Start Factory Tech Lab immediately upon completion, then first Tank at 125 gas.
+ 136.21s  Receipt  26 ms for message at 136.18s
+ 140.33s  Skydive  Orbital complete; MULE called and two SCVs queued. Second gas has visible workers cycling. One Marine at west rally, next in production. Ramp/wall gap not fully visible from this camera.
+ 141.47s  Skydive  West view shows Barracks flanked by two depots but wide open space below it; wall not sealed. One Marine nearby.
+ 142.52s  Review   2.16s · wait_for_update
+ 150.51s  Review   5.09s · update_queue
+ 150.51s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Queue Marines and build Bunker at west gap near Marine between Barracks and Factory; leave Factory east side clear. 2. Start Tech Lab as soon as Factory completes, then first Tank at 125 gas. 3. Gather Marines with ] and load Bunker when ready. Keep SCVs training, [ for idles; start Depot at 25 supply.
+ 150.55s  Receipt  33 ms for message at 150.51s
+ 154.14s  Skydive  Factory 48%; bunker placed west. Barracks has one Marine queued behind current.
+ 156.26s  Review   2.03s · wait_for_update
+ 166.40s  Review   2.09s · wait_for_update
+ 168.33s  Skydive  Depot ordered at 25 supply; Factory 81%, bunker 35% earlier. Three Marines visible.
+ 173.41s  Review   4.01s · update_queue
+ 173.41s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Start Factory Tech Lab immediately on completion; queue first Tank as soon as Lab finishes. 2. Load west Bunker with ] Marines when complete. Keep Marines and SCVs training, [ for idle miners. 3. After first Tank funded save 400 for second CC. Locate natural west of bunker and report ramp and any contacts.
+ 173.62s  Receipt  204 ms for message at 173.41s
+ 179.99s  Skydive  West natural mineral line lies beyond main cliff; ramp not yet visible, natural in fog, no contacts seen. Factory Tech Lab started.
+ 181.29s  Review   1.87s · wait_for_update
+ 186.50s  Review   2.01s · wait_for_update
+ 187.23s  Skydive  Bunker loaded with four Marines; Tech Lab still building.
+ 193.82s  Review   4.27s · update_queue
+ 193.82s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Queue first Tank as soon as Tech Lab finishes. Siege it just east of loaded Bunker on completion. 2. At 400 minerals after Tank starts, build second CC on main high ground south of Factory for later lift to west natural. 3. Keep Marines and SCVs training as supply opens, [ idle workers to minerals. Use ] to check mobile army count.
+ 193.84s  Receipt  23 ms for message at 193.82s
+ 195.87s  Skydive  Tank command sent; checking production.
+ 196.19s  Skydive  First Tank started. Saving to 400 for CC.
+ 197.52s  Skydive  ] appears to select no mobile army; bunker holds Marines. No enemy visible.
+ 197.77s  Review   1.84s · wait_for_update
+ 201.30s  Skydive  Mobile army now 1 Marine; four in bunker as previously loaded.
+ 205.32s  Review   4.33s · update_queue
+ 205.32s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Start second CC on clear main ground south of Factory at 400 minerals. Send [ idle SCVs to minerals. 2. Start Depot next, then second Tank. Siege first Tank just east of Bunker when ready; screen with Marines. 3. Resume SCVs and Marines, start Starport in open main space at next 150 minerals. Check ] army count.
+ 205.34s  Receipt  22 ms for message at 205.32s
+ 207.68s  Review   1.64s · wait_for_update
+ 208.64s  Skydive  Second CC ordered south of Factory. Saving for Depot.
+ 214.61s  Review   3.51s · wait_for_update
+ 218.08s  Skydive  Depot ordered. First Tank ~65%, rallied east of bunker. CC building.
+ 218.92s  Skydive  Mobile army 2 Marines, screening bunker. No enemy visible.
+ 219.94s  Review   1.76s · wait_for_update
+ 227.49s  Review   4.24s · update_queue
+ 227.49s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Use ] to locate first Tank when out; siege just east of full Bunker with Marines in front. Start second Tank at 150 minerals. 2. Send [ idle workers to minerals. Start Starport next on clear main ground with addon room; keep SCVs and Marines training. 3. At 50 Orbital energy scan Red main (13,660) and report production, air tech and army.
+ 227.51s  Receipt  28 ms for message at 227.49s
+ 229.68s  Skydive  First Tank sieged just east of bunker; 2 Marines nearby. Saving for second Tank.
+ 233.01s  Review   3.28s · wait_for_update
+ 234.56s  Skydive  Second Tank started; saving for Starport. Scan pending Orbital energy.
+ 237.68s  Review   2.89s · wait_for_update
+ 249.91s  Review   5.00s · update_queue
+ 249.91s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Start Starport now on open ground south of Bunker with addon space. Use [ for idle builders. 2. Queue SCV and Marine, start Depot at 41 supply. Send one Marine toward west natural to reveal ramp and check landing site; retreat on contact. 3. Scan Red main (13,660) at 50 energy; report tech and army. Use ] to check Tank 2; siege it covering natural approach and queue Tank 3.
+ 249.94s  Receipt  23 ms for message at 249.91s
+ 253.69s  Skydive  Starport started, SCV and Marine queued. Army: 3 Marines, 1 sieged Tank; Tank 2 still producing. Orbital 40 energy.
+ 258.24s  Review   4.53s · update_queue
+ 258.24s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Check red minimap contact (132,615) southwest of home now. Report units; hold Marines near Bunker, no chase. Siege Tank 2 covering that approach. 2. Use [ to start Depot at 100 minerals. Queue Tank 3 and Marine; check ] counts. 3. Scan Red main (13,660) at 50 energy if no cloaked threat at home. Report production and army.
+ 258.26s  Receipt  22 ms for message at 258.24s
+ 259.17s  Skydive  Contact area remains fogged; no units visible there. Scout is en route.
+ 261.39s  Review   2.11s · wait_for_update
+ 261.56s  Skydive  Depot started. Army now 4 Marines, 1 sieged Tank; Tank 2 not yet finished.
+ 266.15s  Skydive  Scan: Red Orbital, Barracks, Factory with addon, Starport, two Refineries; at least one sieged Tank at bottom edge. No large army visible in scan.
+ 267.98s  Skydive  Tank 2 completed and commanded to siege beside Bunker. Tank 3 awaiting 150 minerals; Marine queued.
+ 268.30s  Review   3.97s · wait_for_update
+ 273.12s  Skydive  Tank 3 started. Queue complete; both Tanks sieged near Bunker.
+ 275.70s  Review   6.30s · update_queue
+ 275.70s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Train Viking now against Red Starport. Send it to reveal west natural and nearby ramp, stay over friendly siege cover. Report contacts and landing site. 2. Queue Tank 3 at next 150 minerals. Use Ctrl+[ to return idle SCVs to main minerals; keep SCVs training. 3. Keep Marines near main minerals against air. Check ] counts and second CC completion.
+ 275.72s  Receipt  24 ms for message at 275.70s
+ 278.71s  Skydive  Army 5 Marines, 2 sieged Tanks. Tank 3 already producing; SCV restarted. Starport appears unfinished.
+ 279.33s  Skydive  Second CC 94% complete. Viking awaits Starport completion and minerals.
+ 279.43s  Review   3.65s · update_queue
+ 279.43s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Tank 3 confirmed producing; skip duplicate. Ctrl+[ return idle workers to minerals. Train Viking at 150 and rally over west natural for sight. 2. Move loose Marines to guard main minerals. Check ] counts and second CC build progress. 3. Start Engineering Bay at next 125 minerals, keep SCVs training. Report natural contacts and landing space when Viking arrives.
+ 279.45s  Receipt  21 ms for message at 279.43s
+ 282.94s  Review   2.11s · wait_for_update
+ 283.93s  Skydive  Second CC now complete. Marines moving to minerals. Starport still under construction.
+ 285.82s  Skydive  Ready and waiting for directive. Starport construction just started; 45/70 supply.
+ 291.47s  Review   5.58s · update_queue
+ 291.47s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Start Engineering Bay at 125 minerals inside main. Use [ for idle builders, return extras to mining. 2. Lift second CC and move just west over cliff toward natural under Tank cover. Check landing site and approach; land by minerals if clear, pull back if contested. 3. Train Marine and SCV, siege Tank 3 covering natural. Queue Viking when Starport finishes; check ] counts.
+ 291.49s  Receipt  18 ms for message at 291.47s
+ 296.52s  Skydive  Army count: 6 Marines, 2 sieged Tanks; third Tank not yet present. Second CC flying west; Marine and SCV queued.
+ 297.37s  Skydive  Natural landing site currently fogged, no visible enemy. CC approaching to reveal.
+ 297.65s  Review   1.73s · wait_for_update
+ 300.50s  Skydive  Engineering Bay started. CC crossing west toward natural; no threats visible.
+ 304.56s  Review   3.58s · wait_for_update
+ 315.11s  Review   4.11s · update_queue
+ 315.11s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Land CC at clear natural by blue minerals now; rally to minerals and upgrade Orbital at 150. Keep main SCVs training. 2. Check ] army; siege Tank 3 covering west approach to natural. Transfer excess main mineral workers and [ idles to natural once covered. 3. Train Viking as Starport finishes, Marine and Tank 4 as funds allow. Build main mineral turret once Engineering Bay completes.
+ 315.13s  Receipt  21 ms for message at 315.11s
+ 317.85s  Skydive  CC is hovering at natural; land hotkey attempts have not taken effect. Retrying.
+ 318.92s  Skydive  Army now 7 Marines, 1 mobile Tank, 2 sieged Tanks. Natural remains clear.
+ 321.17s  Review   3.28s · update_queue
+ 321.17s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Flying CC HUD shows lowercase L for Land. Press l then left-click clear ground at (640,540) under CC shadow on this view. Verify grounded, rally minerals and upgrade Orbital. 2. Check ] army; siege Tank 3 west of natural CC. Transfer excess main miners and [ idles to covered natural minerals. 3. Keep SCVs and Marines training; start Viking then Tank 4. Build main mineral turret once Engineering Bay ready.
+ 321.21s  Receipt  42 ms for message at 321.17s
+ 323.81s  Skydive  Tried l then (640,540); CC still flying, likely friendly unit under footprint. Moving unit.
+ 327.09s  Review   4.15s · wait_for_update
+ 327.32s  Skydive  SCV moved clear; repeated land command still leaves CC flying. Tank 4 queued, Marine and main SCV queued, Tank 3 siege ordered.
+ 328.84s  Skydive  Starport complete; Viking requires 150 minerals, currently 70. Engineering Bay complete.
+ 334.42s  Review   6.41s · update_queue
+ 334.42s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Start Viking at completed Starport as soon as 150 minerals. MULE main if 50 scan energy remains. 2. Center natural on minimap (131,601). With flying CC use l then click clear ground farther from minerals than previous attempt. Check selection changes to CommandCenter; report view if still flying. 3. Move one Tank from bunker to cover natural and siege. Once grounded rally CC to minerals, train SCVs and transfer 6 main miners plus [ idles. 4. Build main mineral turret; keep Marines training.
+ 334.48s  Receipt  67 ms for message at 334.42s
+ 335.71s  Skydive  Starport selected; Viking not yet listed at 145 minerals.
+ 336.66s  Skydive  Orbital has 56 energy, reserving scan; Viking command may have hit Orbital due delayed selection.
+ 337.60s  Review   3.12s · update_queue
+ 337.60s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Queue Viking now at Starport bottom left. MULE main if Orbital has 100 energy. 2. Send one Tank to natural (131,601) and siege between CC and western approach. 3. Select flying CC, verify landing hotkey on HUD and land on clear ground offset from minerals. Report selection and natural view if still flying. 4. Once grounded rally to minerals, train SCVs and transfer 6 miners plus [ idles under Tank cover.
+ 337.63s  Receipt  24 ms for message at 337.60s
+ 342.75s  Review   3.21s · wait_for_update
+ 343.32s  Skydive  Natural CC remains CommandCenterFlying after L-click at 600,400 and 670,350. View: CC at 600,250; minerals at x900-1060; clear ground west/south. Viking producing; Tank moving.
+ 343.66s  Skydive  Update: CC now descending at 670,350.
+ 346.01s  Skydive  Natural CC landed; SCV and mineral rally ordered.
+ 349.98s  Review   5.39s · update_queue
+ 349.98s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Confirm grounded natural CC, rally to minerals and train SCVs. Siege arriving Tank west of CC. 2. Transfer 6 main miners plus [ idles to natural under siege cover. MULE main at 100 energy. 3. Build Missile Turret at main mineral line then natural. Keep Viking above workers. 4. Keep Marines and both SCV queues running; start another Barracks at 150 spare minerals.
+ 350.01s  Receipt  28 ms for message at 349.98s
+ 350.40s  Skydive  Six SCVs and one idle ordered to natural minerals. Tank still en route.
+ 352.88s  Skydive  Main turret started. Orbital only 69 energy; retaining scan.
+ 353.34s  Review   3.28s · wait_for_update
+ 357.72s  Skydive  Tank pathing toward natural, currently still in main. SCVs moving to natural; CC production active.
+ 360.73s  Review   5.60s · update_queue
+ 360.73s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Check natural now; siege arriving Tank covering western approach. Verify miners gathering, send [ idles to minerals. 2. Build natural mineral-line turret at 100 minerals. Position Viking above natural, check ] army counts without moving all. 3. Upgrade natural CC to Orbital at 150. Keep main SCVs and Marines training; MULE when main reaches 100 energy. 4. Add second Barracks with next 150 spare minerals; Depot by 62/70.
+ 360.78s  Receipt  53 ms for message at 360.73s
+ 362.93s  Skydive  Army: 8 Marines, 4 Tanks (2 sieged). Viking still producing. Natural miners gathering.
+ 363.12s  Review   2.33s · wait_for_update
+ 366.28s  Skydive  Marine producing; main Orbital at 80 energy. Natural Tank siege ordered. Minerals low.
+ 367.57s  Skydive  Viking 91%, rally set to natural.
+ 368.15s  Review   2.30s · wait_for_update
+ 368.32s  Skydive  Natural Tank confirmed sieged west of CC; workers gathering.
+ 371.60s  Skydive  Viking arrived above natural workers.
+ 374.02s  Review   3.12s · wait_for_update
+ 374.07s  Skydive  Natural turret started. Saving for Orbital and Barracks.
+ 380.38s  Review   4.42s · update_queue
+ 380.38s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Upgrade natural CC to Orbital at 150. Check main Orbital, MULE at 100 energy. Send [ idle workers to minerals. 2. Start second Barracks with next 150; start Depot by 62/70. Keep Marine production running. 3. Train main SCVs and Tank 5 as minerals allow. Rally new units inside natural behind sieged Tank. Check ] counts without moving.
+ 380.40s  Receipt  18 ms for message at 380.38s
+ 381.97s  Skydive  Army now 8 Marines, 4 Tanks (3 sieged), 1 Viking. Main SCV and Marine producing.
+ 384.79s  Review   2.75s · wait_for_update
+ 395.30s  Review   3.15s · update_queue
+ 395.30s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Morph selected natural CC to Orbital now (B). Drop main MULE at 100 energy; send [ idle workers to natural minerals. 2. Start second Barracks at 150 minerals, then Depot by 62/70. Keep Marines training. 3. Queue Tank 5 and main SCV; rally troops inside natural. Check ] army count without moving.
+ 395.31s  Receipt  17 ms for message at 395.30s
+ 397.08s  Skydive  Army: 9 Marines, 4 Tanks (3 sieged), 1 Viking. Natural Orbital morphing.
+ 399.26s  Review   2.06s · wait_for_update
+ 409.13s  Review   1.90s · wait_for_update
+ 409.44s  Skydive  Second Barracks started at natural; main MULE and SCV queued, Marine training. Waiting minerals for Tank and Depot.
+ 416.18s  Review   3.90s · update_queue
+ 416.18s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Build Depot now on safe ground with selected SCV. Send [ idles to natural minerals. 2. Queue Tank 5 and keep Marines training from both Barracks when ready. Rally inside natural. 3. Train natural SCVs once Orbital completes. Use MULE while retaining one scan across Orbitals. Check ] army counts without moving.
+ 416.20s  Receipt  17 ms for message at 416.18s
+ 416.79s  Skydive  Depot started on natural safe ground; selected unit now Factory. Waiting for 150 minerals for Tank.
+ 418.18s  Skydive  Army now 10 Marines, 4 Tanks (3 sieged), 1 Viking.
+ 419.60s  Review   2.26s · wait_for_update
+ 424.58s  Skydive  Tank 5 training. Depot and second Barracks under construction; natural Orbital still morphing.
+ 424.82s  Review   2.42s · wait_for_update
+ 425.28s  Skydive  Scan visible over natural mineral line; possible enemy scouting, no enemy units visible.
+ 428.26s  Skydive  Natural Orbital complete: MULE dropped and SCV training. Main retains scan energy.
+ 431.90s  Review   4.43s · update_queue
+ 431.90s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Train natural SCVs, send [ idles to natural minerals. Shift 3 main gas miners to minerals given 623 gas bank. 2. Keep Marines training from both Barracks as second completes. Rally inside natural. Start Viking 2 at 150 minerals. 3. Check Depot completion and start next at 8 free supply. Check ] army counts without moving and report Orbital energy.
+ 431.92s  Receipt  26 ms for message at 431.90s
+ 434.34s  Review   1.81s · wait_for_update
+ 435.53s  Skydive  Army unchanged: 10 Marines, 4 Tanks (3 sieged), 1 Viking. Three gas workers individually redirected; natural Orbital had 5 energy after MULE.
+ 436.23s  Skydive  Main Orbital 85 energy; natural approximately 9.
+ 440.47s  Review   2.89s · update_queue
+ 440.47s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Train Viking 2 now, rally natural. Keep both Barracks producing Marines continuously. 2. Rally Factory to natural and queue Tank 6 after fifth. Start Depot at 8 free supply. 3. Train natural SCVs, [ idles to minerals. At 100 main Orbital energy scan Red natural east of their main; report army and CC.
+ 440.49s  Receipt  20 ms for message at 440.47s
+ 445.37s  Skydive  Natural Barracks still constructing (78%); main Orbital at 91 energy. Viking 2 training, Factory rallied.
+ 447.52s  Review   2.03s · wait_for_update
+ 456.24s  Skydive  Scan Red natural: Orbital present, ~6 SCVs and one tank visible; no other army apparent in scan.
+ 456.70s  Skydive  Correction: visible Red mobile unit appears to be aircraft, not tank.
+ 459.44s  Skydive  Tank 6 started; Depot construction underway. Natural Barracks complete and Marine started.
+ 460.23s  Review   4.62s · update_queue
+ 460.23s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Start Depot now at natural; [ idle workers to minerals. Queue Marines at both Barracks and rally to natural. 2. Queue Tank 6, maintain Marines and start another Depot at 8 supply free. Keep 50 scan energy. 3. Check ] army counts and main ramp exit; report Tanks, Marines, Vikings and any obstructions. Keep Tanks deployed until assembly.
+ 460.29s  Receipt  61 ms for message at 460.23s
+ 461.50s  Skydive  Army: 12 Marines, 5 Tanks (3 sieged, 2 mobile), 1 Viking. Tank 6 and Viking 2 training.
+ 464.08s  Review   3.42s · wait_for_update
+ 464.32s  Skydive  Natural Depot ordered; another Depot already under construction in main. Tank 6 training.
+ 466.35s  Skydive  Main ramp exit appears open; a mobile Tank is traversing it. No enemy visible there.
+ 469.42s  Review   3.70s · update_queue
+ 469.42s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Queue Marines nonstop at both Barracks; rally production just west of our natural. Send [ idle workers to safe minerals. 2. Clear ramp by lowering blocking Depots. Use ] and sieged Tank subgroup to unsiege, then ] gather just west of natural. Check for stuck Tanks. 3. Include Tank 6 and Viking 2 when ready; save gathered army Ctrl+1, report arrived counts. Scan approach just northeast of Red natural before crossing.
+ 469.44s  Receipt  27 ms for message at 469.42s
+ 472.99s  Review   2.21s · wait_for_update
+ 474.20s  Skydive  Unsieged all 3 Tanks; army gathering west of natural. Group 1 assigned: 12 Marines, 5 Tanks, 2 Vikings. Tank 6 still training.
+ 478.00s  Skydive  Scan northeast approach: no enemy units visible in scan area; Red natural Orbital at southern edge. Group still assembling.
+ 478.71s  Skydive  Red unit(s) visible at southwest edge of natural view; investigating.
+ 479.43s  Skydive  Threat! Red army southwest of natural: ~15 Marines and at least 1 Tank advancing.
+ 480.48s  Skydive  Sieging Tanks defensively against approaching Red force.
+ 481.58s  Skydive  All 5 Tanks now sieged. Red force holding southwest approach, ~15 Marines + 1 Tank.
+ 481.95s  Review   6.11s · update_queue
+ 481.95s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Check red contact just SW of our natural (115,618). Siege gathered Tanks covering approach, keep Marines and Vikings over Tanks. Report enemy type and actual Tank arrivals. 2. Bring trailing mobile Tanks and Marines from main to staging; check for path blockage. Use [ for idle workers on safe minerals. 3. Once local contact clear, scan northeast approach to Red natural (62,650). Report deployed Tanks and army before moving out.
+ 481.98s  Receipt  28 ms for message at 481.95s
+ 482.76s  Skydive  Contact remains: ~15 Red Marines and 1 mobile Tank SW. 5 of our Tanks sieged; 2 appear still en route from main at time of deployment.
+ 488.12s  Review   6.11s · update_queue
+ 488.12s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Move one Viking just ahead SW for vision of Red Tank, outside Marine range. Keep Marines under siege cover. Check whether our Tanks firing and Red Tank deployed. 2. If Red stays outside range, keep 3 Tanks sieged and leapfrog 2 rear Tanks a short step SW under cover. Siege before enemy range; report engagement and survivors. 3. Train Marines both Barracks, rally Tank 6 behind front. Use [ for safe idle miners; ] for count only.
+ 488.14s  Receipt  19 ms for message at 488.12s
+ 489.79s  Skydive  Red armor visible SW edge; Marines exposed ahead of tanks. Pulling back under cover.
+ 490.14s  Review   1.96s · wait_for_update
+ 495.09s  Skydive  Second Barracks Marine hotkey red/unavailable despite idle; first Barracks queued. Viking scouting SW; enemy armor momentarily out of vision.
+ 495.37s  Skydive  Correction: second Barracks Marine now producing.
+ 495.83s  Skydive  Army count: 14 Marines, 3 mobile Tanks, 3 sieged Tanks, 2 Vikings.
+ 497.65s  Review   4.40s · update_queue
+ 497.65s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Locally unsiege the two stranded main Tanks and move all three main Tanks down to natural behind forward line. Keep front Tanks deployed. 2. Check SW contact immediately; spot with Viking outside Marine range, screen under siege cover. Siege arriving Tanks at natural facing SW and report enemy survivors. 3. Queue another Tank and Marines from both Barracks; [ return idle miners, ] check counts only.
+ 497.67s  Receipt  23 ms for message at 497.65s
+ 498.97s  Skydive  Three main Tanks already mobile; moving to natural.
+ 500.66s  Review   2.35s · wait_for_update
+ 504.96s  Skydive  Viking spotting SW: no Red units currently visible at this position. Three front Tanks remain deployed; reinforcements en route. Tank and Marines queued.
+ 506.79s  Review   3.43s · wait_for_update
+ 506.82s  Skydive  Count unchanged: 14 Marines, 3 mobile + 3 sieged Tanks, 2 Vikings.
+ 513.53s  Review   5.11s · update_queue
+ 513.53s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Scan SW route near 104,627 for withdrawn Red army. Confirm 6 Tanks together at natural; if clear unsiege front, ] Ctrl+1. 2. Advance assembled group 1 attack-move to 105,620 with Viking vision. Siege immediately on contact or arrival; keep Marines under Tank cover and report opposition. 3. Queue Marines both Barracks, add two Barracks at home, [ return idle SCVs to minerals.
+ 513.57s  Receipt  32 ms for message at 513.53s
+ 513.73s  Skydive  Three reinforcements at natural, siege command issued; one trailing behind CC.
+ 515.73s  Review   1.94s · wait_for_update
+ 515.78s  Skydive  Scan at 104,627 clear; six Tanks at natural, one positioned behind CC.
+ 520.53s  Review   1.68s · wait_for_update
+ 526.27s  Skydive  Group 1: 16 Marines, 6 mobile Tanks, 2 Vikings; attack-move ordered to 105,620.
+ 529.42s  Review   3.08s · wait_for_update
+ 532.57s  Skydive  Awaiting directive.
+ 537.12s  Review   4.50s · update_queue
+ 537.12s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Center group 1 at 108,620 now. Check Tank cohesion and send Vikings slightly ahead SW. Siege immediately on enemy contact, pull Marines under guns. 2. If clear attack-move group 1 to 84,638 then siege and scan toward 64,650. Report Red army and defenses. 3. Build 2 Depots and queue Marines and Tank at home. [ return idle workers to minerals; use 1 not ] for push.
+ 537.14s  Receipt  23 ms for message at 537.12s
+ 540.25s  Skydive  Group 1 recall appears empty; Tanks cohesive (~6) with Marines and 2 Vikings. Reassigning local push group.
+ 541.24s  Skydive  Push group: 16 Marines, 6 Tanks, 2 Vikings; no Red contact here.
+ 542.42s  Review   2.10s · wait_for_update
+ 546.30s  Skydive  Red structure or vehicle spotted west of push; sieging now. Tank queued, Marines queued; one Depot started.
+ 547.76s  Skydive  Contact appears to be a lone Red Tank; our six Tanks deploying in siege.
+ 550.84s  Review   5.46s · update_queue
+ 550.84s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Scan 62,652 from Orbital now. Center push near 92,634; report Red Tanks and army. Use local selection if 1 empty, not ] all army. 2. Advance assembled force to 73,647 if scan clear; siege immediately on contact or arrival. Keep Marines near Tanks and Vikings spotting toward Red natural 51,659. 3. Start two Depots if not underway, queue Marines and Tank; [ return idle workers to minerals.
+ 550.86s  Skydive  Scan reveals sizable Red army at ramp: ~2 Tanks, 1 large aircraft, Viking and ~15 Marines, approaching our force from SW.
+ 550.90s  Receipt  63 ms for message at 550.84s
+ 551.66s  Skydive  Scan already active at 64,650; Red force at ramp, not clear. Six local Tanks sieged. Two Depots started and Marine/Tank queued.
+ 554.85s  Skydive  Red ramp force still present: at least one Tank, ~15 Marines, multiple aircraft. Holding sieged line; scan not clear.
+ 555.61s  Skydive  Our siege fire hitting Red infantry at ramp; enemy Tank no longer visible.
+ 556.02s  Review   5.08s · update_queue
+ 556.02s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Center push now. Hold six Tanks sieged; keep Marines among Tanks against air. Vikings spot SW and focus exposed Red aircraft without chasing into Marines. Report engagement. 2. If Red holds outside range, keep front Tanks deployed and leapfrog rear 3 slightly SW under cover to shell ramp clump. No Marine charge. 3. Queue Viking, Marines, Tank and start second Depot in lull; [ idle workers to minerals.
+ 556.04s  Receipt  16 ms for message at 556.02s
+ 557.86s  Review   1.75s · wait_for_update
+ 559.92s  Skydive  Marines pulled back among guns. Two rear Tanks leapfrogging; remaining four deployed. Viking took damage spotting.
+ 565.22s  Review   4.05s · update_queue
+ 565.22s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Queue Viking at selected Starport, return to front 85,638 and siege the two advancing Tanks immediately. 2. Scan ramp 69,650 for remaining Tanks and aircraft. Keep damaged Viking behind Marines. Report Red survivors. 3. Once forward pair deployed, move two rearmost Tanks SW just past them under cover and siege toward Red natural 51,659. Keep Marines close behind front guns.
+ 565.24s  Receipt  19 ms for message at 565.22s
+ 565.78s  Skydive  Two leapfrog Tanks now redeploying nearer SW; Viking, Marines and another Tank queued. Both Depots underway.
+ 566.33s  Skydive  Viking already queued. Forward Tank pair deploying; Orbital scan energy spent recently, checking another Orbital.
+ 568.12s  Review   1.91s · wait_for_update
+ 569.29s  Skydive  New scan at 69,650 shows no Red survivors in visible ramp area.
+ 569.68s  Skydive  Correction: Red sieged Tank visible at southern edge of scan.
+ 573.65s  Skydive  Leapfrogging two rear Tanks under four deployed guns; one is damaged (93/175). Red sieged Tank still last seen south.
+ 576.67s  Review   4.88s · update_queue
+ 576.67s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Move two healthy rear Tanks SW to 76,644 and siege immediately; keep damaged Tank deployed behind and Marines out of Red siege range. 2. Spot southern Red Tank with healthier Viking from north; focus it with deployed guns when in range. Report any aircraft or infantry. 3. Leapfrog next pair west toward 69,646 under cover; siege on ramp approach. Bring Marines behind forward guns using local selection, not ].
+ 576.69s  Receipt  21 ms for message at 576.67s
+ 578.35s  Skydive  Selected second Tank is damaged; redeploying it rather than advancing.
+ 578.77s  Review   1.92s · wait_for_update
+ 581.60s  Skydive  Healthy Viking spotting SW; damaged Viking 23/135 pulled back. Healthy Tank pathing around obstruction toward 76,644.
+ 583.27s  Skydive  Marines followed path around obstruction; pulling them back to deployed guns.
+ 583.98s  Review   2.08s · wait_for_update
+ 584.36s  Skydive  Red sieged Tank remains south of ramp; no infantry or aircraft currently visible nearby.
+ 588.27s  Skydive  Awaiting directive. Army visible near center; 94/110 supply. Minerals exhausted alert.
+ 592.31s  Review   5.35s · update_queue
+ 592.31s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Redirect mobile Tank WEST along north edge of obstruction to 73,638, not around east end. Bring two rear Tanks alongside and siege west of current line. 2. Spot west toward 60,648 with healthy Viking. Scan natural 51,659 when available; report defenses. Keep Marines behind guns, local selections not ]. 3. Queue two Tanks, two Vikings and Marines from both Barracks. Use [ for idle workers on safe minerals.
+ 592.33s  Receipt  25 ms for message at 592.31s
+ 595.78s  Review   3.35s · update_queue
+ 595.78s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Move selected mobile Tank directly left to minimap 72,638 now. Unsiege two eastern Tanks and follow west, siege all three at new position. 2. Fly healthy Viking toward 60,648 for vision; scan 51,659 when ready. Keep Marines with forward guns using local selections, not ]. 3. Spend 920 minerals on two Tanks, two Vikings and Marines from both Barracks. Send [ idle workers to natural minerals.
+ 595.80s  Receipt  22 ms for message at 595.78s
+ 598.85s  Skydive  Orbital at 39 energy; scan unavailable. Factory has two Tanks queued, Viking production started, Barracks Marine queued. Healthy Viking sent west.
+ 602.84s  Skydive  Healthy Viking has vision west; red structure partly visible south at edge, defenses not yet discernible. One forward Tank sieging; two rear mobilized.
+ 603.30s  Review   4.39s · update_queue
+ 603.30s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Camera to 86,638 now. Locally unsiege eastern three Tanks, move west to 72,638 and siege there. Confirm arrival; leave remaining guns deployed. 2. Move local Marines to new guns. Check Viking vision west; scan 51,659 at 50 energy and report defenses. 3. Leapfrog remaining rear Tanks to 63,641 under cover and siege. Avoid southern enemy Tank.
+ 603.31s  Receipt  18 ms for message at 603.30s
+ 606.96s  Review   2.99s · wait_for_update
+ 607.45s  Skydive  Three forward Tanks now deployed west; 15 Marines and two rear Tanks moving alongside. Viking vision shows partial red structure south; scan still pending energy.
+ 611.24s  Review   2.21s · wait_for_update
+ 613.88s  Skydive  Scan at 51,659 reveals Red Orbital alone at natural; no units or defenses visible in scan area.
+ 614.42s  Skydive  Correction: scan reveals about 12 Red SCVs mining natural plus Orbital and a structure south; no defensive army visible in scan.
+ 617.70s  Skydive  Three rear Tanks reached 63,641 area and deploying; three guns remain deployed behind. Marines are east of gun line.
+ 619.09s  Review   5.01s · update_queue
+ 619.09s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Push west now: move mobile Tanks and local Marines to 55,649 north of scanned Orbital. Siege on arrival; spot natural with healthy Viking. Report first fire. 2. Unsiege rear three Tanks and bring to 48,651 under cover. Siege to kill SCVs and Orbital; Vikings target it if lifted. 3. Use [ or mineral SCVs for two more Depots at home. Queue Marines both Barracks, Tank and Viking; keep ] reinforcements separate from deployed line.
+ 619.11s  Receipt  17 ms for message at 619.09s
+ 621.20s  Review   2.07s · wait_for_update
+ 630.25s  Skydive  Marines have reached north of natural and opened fire. Red SCVs visible around Orbital; Tanks moving into position.
+ 630.92s  Review   1.75s · wait_for_update
+ 635.92s  Review   1.69s · wait_for_update
+ 636.01s  Skydive  Orbital appears lifting under fire; three forward Tanks sieged, three more advancing.
+ 639.47s  Skydive  Red aircraft at far west edge firing near natural; Viking engaged. Three Tanks advancing to 48,651; Orbital still visible at south edge.
+ 642.00s  Skydive  Red aircraft destroyed by Marines. Orbital airborne and retreating; six Tanks deployed near natural.
+ 642.68s  Skydive  Another Red aircraft entering from east near gold rocks; airborne Orbital retreating southwest.
+ 643.11s  Skydive  Update: two Red Vikings approaching east flank by gold rocks.
+ 643.74s  Skydive  Three Red Vikings now at eastern rocks; Marines guarding nearby.
+ 643.89s  Review   4.60s · update_queue
+ 643.89s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Siege mobile Tanks at natural now. Marines and Vikings kill Red aircraft first then lifted Orbital; keep within gun cover. 2. Start two Depots at home with [ or mineral workers. Queue Marines, Tanks and Vikings. Rally reinforcements to cleared natural north edge; avoid ] global moves. 3. Scan Red main entrance near 29,660. Report siege guns and production; bring rear three Tanks west to cover entrance outside enemy fire.
+ 643.92s  Receipt  25 ms for message at 643.89s
+ 646.40s  Review   2.05s · wait_for_update
+ 648.90s  Skydive  Two Depots ordered. Home Orbital has only 29 energy; cannot scan yet.
+ 653.46s  Skydive  Army supply fell 106 to 96 during air fight; Marines chased east. Rear three Tanks unsieging for west cover.
+ 654.71s  Skydive  Red siege Tanks east of rocks firing on chased Marines; pulling survivors back.
+ 654.75s  Review   5.33s · update_queue
+ 654.75s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Send home Vikings and spare Marines together to 48,650 to clear Red Vikings over our siege line. Queue Vikings and Marines. 2. Return camera to Red natural; check remaining army and move rear Tanks under forward cover to 35,655, siege facing main. 3. Use Viking sight or second Orbital scan on 25,660. Report enemy guns; keep Marines behind siege until clear.
+ 654.78s  Receipt  27 ms for message at 654.75s
+ 660.02s  Review   5.25s · update_queue
+ 660.02s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Pull surviving Marines west to our guns; send selected mobile Tanks to 36,655 and siege there. Avoid enemy siege east of gold. 2. Move home Vikings directly to 38,650 for sight. Keep ground reinforcements home guarding natural against eastern siege force. Queue Vikings, Marines and Tanks. 3. Check Red main ramp with Viking or scan at 24,660; report defenses and advance rear guns under cover to shell production.
+ 660.05s  Receipt  30 ms for message at 660.02s
+ 660.40s  Skydive  Natural line: 3 mobile rear Tanks, 3+ sieged forward Tanks, only a few Marines and Hellion visible. Rear Tanks moving to 35,655.
+ 662.19s  Review   1.75s · wait_for_update
+ 665.93s  Skydive  Red production visible across western cliff, no ramp guns visible yet. Two mobile Tanks moving toward 36,655; home Viking sent for sight.
+ 667.29s  Skydive  Red main edge shows Starport and two Barracks, Depot structures; no guns visible from this angle. Mobile Tanks pathing around minerals toward cover.
+ 668.24s  Review   2.23s · wait_for_update
+ 668.75s  Skydive  Red main sight: Orbital, Starport, Factory with Tech Lab, three Barracks and Depots. No siege guns visible within view.
+ 672.24s  Skydive  Rear Tanks now sieged near main cliff; production queues running and ground rally reset to home.
+ 674.42s  Skydive  Cliff Tanks ordered to fire nearest Red Barracks; target appears beyond range from current siege spot.
+ 675.42s  Review   4.34s · update_queue
+ 675.42s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Check attack at Red natural now. Siege forward Tanks at cliff with Viking sight; focus Red Factory and Starport in range. Report surviving guns and threats. 2. Advance rear Tanks up clear Red ramp toward 23,660 under cover, siege within production range. Use local selections, not ] all army. 3. Train Vikings and Tanks at home; siege home guards covering natural approach. Return [ idle workers to minerals.
+ 675.45s  Receipt  27 ms for message at 675.42s
+ 675.50s  Skydive  Red siege Tank now visible at lower edge of main, near Factory.
+ 677.68s  Skydive  Natural: three forward sieged Tanks intact, two Marines, Hellion; Viking arriving. Rear pair mobile en route toward main.
+ 683.30s  Review   7.08s · update_queue
+ 683.30s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Halt ramp push. Move two mobile Tanks northwest around mineral line tight to western cliff, siege opposite Red Barracks away from southern Factory Tank. Keep other guns deployed. 2. Spot with Viking or scan over cliff; focus Red Tank if in range, otherwise kill nearest Barracks. Report hits and return fire. 3. Queue Vikings, Tanks and Marines at home. Siege home guard at natural; [ idle SCVs to minerals. Avoid ] global orders.
+ 683.33s  Receipt  28 ms for message at 683.30s
+ 684.85s  Skydive  Viking spotting cliff; Red Viking visible over Starport. Mobile pair not visible here, checking ramp.
+ 685.50s  Review   2.09s · wait_for_update
+ 685.90s  Skydive  Red Marines massed in main by Barracks; lifted Orbital overhead. No mobile Tanks visible at ramp—possible losses; supply fell by 3.
+ 687.35s  Skydive  Cliff guns landing hits on Red structure; Vikings exchanging fire with Red Viking above cliff.
+ 691.89s  Skydive  One mobile Tank found at southern main ramp near Red siege Tank and Marines, exposed. Pulling it out.
+ 692.41s  Skydive  Exposed ramp Tank destroyed before retreat; supply fell 3. Red siege Tank holds Factory side.
+ 693.97s  Skydive  Forward guns continue hitting Red cliffside structure; no return fire seen on siege line. Home two Tanks sieged, queues active.
+ 695.46s  Review   6.99s · update_queue
+ 695.46s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Queue Viking and Tank at home. Gather spare Marines, Vikings and mobile Tanks at our natural; leave one Tank sieged guarding workers. Report reinforcement count. 2. Send gathered batch together via north side of gold rocks to behind cliff guns at Red natural (40,650). Avoid eastern siege line and ] global orders. 3. Check cliff guns now; scan Red production for sight if Viking driven off. Focus enemy Tanks in range then Barracks; keep siege deployed against Marine mass.
+ 695.49s  Receipt  25 ms for message at 695.46s
+ 696.09s  Skydive  Cliffside Red structure destroyed under shelling; three forward guns remain deployed. Ramp pair lost; no further push ordered.
+ 697.95s  Review   2.46s · wait_for_update
+ 703.38s  Skydive  UnitUnderAttack alert; location not visible.
+ 704.81s  Review   4.26s · wait_for_update
+ 710.33s  Review   4.72s · update_queue
+ 710.33s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Check attacked cliff position at 45,651 now. Keep Tanks deployed; scan Red high ground if sight lost, focus hostile guns in range then production. Report survivors. 2. Queue Tank and Marines, Vikings already queued. Gather spare home Marines, Vikings and Tanks locally at natural; leave one siege guard. [ for idle workers, avoid ] all army. 3. Send gathered reinforcements together via north side of gold rocks to 45,650 behind cliff guns. Confirm arrivals and siege mobile Tanks under cover.
+ 710.34s  Receipt  18 ms for message at 710.33s
+ 710.47s  Skydive  Food fell 97 to 95 during attack alert; losses offscreen.
+ 711.58s  Skydive  Cliff: several deployed Tanks clustered by geysers, two infantry and one mobile vehicle visible; no Red guns currently in sight. Scanning high ground.
+ 713.09s  Review   2.42s · wait_for_update
+ 714.17s  Skydive  Scan reveals Red main: many production buildings and workers; no hostile gun apparent in scanned center.
+ 715.55s  Skydive  Cliff selected: 3 sieged Tanks and 3 Marines. Scan center too far west to show reachable production from this view.
+ 720.48s  Review   4.75s · update_queue
+ 720.48s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Move two cliff Tanks west to hug cliff just NW of geysers, resiege there under third gun cover. Viking spot high ground for fire on production. 2. Queue Tank, Marines and Viking. Gather home combat units locally at natural, unsiege all but one guard. [ idle workers, avoid ] all army. 3. Send gathered force together north of gold rocks to 45,650 behind forward guns. Report arrivals and enemy fire.
+ 720.51s  Receipt  26 ms for message at 720.48s
+ 728.53s  Review   2.68s · wait_for_update
+ 730.20s  Skydive  Red aircraft spotted over high ground near forward Viking. One Tank arrived at cliff; second moving.
+ 732.59s  Skydive  Red aircraft entered cliff position; Marines and Viking engaging. Forward Tank deployed, second moving toward cliff.
+ 733.20s  Review   2.33s · wait_for_update
+ 736.31s  Skydive  Red aircraft no longer visible; several Red infantry on high ground. Second forward Tank now at cliff, deploying.
+ 737.79s  Review   1.86s · wait_for_update
+ 740.73s  Skydive  Both forward Tanks deployed at cliff with third covering. Viking survived; high ground sight lost again. UnitUnderAttack alert continues.
+ 742.83s  Review   1.84s · wait_for_update
+ 743.04s  Skydive  Nine Marines en route via north waypoint to cliff. Mobile Tank still congested at natural; one siege guard remains.
+ 745.02s  Skydive  Food dropped 102 to 99; forward three Tanks and Viking still visible. Loss location unclear.
+ 746.79s  Skydive  Major threat at 113,624: large Red infantry force with at least 4 sieged Tanks; our reinforcements suffering losses. Retreating survivors.
+ 747.57s  Skydive  Reinforcement Marines appear wiped before selection; food now 93. Red army near natural approach.
+ 749.01s  Skydive  Red infantry entering natural from southwest; deploying mobile Tank for defense.
+ 752.83s  Skydive  Awaiting directive. Factory selected; three Siege Tanks queued, first at 74%. Resources 645/226, supply 96/142.
+ 752.85s  Review   6.81s · update_queue
+ 752.85s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Emergency home defense! Red 4 Tanks + infantry SW of natural. Siege home Tanks behind natural facing SW immediately. Pull Marines behind cover, SCVs to main if shelled. 2. Queue Tanks, Marines and Viking now. Rally inside main ramp. Keep high ground vision, deny enemy spotters. Report home defenses and losses. 3. Leave forward guns deployed; use forward Viking for sight over Red production when home stable. Avoid ] global moves.
+ 752.89s  Receipt  36 ms for message at 752.85s
+ 755.32s  Skydive  Red tank/infantry cluster visible SW of natural; blue Viking provides vision. Moving to home tanks.
+ 757.26s  Review   4.33s · update_queue
+ 757.26s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Rally Factory inside main above natural; siege next Tank on high ground overlooking natural. Check SW edge of natural for Red survivors and confirm both low-ground Tanks deployed. 2. Train Viking and 8 Marines across Barracks, rally behind home guns. Evacuate natural workers to main if shelled. No chase. 3. Scan Red Tank position around 113,623 to verify remaining threat. Keep forward siege group separate; avoid ].
+ 757.48s  Receipt  225 ms for message at 757.26s
+ 758.49s  Skydive  Red threat remains: roughly five Tanks and infantry SW, visible via Viking. Two home tanks moving into position, not yet sieged.
+ 762.20s  Review   4.21s · update_queue
+ 762.20s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Confirm both home Tanks sieged covering natural now. Rally Factory inside main and deploy new Tank above natural. Pull workers to main if shelled. 2. Queue 2 Banshees if Starport has Tech Lab; otherwise add Tech Lab now. Train 8 Marines, rally behind home guns. Avoid ]. 3. Red army confirmed SW; skip scan there. Move forward Viking just over Red cliff for siege vision and target reachable production with forward Tanks.
+ 762.21s  Receipt  14 ms for message at 762.20s
+ 764.06s  Skydive  Both home tanks deployed near natural CC, full health on selected tank. Red force remains SW; losses indicated by earlier supply drop, exact units unclear.
+ 766.12s  Review   3.06s · wait_for_update
+ 767.94s  Skydive  Starport has no Tech Lab and is producing two Vikings; Tech Lab unavailable while producing. New tank moving toward home defense.
+ 773.91s  Review   5.80s · update_queue
+ 773.91s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Skip Tech Lab. Cancel only trailing Viking and queue two Liberators (N) against Red siege. Rally behind natural. 2. Siege third Tank behind natural, queue 8 Marines and keep them behind guns. Check for shelling; evacuate threatened workers to main. 3. Use local forward Viking to spot over Red cliff for three forward guns. Report reachable targets and any defenders. Avoid ] while split.
+ 773.93s  Receipt  17 ms for message at 773.91s
+ 774.66s  Skydive  Forward Viking moved over Red cliff; sees Starport, Barracks and depots. Three forward guns remain sieged; no defenders visible in this view.
+ 777.06s  Skydive  Trailing Viking canceled; two Liberators queued behind nearly complete Viking. Eight Marines queued across two Barracks.
+ 778.16s  Review   3.47s · update_queue
+ 778.16s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Focus cliff guns on nearest Red Barracks then Starport; verify damage with Viking sight. Move rear gun to cliff lip and resiege if out of range. 2. Check home now: siege third Tank behind natural, check Red advance and pull threatened workers back. 3. Confirm two Liberators queued at Starport and 8 Marines at Barracks; rally behind home guns. Avoid ] while split.
+ 778.21s  Receipt  49 ms for message at 778.16s
+ 780.24s  Skydive  Red Viking appears at cliff near forward guns, threatening spotter. Third home Tank ordered siege; two Liberators confirmed queued.
+ 781.54s  Review   1.80s · wait_for_update
+ 786.18s  Skydive  Cliff guns ordered onto Barracks but no visible impacts yet; likely out of range. Rear gun advancing to lip. Red Viking retreated east.
+ 787.82s  Skydive  Natural currently shows no shelling; two deployed guns near CC and workers mining. Former Red SW position now fogged, advance unconfirmed. Third home tank sieged on high ground.
+ 789.66s  Review   4.86s · update_queue (skipped: late_urgent_report)
+ 791.42s  Skydive  Rear gun resieged at cliff lip; Barracks still no visible damage after attack orders, likely beyond siege range. Red infantry sighted in base.
+ 795.25s  Review   5.39s · update_queue
+ 795.25s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Siege selected mobile cliff Tank now. With Viking vision target closest Red Depot then Barracks; confirm shells or HP loss. 2. Scan SW approach at 113,624. Report Red position; use home Viking to guard Liberator as it deploys over nearest enemy Tanks from safe side. 3. Keep both Barracks training Marines and Factory producing Tanks; rally behind home guns. Use [ for idle workers, avoid ] while split.
+ 795.28s  Receipt  22 ms for message at 795.25s
+ 797.06s  Review   1.73s · wait_for_update
+ 798.79s  Skydive  Scan confirms Red siege cluster still at 113,624: at least three overlapping tanks plus infantry. No visible advance into natural.
+ 803.46s  Skydive  First Liberator only 57% complete; home Viking moving toward safe-side staging. Factory and both Barracks producing; additional tanks and Marines queued.
+ 805.83s  Review   5.43s · update_queue
+ 805.83s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Select home Liberator and deploy zone over stacked Red tanks at 113,624 from NE edge, Viking guarding above. Confirm hits and any anti-air; keep Marines behind guns. 2. Send second Liberator to cover adjacent Red tanks or retreat path SW. Keep Factory training tanks and add Viking behind Liberators. 3. Scan Red natural near 55,640 and check route from forward cliff tanks to Red CC; report defenders and closest reachable targets. Avoid ] while split.
+ 805.85s  Receipt  27 ms for message at 805.83s
+ 806.21s  Skydive  Selected cliff tank is sieged. Depot targeted but no shell or HP confirmation visible; likely out of range. Idle forward SCV sent home.
+ 809.41s  Review   3.55s · update_queue (skipped: late_urgent_report)
+ 812.83s  Review   1.91s · wait_for_update
+ 816.37s  Skydive  Unit under attack alert; supply fell to 110/142. Awaiting directive.
+ 820.00s  Review   3.52s · update_queue
+ 820.00s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Scan 113,624 now with selected Orbital. Check natural for shelling and locate first Liberator at Starport rally. 2. Deploy Liberator from NE over Red tank stack with Viking escort. Confirm zone and damage; keep infantry behind siege line. 3. Check attacked forward guns near 45,650. Siege any mobile guns facing Red infantry and report surviving units. Avoid ] while split.
+ 820.01s  Receipt  14 ms for message at 820.00s
+ 821.32s  Skydive  Scan reveals dense Red tank stack with infantry near 113,624; no Blue units in scan.
+ 823.93s  Review   2.38s · wait_for_update
+ 824.20s  Skydive  Liberator found full HP at rally; moving NE toward scanned stack. Natural shows no visible shelling.
+ 825.96s  Skydive  Forward group: at least 3 deployed guns clustered plus one mobile tank at 43/175; sieging it. Viking nearby.
+ 830.83s  Skydive  Liberator moving into range for requested zone; taking infantry AA, 166/180. Viking escort en route.
+ 831.21s  Review   4.61s · update_queue
+ 831.21s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Check 113,624 immediately. Deploy first Liberator's ground zone on stacked tanks from safe edge, escort with home Viking; confirm firing or losses. 2. Bring second Liberator to cover remaining Red tanks from flank. Keep home Marines behind deployed guns; scan if sight lost. 3. Queue Marines across both Barracks and another Tank. Use [ to return idle workers to safe minerals. Avoid ] while split.
+ 831.24s  Receipt  36 ms for message at 831.21s
+ 832.94s  Skydive  First Liberator deployed but under sustained infantry AA, now 96/180; zone firing not yet visible.
+ 834.95s  Skydive  First Liberator took severe marine AA; retreat ordered at 47 HP. Zone did not visibly fire.
+ 835.82s  Skydive  First Liberator lost during escape; supply dropped 3. Factory already producing tank; queued another.
+ 837.80s  Review   6.14s · update_queue
+ 837.80s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Pull damaged Liberator out of infantry fire in air mode if alive. Approach stacked tanks with second Lib from WEST away from infantry, deploy at maximum range. 2. Queue more Marines and a Tank, [ idle workers to safe minerals. Leave home siege intact; avoid ] while split. 3. Scan Red natural and main entrance west of forward guns; identify clear ground route and defenders for forward tank push.
+ 837.83s  Receipt  31 ms for message at 837.80s
+ 840.58s  Skydive  Scan Red main: Orbital, Starport, Factory and multiple Barracks; tank bottom edge, aircraft near Starport. Cliff divides direct east approach.
+ 841.37s  Review   3.54s · wait_for_update
+ 843.44s  Skydive  Second Liberator still building at Starport, 50%; Viking queued. First was lost. Tank and Marines queued; idle SCV returned to minerals.
+ 844.23s  Skydive  Red aircraft over forward deployed tanks near 45,650!
+ 846.57s  Review   3.68s · update_queue
+ 846.57s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Scan Red entrance around 30,650 between cliff and main. Identify ramp, enemy tanks and natural CC. Keep Viking spotting from safety. 2. Leapfrog two forward tanks toward Red ramp on clear ground, siege under rear pair cover before enemy tank range. No ] while split. 3. Send second Liberator around WEST flank of 113,624 stack, zone nearest tank at max range away from infantry. Retreat immediately under AA.
+ 846.59s  Receipt  24 ms for message at 846.57s
+ 847.54s  Skydive  Forward tank/air area attacked by Red aircraft; supply fell by 2. Viking ordered to intercept.
+ 849.75s  Skydive  Scan 30,650 reveals cliff separating forward tanks from Red production plateau; no ramp or natural CC visible in scan. Red depots and Starport west.
+ 851.01s  Skydive  Red infantry entering forward gun area from east; guns remain sieged. No clear ramp visible for leapfrog.
+ 853.34s  Skydive  Second Liberator 73% complete. Forward leapfrog blocked: scanned cliff shows no ramp; Red infantry threatens east, holding siege.
+ 853.63s  Review   5.69s · update_queue (skipped: late_urgent_report)
+ 858.29s  Review   4.58s · update_queue
+ 858.29s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Check forward siege at 45,650 now. Keep guns deployed against approaching infantry, Viking intercept Red aircraft over guns. Report survivors and Red tank positions. 2. Send new Liberator via 90,650 to zone eastern edge of forward tank fight from south, only target exposed Red tanks outside Marine AA. 3. Keep home tanks sieged. Queue Marines both Barracks, another Liberator behind Viking and return [ idles to minerals. Avoid ] while split.
+ 858.31s  Receipt  19 ms for message at 858.29s
+ 859.00s  Skydive  Forward area retains three clustered deployed guns and one isolated deployed gun northeast. One Red infantry east; no Red tank visible here. Second Liberator 87%.
+ 864.14s  Skydive  Awaiting directive. Barracks selected; Marine queue full. Resources 775/54, supply 119/142.
+ 865.53s  Review   6.46s · update_queue
+ 865.53s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Scan 80,636 between armies to locate Red siege and AA. Keep forward guns deployed; report scan contacts. 2. Move second Liberator to friendly side of forward siege via southern flank, zone exposed tanks only beyond Marine AA. 3. Box home Marines and mobile tanks, stage inside natural at 125,605; count group. Leave deployed guards. Queue Marines both Barracks, [ idles mine; avoid ] while split.
+ 865.58s  Receipt  47 ms for message at 865.53s
+ 866.67s  Skydive  Orbital has 49 energy; waiting briefly for scan.
+ 868.04s  Review   2.39s · wait_for_update
+ 868.57s  Skydive  Scan at 80,636 shows friendly tank and Liberator; no Red contacts visible in scan area. UnitUnderAttack alert active elsewhere.
+ 870.12s  Skydive  Box selected 10 Marines and 2 sieged tanks; Marines staged toward 125,605, deployed guards left in place.
+ 872.58s  Skydive  Second Liberator en route via south flank to 112,658; no exposed targets visible there yet. One idle SCV sent to minerals. Barracks queues maintained.
+ 873.79s  Skydive  Forward view: friendly deployed tank and several aircraft; no Red visible in scanned vicinity. Awaiting second Liberator arrival.
+ 875.16s  Skydive  Red unit entering at bottom edge of forward screen, type unclear.
+ 875.44s  Skydive  Red aircraft entering from south toward forward cluster.
+ 876.90s  Review   6.19s · update_queue
+ 876.90s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Box natural Marines and mobile tanks beside Orbital, Ctrl+1 and attack-move to 65,635 behind forward guns. Leave sieged guards. Track group for enemy contact, siege on contact. 2. Inspect forward guns and red contact south at 58,671; use Viking sight and siege fire, keep Liberator behind guns away from AA. 3. Scan north edge of Red main 23,640 for ramp and defenders. Report approach and group count. [ idle workers mine; avoid ] while split.
+ 876.92s  Receipt  16 ms for message at 876.90s
+ 878.75s  Review   1.77s · wait_for_update
+ 878.83s  Skydive  Group 1: 12 Marines plus 2 deployed tanks. Marines attack-moving to 65,635; deployed guards remain. No mobile tanks in box.
+ 879.80s  Skydive  58,671 currently shows lone structure, no visible Red contact. Orbital scan unavailable after prior scan; energy was near zero.
+ 880.65s  Skydive  Forward contact: Red tank approaching from south, at least two Red infantry east of forward guns; friendly Vikings and deployed tank in vicinity.
+ 882.02s  Skydive  Red tank now exchanging fire with forward siege; Viking moved to spot. Red infantry to east.
+ 883.33s  Skydive  Orbital only 12 energy; scan 23,640 blocked for now. MineralsExhausted alert.
+ 884.92s  Skydive  Forward guns firing south; Red tank no longer visible in current frame. Marine group still approaching from natural.
+ 887.11s  Skydive  Supply dropped 124 to 121; UnitUnderAttack alert elsewhere, checking group 1.
+ 887.70s  Review   5.65s · update_queue (skipped: late_urgent_report)
+ 890.06s  Skydive  Group 1 Marines ambushed en route: six survivors visible versus two Red siege tanks and infantry near 108,620. Retreating survivors to natural.
+ 891.47s  Skydive  Five Marines escaping northeast; Red siege position remains at 108,620, at least two tanks plus infantry.
+ 894.42s  Review   6.60s · update_queue
+ 894.42s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Inspect red cluster 110,625 now. Pull group 1 Marines back into natural siege cover at 126,608; report Red composition and remaining Marines. Leave deployed guards sieged. 2. Send forward Vikings east to 119,613 to intercept enemy air and spot for natural guns. Siege mobile tank on safe east side of enemy push outside enemy siege range. 3. Queue Tank and refill both Marine queues, rally behind natural guns. [ idle workers mine safe minerals; avoid ] while split.
+ 894.44s  Receipt  17 ms for message at 894.42s
+ 895.61s  Skydive  Five surviving Marines redirected into natural cover. Red cluster now in fog at 110,625; last sighting two sieged tanks and infantry.
+ 900.17s  Review   5.68s · update_queue
+ 900.17s  Parent   Directive: Play Blue Terran versus Red on Automaton LE via game window only. Handle micro and production continuously, report threats and blockers. Use [ for idle workers and ] for army. Leave pause, speed and fog unchanged. Continue until visible Victory, Defeat or session end. Queue: 1. Bring Vikings to 119,613 for sight and air cover. Move south Liberator from 112,658 toward 108,630; deploy defender zone over Red tanks at 108,620 from south if clear of anti-air. 2. Siege mobile tank behind natural perimeter covering southwest approach. Keep Marines back; report enemy tanks and air defenses. 3. Queue Tank and fill both Marine queues; rally behind natural siege. [ idle workers to safe minerals; avoid ] while split.
+ 900.20s  Receipt  26 ms for message at 900.17s
+ 902.13s  Review   1.87s · wait_for_update
+ 904.73s  Skydive  Tank queued and rallied; both Marine queues refilled and rallied. Two Vikings sent east; forward mobile tank sieged. South Liberator moving toward 108,630; target/AA still in fog.

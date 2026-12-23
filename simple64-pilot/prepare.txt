@@ -1,0 +1,23 @@
+**Opening — one-base mass Marines**
+
+- Immediately train SCVs (50 minerals each). Rally to minerals and maintain continuous production until 19–20 workers.
+- At 14/15 supply, build a Supply Depot (100 minerals, +8 supply). Leave the exit open.
+- Once it finishes, build a Barracks (150 minerals). Add a second and third whenever you have 150 spare minerals.
+- Skip gas, upgrades and expansion. Return builders to mining.
+- Scout with one SCV toward the diagonally opposite corner. Simple64 spawns are northwest and southeast.
+
+**Production and attack**
+
+- Train Marines (50 minerals, 1 supply) continuously from every completed Barracks. Rally them together outside your base.
+- Check production every 10–15 seconds. Start another Depot whenever four supply remain.
+- Attack-move toward the enemy with 6–8 Marines, ideally around 3 minutes. Continue producing and send reinforcements in groups.
+- If supply-blocked, immediately build a Depot. If placement fails, try open ground nearby. If accumulating 300+ minerals, add another Barracks.
+- If repelled, regroup with 10–12 Marines and attack again.
+
+**Sources**
+
+https://ralphanese.io/blog/kb/sc2-terran-comp/
+
+https://lotv.spawningtool.com/31605/
+
+https://itnext.io/create-a-protoss-bot-using-raw-observations-and-actions-in-pysc2-615f41aa283e

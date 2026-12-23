@@ -1,0 +1,194 @@
+   7.69s  Review   7.10s · set_priorities
+   7.69s  Parent   Directive: Blue Terran vs Red on Automaton LE, home upper right, Red lower left. Win before 18:00. Own all live execution and micro using visible game and keyboard/mouse only. No scripts/API, F4–F12, speed, fog or pause changes. Continue until Victory, Defeat or session end; report major threats, scouting, blockers and visible result. Standing priorities (loop continuously; never wait for orders): 1. Protect workers and seal main ramp with raised Depots and Barracks. Hold behind wall with Marines, loaded Bunker if pressured and sieged Tanks. Repair safely; don't chase. 2. Keep SCVs training and mining, recover idle workers, stay ahead on supply. Open 14 Depot, 16 Barracks and Refinery with three miners. Upgrade Orbital and MULE safe minerals. 3. Train Marines immediately and continuously. At 100 gas start Factory, add Tech Lab and second gas, prioritize nonstop Tanks. Add Barracks with surplus. 4. Scout Red by scan around 4:30–5. Report army, expansion and tech. Get Starport Vikings for sight; against air/cloak add mineral-line turrets and reserve detection energy. 5. After funding first Tank bank 400 for second CC, high ground if unsafe. Secure natural with siege before transferring; saturate both bases and grow production. 6. Stay defensive while assembling one Marine–Tank force with Viking vision. Recheck enemy front before committing; exploit a decisive hold or weak front with a coordinated siege push.
+   7.73s  Receipt  39 ms for message at 7.69s
+  12.60s  Review   1.88s · wait_for_update
+  22.69s  Review   1.86s · wait_for_update
+  32.87s  Review   1.92s · override_now · Resume opening now: keep SCVs queued, start ramp Barracks as soon as Depot completes and Refinery next, staffing gas with three.
+  32.87s  Parent   OVERRIDE NOW (do this immediately, then resume your standing priorities): Resume opening now: keep SCVs queued, start ramp Barracks as soon as Depot completes and Refinery next, staffing gas with three.
+  32.90s  Receipt  25 ms for message at 32.87s
+  43.14s  Review   2.06s · wait_for_update
+  53.64s  Review   2.44s · override_now · Depot is complete and Barracks affordable. Resume now: start Barracks if not already underway, then secure gas and keep SCVs producing.
+  53.64s  Parent   OVERRIDE NOW (do this immediately, then resume your standing priorities): Depot is complete and Barracks affordable. Resume now: start Barracks if not already underway, then secure gas and keep SCVs producing.
+  53.66s  Receipt  21 ms for message at 53.64s
+  62.88s  Review   1.65s · wait_for_update
+  73.32s  Review   1.97s · wait_for_update
+  83.69s  Review   2.21s · wait_for_update
+  93.24s  Review   1.64s · wait_for_update
+ 103.65s  Review   1.94s · override_now · Resume production now: check Barracks completion, train first Marine and start Factory as soon as eligible at 100 gas. Both Refineries already built; keep mineral income strong.
+ 103.65s  Parent   OVERRIDE NOW (do this immediately, then resume your standing priorities): Resume production now: check Barracks completion, train first Marine and start Factory as soon as eligible at 100 gas. Both Refineries already built; keep mineral income strong.
+ 103.67s  Receipt  22 ms for message at 103.65s
+ 114.48s  Review   2.65s · wait_for_update
+ 123.46s  Review   1.51s · wait_for_update
+ 133.65s  Review   1.59s · wait_for_update
+ 146.03s  Review   3.85s · override_now · Upgrade main CC to Orbital now while funds allow. Confirm Factory construction is active and Marines are training, then resume macro.
+ 146.03s  Parent   OVERRIDE NOW (do this immediately, then resume your standing priorities): Upgrade main CC to Orbital now while funds allow. Confirm Factory construction is active and Marines are training, then resume macro.
+ 146.06s  Receipt  33 ms for message at 146.03s
+ 153.90s  Review   1.69s · wait_for_update
+ 167.18s  Review   4.84s · update_priorities
+ 167.18s  Parent   Directive: Blue Terran vs Red on Automaton LE, home upper right, Red lower left. Win before 18:00. Own all live execution and micro using visible game and keyboard/mouse only. No scripts/API, F4–F12, speed, fog or pause changes. Continue until Victory, Defeat or session end; report major threats, scouting, blockers and visible result. Standing priorities (loop continuously; keep working): 1. Protect workers and ramp with raised wall, Marines and sieged Tanks. Bunker and repair if pressured; avoid chasing. 2. Confirm Factory underway now, add Tech Lab as soon as ready and produce Tanks continuously. Keep Marines training. 3. Start next Depot before supply blocks. Maintain SCVs, recover idle workers and MULE safe minerals once Orbital finishes. 4. After funding first Tank save 400 for second CC. Secure natural with siege before transferring workers. Add Barracks with surplus. 5. Scan Red around 4:30–5 for army and tech. Add Starport Vikings for vision; prioritize anti-air and detection if threatened. Assemble defensively for one coordinated push.
+ 167.21s  Receipt  28 ms for message at 167.18s
+ 174.23s  Review   1.77s · wait_for_update
+ 187.44s  Review   4.87s · update_priorities
+ 187.44s  Parent   Directive: Blue Terran vs Red on Automaton LE, home upper right, Red lower left. Win before 18:00. Own all live execution and micro using visible game and keyboard/mouse only. No scripts/API, F4–F12, speed, fog or pause changes. Continue until Victory, Defeat or session end; report major threats, scouting, blockers and visible result. Standing priorities (loop continuously; keep working): 1. Guard ramp and minerals with Marines, raised wall and first sieged Tank. Bunker and repair under pressure; no chase. 2. Train first Tank as soon as Lab completes, then sustain Tanks and Marines. 3. Keep SCVs and Depots coming, recover idle workers and MULE safe minerals. Save energy for scouting. 4. After funding first Tank bank 400 for second CC by 5:30. Secure natural with siege before transferring workers. 5. Scan Red main around 4:30–5. Add Starport for Vikings, prioritize detection against cloak. Build extra Barracks with surplus and assemble at home.
+ 187.47s  Receipt  25 ms for message at 187.44s
+ 194.17s  Review   1.58s · wait_for_update
+ 204.19s  Review   1.48s · wait_for_update
+ 215.68s  Review   2.84s · wait_for_update
+ 226.04s  Review   3.08s · wait_for_update
+ 234.94s  Review   1.86s · wait_for_update
+ 250.80s  Review   7.61s · update_priorities
+ 250.80s  Parent   Directive: Blue Terran vs Red on Automaton LE, home upper right, Red lower left. Win before 18:00. Own all live execution and micro using visible game and keyboard/mouse only. No scripts/API, F4–F12, speed, fog or pause changes. Continue until Victory, Defeat or session end; report major threats, scouting, blockers and visible result. Standing priorities (loop continuously; keep working): 1. Protect ramp and mineral line with Marines and staggered siege; cover natural before transferring workers. Repair safely under pressure. 2. Start second CC now with banked minerals, on high ground if contested. Upgrade to Orbital when ready. 3. Maintain SCVs, Depots at 6–8 free supply, idle worker recovery and MULEs while reserving scout energy. 4. Keep Tanks and Marines training. Add Starport for Vikings and extra Barracks with surplus. 5. Scan Red lower-left main around 4:30–5:00 and report tech, army and expansion clues. Assemble at home pending scout.
+ 250.85s  Receipt  44 ms for message at 250.80s
+ 255.72s  Review   2.40s · wait_for_update
+ 266.52s  Review   3.08s · wait_for_update
+ 267.59s  Skydive  Scan: Red main has Orbital, Factory with Tech Lab, Barracks, two refineries and a sieged Tank; no expansion visible.
+ 273.63s  Review   5.13s · update_priorities
+ 273.63s  Parent   Directive: Blue Terran vs Red on Automaton LE, home upper right, Red lower left. Win before 18:00. Own all live execution and micro using visible game and keyboard/mouse only. No scripts/API, F4–F12, speed, fog or pause changes. Continue until Victory, Defeat or session end; report major threats, scouting, blockers and visible result. Standing priorities (loop continuously; keep working): 1. Protect ramp, mineral line and natural with staggered siege and Marine screen. Repair safely; watch for drops. 2. Avoid supply block now and keep 6–8 supply free. Maintain SCVs, idle worker recovery and MULEs; reserve scan energy. 3. Prioritize Starport and Vikings for vision against Red siege. Keep Tanks and Marines training; add Barracks with surplus. 4. Secure natural with siege cover, land second CC when clear, upgrade Orbital and saturate both bases. 5. Build one cohesive force at home toward 4–6 Tanks and 18–25 Marines with Viking sight. Scout Red natural and approach before advancing; avoid walking into siege.
+ 273.66s  Receipt  28 ms for message at 273.63s
+ 280.36s  Review   1.75s · wait_for_update
+ 290.57s  Review   1.84s · wait_for_update
+ 303.09s  Review   4.24s · override_now · Get Viking production underway now against Red’s siege: start Starport if missing, otherwise queue a Viking as soon as ready. Keep the natural covered while second CC finishes.
+ 303.09s  Parent   OVERRIDE NOW (do this immediately, then resume your standing priorities): Get Viking production underway now against Red’s siege: start Starport if missing, otherwise queue a Viking as soon as ready. Keep the natural covered while second CC finishes.
+ 303.14s  Receipt  48 ms for message at 303.09s
+ 311.18s  Review   2.21s · wait_for_update
+ 323.84s  Review   4.76s · update_priorities
+ 323.84s  Parent   Directive: Blue Terran vs Red on Automaton LE, home upper right, Red lower left. Win before 18:00. Own all live execution and micro using visible game and keyboard/mouse only. No scripts/API, F4–F12, speed, fog or pause changes. Continue until Victory, Defeat or session end; report major threats, scouting, blockers and visible result. Standing priorities (loop continuously; keep working): 1. Secure natural approach with staggered siege and Marine cover while protecting main and watching for drops. 2. Land second CC at clear natural behind siege, upgrade Orbital and establish mining promptly. 3. Keep SCVs, MULEs and supply flowing; recover idle workers with [. Reserve scan energy. 4. Spend bank on two more Barracks, continuous Tanks and Marines, Vikings from Starport for siege vision. 5. Gather 4–6 Tanks and 18–25 Marines with Viking sight. Scout Red natural and approach before pushing together; avoid deployed guns.
+ 323.86s  Receipt  19 ms for message at 323.84s
+ 331.45s  Review   2.24s · wait_for_update
+ 344.20s  Review   4.88s · update_priorities
+ 344.20s  Parent   Directive: Blue Terran vs Red on Automaton LE, home upper right, Red lower left. Win before 18:00. Own all live execution and micro using visible game and keyboard/mouse only. No scripts/API, F4–F12, speed, fog or pause changes. Continue until Victory, Defeat or session end; report major threats, scouting, blockers and visible result. Standing priorities (loop continuously; keep working): 1. Defend natural and main with staggered siege and Marine screen; watch for drops. 2. Spend 1000+ bank now: expand to 4 Barracks, sustain Marine and Tank queues and produce Vikings for vision. 3. Establish second CC mining at clear natural behind siege; upgrade Orbital and transfer excess workers. 4. Maintain SCVs, MULEs, supply and idle worker recovery with [. Reserve scan energy. 5. Scout Red natural and approach before moving out together with 4–6 Tanks, 18–25 Marines and Viking sight. Avoid deployed guns.
+ 344.24s  Receipt  32 ms for message at 344.20s
+ 350.95s  Review   1.60s · wait_for_update
+ 362.41s  Review   2.95s · wait_for_update
+ 371.47s  Review   1.88s · wait_for_update
+ 383.05s  Review   3.34s · wait_for_update
+ 391.94s  Review   2.11s · override_now · Get the flying Orbital landed at the clear natural now and start mining with transferred surplus SCVs and a MULE behind siege cover.
+ 391.94s  Parent   OVERRIDE NOW (do this immediately, then resume your standing priorities): Get the flying Orbital landed at the clear natural now and start mining with transferred surplus SCVs and a MULE behind siege cover.
+ 391.96s  Receipt  22 ms for message at 391.94s
+ 401.78s  Review   1.83s · wait_for_update
+ 414.59s  Review   4.52s · update_priorities
+ 414.59s  Parent   Directive: Blue Terran vs Red on Automaton LE, home upper right, Red lower left. Win before 18:00. Own all live execution and micro using visible game and keyboard/mouse only. No scripts/API, F4–F12, speed, fog or pause changes. Continue until Victory, Defeat or session end; report major threats, scouting, blockers and visible result. Standing priorities (loop continuously; keep working): 1. Protect both mineral lines and natural with staggered siege and Marines. Watch for drops. 2. Complete natural Orbital landing; clear friendly blockers if needed. Transfer surplus workers once landed and MULE safe minerals. 3. Spend bank on 4 total Barracks, continuous Marines, Tanks and Viking vision. Add natural gas and second Factory with Tech Lab. 4. Keep both Orbitals training SCVs, recover idle workers with [, build Depots ahead and reserve scan energy. 5. Gather at natural; scan Red natural and approach before advancing together with 4–6 Tanks, 18–25 Marines and Viking sight. Avoid walking into siege.
+ 414.61s  Receipt  21 ms for message at 414.59s
+ 422.29s  Review   2.10s · wait_for_update
+ 434.61s  Review   4.29s · update_priorities
+ 434.61s  Parent   Directive: Blue Terran vs Red on Automaton LE, home upper right, Red lower left. Win before 18:00. Own all live execution and micro using visible game and keyboard/mouse only. No scripts/API, F4–F12, speed, fog or pause changes. Continue until Victory, Defeat or session end; report major threats, scouting, blockers and visible result. Standing priorities (loop continuously; keep working): 1. Defend mineral lines and natural with staggered Tanks and Marine screen, watch drops. 2. Spend bank immediately on Marine queues and 4–5 total Barracks; keep Tanks and Vikings producing. Build Depots ahead. 3. Land second Orbital at natural; if blocked use alternate clear nearby landing rather than stall production. Train SCVs, use MULEs and recover idle workers with [. 4. Consolidate scattered army at covered natural, confirm Tank and Marine count. Scan Red natural and approach before pushing with Viking vision; avoid enemy siege fire.
+ 434.63s  Receipt  26 ms for message at 434.61s
+ 442.19s  Review   1.75s · wait_for_update
+ 447.66s  Skydive  Scan shows Red production buildings; no siege units visible in scanned area.
+ 448.96s  Skydive  Army count: 12 Marines, 5 Tanks, 2 Vikings.
+ 450.75s  Review   3.02s · wait_for_update
+ 457.70s  Skydive  Red natural approach scan appears clear; no army visible.
+ 458.00s  Review   5.21s · update_priorities
+ 458.00s  Parent   Directive: Blue Terran vs Red on Automaton LE, home upper right, Red lower left. Win before 18:00. Own all live execution and micro using visible game and keyboard/mouse only. No scripts/API, F4–F12, speed, fog or pause changes. Continue until Victory, Defeat or session end; report major threats, scouting, blockers and visible result. Standing priorities (loop continuously; keep working): 1. Protect mineral lines against raids; keep natural covered while staging and use fresh reinforcements for home defense once out. 2. Mass Marines from all Barracks and build supply ahead in pairs. Keep Tanks and Vikings producing, rally to one safe staging point. 3. Verify natural mining, transfer surplus SCVs safely, keep both Orbitals training SCVs and using MULEs while saving scan energy. 4. Assemble 5 Tanks, Vikings and growing Marine screen at natural now. Scan Red natural and approach; move together toward Red by 9 minutes if clear. 5. Siege short of Red natural with Viking vision. Leapfrog under cover, avoid walking into siege fire, clear natural then scan ramp and break production. Reinforce in groups.
+ 458.03s  Receipt  24 ms for message at 458.00s
+ 461.21s  Review   3.15s · wait_for_update
+ 469.74s  Review   1.56s · wait_for_update
+ 482.12s  Review   3.83s · update_priorities
+ 482.12s  Parent   Directive: Blue Terran vs Red on Automaton LE, home upper right, Red lower left. Win before 18:00. Own all live execution and micro using visible game and keyboard/mouse only. No scripts/API, F4–F12, speed, fog or pause changes. Continue until Victory, Defeat or session end; report major threats, scouting, blockers and visible result. Standing priorities (loop continuously; keep working): 1. Assemble now at our natural with ] including unsieged Tanks, Marines and Vikings. Confirm Tanks arrived, group the army and move together toward lower-left Red by 9:00. 2. Siege short of Red natural with Viking sight, scan ramp and leapfrog under cover. Clear natural then break production without charging deployed Tanks. 3. Protect both mineral lines from raids with fresh units; send reinforcements in groups when safe. 4. Spend surplus on continuous Marines across all Barracks, Tanks, Vikings and paired Depots ahead of supply. 5. Keep natural mining, transfer surplus workers safely, train SCVs and use MULEs while retaining scan energy.
+ 482.14s  Receipt  25 ms for message at 482.12s
+ 488.80s  Skydive  Red aircraft at natural
+ 491.32s  Review   2.91s · wait_for_update
+ 492.52s  Skydive  Red aircraft destroyed; one Tank and Marine lost
+ 495.40s  Skydive  Natural under fire; army taking heavy losses
+ 496.83s  Review   3.36s · wait_for_update
+ 496.93s  Skydive  Multiple Red deployed Tanks on cliff outside natural
+ 503.80s  Review   5.27s · update_priorities
+ 503.80s  Parent   Directive: Blue Terran vs Red on Automaton LE, home upper right, Red lower left. Win before 18:00. Own all live execution and micro using visible game and keyboard/mouse only. No scripts/API, F4–F12, speed, fog or pause changes. Continue until Victory, Defeat or session end; report major threats, scouting, blockers and visible result. Standing priorities (loop continuously; keep working): 1. Cancel push immediately. Withdraw exposed army and natural workers to safe main beyond cliff siege fire. Defend ramp with staggered siege; no frontal charge. 2. Deny Red vision with Vikings. Use air sight for counter-siege; get Starport Tech Lab and Banshees to kill exposed cliff Tanks if airspace permits. 3. Spend bank on continuous Marines and replacement Tanks, rally safely inside main. Keep gas saturated and supply ahead. 4. Keep workers mining safe patches, use MULEs and train SCVs as needed. Restore natural income only after cliff cleared or relocate to safe expansion. 5. Once siege broken, regroup and scout before counterattack.
+ 503.84s  Receipt  36 ms for message at 503.80s
+ 510.83s  Review   2.18s · wait_for_update
+ 521.08s  Review   2.32s · wait_for_update
+ 534.13s  Review   5.25s · update_priorities
+ 534.13s  Parent   Directive: Blue Terran vs Red on Automaton LE, home upper right, Red lower left. Win before 18:00. Own all live execution and micro using visible game and keyboard/mouse only. No scripts/API, F4–F12, speed, fog or pause changes. Continue until Victory, Defeat or session end; report major threats, scouting, blockers and visible result. Standing priorities (loop continuously; keep working): 1. Hold main ramp with staggered siege and Marines. Recheck cliff with Viking vision or scan; counter-siege without walking into deployed Tanks. 2. Prioritize Starport Tech Lab and Banshees against isolated siege Tanks. Vikings deny enemy vision and protect airspace. 3. Restore mining urgently: reclaim natural once covered or float a CC to a safe alternate mineral line. Transfer idle SCVs, MULE safe patches, keep gas saturated. 4. Spend mineral bank on sustained Marine production and Depots. Keep Tanks and SCVs training as gas and mineral patches permit. 5. After clearing siege, scout Red approach and assemble one army for a covered counterattack toward lower left.
+ 534.16s  Receipt  28 ms for message at 534.13s
+ 541.79s  Review   2.81s · wait_for_update
+ 545.00s  Skydive  Home tanks critically damaged; siege pressure persists
+ 548.44s  Review   3.37s · override_now · Suspend natural landing under fire. Pull critically damaged Tanks out of enemy range and repair with protected SCVs behind the main defense now. Keep workers and Orbital clear of the siege.
+ 548.44s  Parent   OVERRIDE NOW (do this immediately, then resume your standing priorities): Suspend natural landing under fire. Pull critically damaged Tanks out of enemy range and repair with protected SCVs behind the main defense now. Keep workers and Orbital clear of the siege.
+ 548.47s  Receipt  28 ms for message at 548.44s
+ 556.69s  Review   1.50s · wait_for_update
+ 558.03s  Skydive  Red infantry at natural mineral line
+ 563.00s  Review   2.74s · wait_for_update
+ 569.18s  Skydive  Red infantry and armor attacking near our main.
+ 570.85s  Review   1.59s · wait_for_update
+ 582.86s  Review   3.48s · override_now · Use high-ground siege to thin Red infantry at the natural minerals while denying their uphill vision. Start a Banshee now if tech allows to break the exposed Tank pair from the south, away from infantry.
+ 582.86s  Parent   OVERRIDE NOW (do this immediately, then resume your standing priorities): Use high-ground siege to thin Red infantry at the natural minerals while denying their uphill vision. Start a Banshee now if tech allows to break the exposed Tank pair from the south, away from infantry.
+ 582.88s  Receipt  19 ms for message at 582.86s
+ 587.30s  Skydive  Forward tank lost to Red infantry; Banshee already producing.
+ 590.19s  Review   2.81s · wait_for_update
+ 599.80s  Review   2.29s · wait_for_update
+ 609.79s  Review   2.16s · override_now · Main minerals nearly exhausted. Recheck natural and southern siege positions now with air vision or scan. If clear, restore natural mining immediately; otherwise secure a fresh CC on safe high ground for relocation.
+ 609.79s  Parent   OVERRIDE NOW (do this immediately, then resume your standing priorities): Main minerals nearly exhausted. Recheck natural and southern siege positions now with air vision or scan. If clear, restore natural mining immediately; otherwise secure a fresh CC on safe high ground for relocation.
+ 609.81s  Receipt  24 ms for message at 609.79s
+ 619.55s  Review   1.81s · wait_for_update
+ 633.08s  Review   5.22s · update_priorities
+ 633.08s  Parent   Directive: Blue Terran vs Red on Automaton LE, home upper right, Red lower left. Win before 18:00. Own all live execution and micro using visible game and keyboard/mouse only. No scripts/API, F4–F12, speed, fog or pause changes. Continue until Victory, Defeat or session end; report major threats, scouting, blockers and visible result. Standing priorities (loop continuously; keep working): 1. Reclaim natural under main cliff siege cover. Use air sight and Banshees to clear any remaining southern Tanks; screen with Marines and Vikings. 2. Secure second CC now, floating from safety if contested. Transfer idle workers with [ once safe, MULE fresh minerals, sustain SCVs and gas. 3. Spend bank on continuous Marines and Tanks, repair damaged armor safely, maintain supply ahead of queues. 4. Once exit clear, gather army and verify Tank count. Push toward lower left together under leapfrogging siege and Viking vision; scan ahead, target Red production.
+ 633.10s  Receipt  19 ms for message at 633.08s
+ 636.77s  Skydive  Red forces visible below western cliff; Banshee engaging.
+ 639.86s  Review   2.99s · wait_for_update
+ 649.36s  Review   2.38s · wait_for_update
+ 650.59s  Skydive  Red siege tank remains at natural south of cliff; second CC construction started safely.
+ 652.99s  Skydive  Red siege tank firing into second CC site; construction at risk.
+ 654.81s  Review   2.77s · wait_for_update
+ 660.79s  Review   3.69s · override_now · Save the second CC: prioritize killing the firing Tank with Banshee and air sight now. Pull exposed workers back; cancel unfinished CC before destruction if unsalvageable. Don’t feed ground troops into siege.
+ 660.79s  Parent   OVERRIDE NOW (do this immediately, then resume your standing priorities): Save the second CC: prioritize killing the firing Tank with Banshee and air sight now. Pull exposed workers back; cancel unfinished CC before destruction if unsalvageable. Don’t feed ground troops into siege.
+ 660.86s  Receipt  61 ms for message at 660.79s
+ 667.40s  Skydive  Enemy air approaching main—two aircraft.
+ 668.45s  Skydive  Two enemy sieged Tanks and infantry at western natural.
+ 670.21s  Review   2.99s · wait_for_update
+ 675.75s  Review   3.48s · override_now · Intercept the two incoming aircraft over the main with Vikings and Marines now. Protect workers and deny Red high-ground vision; scan if cloaked. Keep ground defenders out of western siege fire.
+ 675.75s  Parent   OVERRIDE NOW (do this immediately, then resume your standing priorities): Intercept the two incoming aircraft over the main with Vikings and Marines now. Protect workers and deny Red high-ground vision; scan if cloaked. Keep ground defenders out of western siege fire.
+ 675.81s  Receipt  60 ms for message at 675.75s
+ 684.24s  Review   1.85s · wait_for_update
+ 686.69s  Skydive  Enemy aircraft no longer visible over main; Marines repositioned, western siege remains.
+ 690.20s  Review   2.76s · wait_for_update
+ 698.99s  Review   1.52s · wait_for_update
+ 702.74s  Skydive  Scan reveals large Red siege force: at least five Tanks, many Marines, and air on western approach.
+ 705.90s  Skydive  Banshee lost to enemy anti-air during retreat.
+ 708.60s  Review   5.76s · update_priorities
+ 708.60s  Parent   Directive: Blue Terran vs Red on Automaton LE, home upper right, Red lower left. Win before 18:00. Own all live execution and micro using visible game and keyboard/mouse only. No scripts/API, F4–F12, speed, fog or pause changes. Continue until Victory, Defeat or session end; report major threats, scouting, blockers and visible result. Standing priorities (loop continuously; keep working): 1. Abandon contested western natural. Withdraw exposed air and workers; hold main in depth with staggered siege covering ramp. Marines and Vikings deny enemy air vision from safety. No ground breakout into siege. 2. Secure alternate income by floating a safe CC to an uncontested expansion away from western army. Transfer workers only by safe routes, MULE fresh minerals; maintain gas and SCVs for available patches. 3. Start Depots now, spend minerals on continuous Marines and protected repairs. Prioritize gas for Vikings to win vision and Tanks for ramp defense. 4. With main defended, send surviving Banshees around enemy concentration to raid lower-left workers and production. Avoid anti-air; counterpush only if siege breaks or withdraws.
+ 708.62s  Receipt  23 ms for message at 708.60s
+ 711.97s  Review   3.26s · wait_for_update
+ 722.42s  Review   3.59s · wait_for_update
+ 723.24s  Skydive  Exposed damaged Viking was destroyed while withdrawing; enemy still pressures western approach.
+ 726.97s  Review   3.10s · wait_for_update
+ 736.08s  Review   2.09s · wait_for_update
+ 739.53s  Skydive  Enemy air at western edge is striking main defenses.
+ 744.26s  Review   4.70s · update_priorities
+ 744.26s  Parent   Directive: Blue Terran vs Red on Automaton LE, home upper right, Red lower left. Win before 18:00. Own all live execution and micro using visible game and keyboard/mouse only. No scripts/API, F4–F12, speed, fog or pause changes. Continue until Victory, Defeat or session end; report major threats, scouting, blockers and visible result. Standing priorities (loop continuously; keep working): 1. Defend main against western air with Marines, Vikings and mineral-line turret coverage. Scan cloaked attackers in range. Keep defenders back from enemy siege. 2. Hold ramp in depth with staggered Tanks and protected repairs. No breakout into deployed Tanks; counterpush together if contain withdraws. 3. Finish safe CC and establish fresh income south away from western contain. Transfer workers only safely, use MULEs and train SCVs for fresh patches. 4. Prioritize Vikings and Marines against air, keep Tanks producing as minerals permit. Reassign idle workers and add supply only as needed.
+ 744.28s  Receipt  22 ms for message at 744.26s
+ 744.87s  Skydive  Large enemy air mass visible west of main.
+ 747.01s  Review   2.08s · wait_for_update
+ 757.13s  Review   2.08s · wait_for_update
+ 767.01s  Review   1.84s · wait_for_update
+ 779.12s  Review   3.83s · update_priorities
+ 779.12s  Parent   Directive: Blue Terran vs Red on Automaton LE, home upper right, Red lower left. Win before 18:00. Own all live execution and micro using visible game and keyboard/mouse only. No scripts/API, F4–F12, speed, fog or pause changes. Continue until Victory, Defeat or session end; report major threats, scouting, blockers and visible result. Standing priorities (loop continuously; keep working): 1. Mass Marines and Vikings against Red air; fight over protected turrets inside main, scan cloak in range. Keep Tanks sieged in depth and avoid western artillery. 2. Check second CC completion and secure fresh southern minerals away from siege. Transfer idle miners safely, MULE fresh patches and train SCVs as needed. 3. Spend on anti-air before more Tanks, monitor supply and repair protected defenses. Counterattack together only if western siege withdraws or breaks.
+ 779.15s  Receipt  26 ms for message at 779.12s
+ 783.45s  Skydive  Red aircraft approaching western edge.
+ 785.39s  Review   1.92s · wait_for_update
+ 787.15s  Skydive  Second Command Center at 68% construction.
+ 791.42s  Review   2.88s · wait_for_update
+ 795.41s  Skydive  Factory destroyed amid enemy air attack inside main; Marines engaging.
+ 798.60s  Review   3.08s · wait_for_update
+ 807.45s  Review   1.81s · wait_for_update
+ 819.71s  Review   3.96s · update_priorities
+ 819.71s  Parent   Directive: Blue Terran vs Red on Automaton LE, home upper right, Red lower left. Win before 18:00. Own all live execution and micro using visible game and keyboard/mouse only. No scripts/API, F4–F12, speed, fog or pause changes. Continue until Victory, Defeat or session end; report major threats, scouting, blockers and visible result. Standing priorities (loop continuously; keep working): 1. Hold main with Marines and Vikings covering sieged Tanks; deny air vision, scan cloak and avoid western siege fire. 2. Secure fresh income now: verify second CC, float to clear southern minerals if safe, transfer idle SCVs by safe route and MULE. Train SCVs only for open patches. 3. Keep producing Marines and Vikings, repair endangered production safely and monitor supply. Check western contain before attempting a coordinated breakout if Red pulls back.
+ 819.73s  Receipt  23 ms for message at 819.71s
+ 826.10s  Skydive  Scan: western contain still has tank and sizable infantry; enemy aircraft over main.
+ 830.15s  Review   4.28s · update_priorities
+ 830.15s  Parent   Directive: Blue Terran vs Red on Automaton LE, home upper right, Red lower left. Win before 18:00. Own all live execution and micro using visible game and keyboard/mouse only. No scripts/API, F4–F12, speed, fog or pause changes. Continue until Victory, Defeat or session end; report major threats, scouting, blockers and visible result. Standing priorities (loop continuously; keep working): 1. Exploit weakened western contain now: use air sight and scans to locate remaining Tanks, leapfrog our six Tanks under siege cover to clear exit. Screen against air with Marines, never charge deployed Tanks. 2. Once clear, push assembled army southwest promptly toward Red production, siege natural and scan ramp. Keep reinforcements together. 3. Secure safe southern mineral line with second CC and idle workers, MULE, keep Marines and Vikings producing and monitor supply.
+ 830.16s  Receipt  17 ms for message at 830.15s
+ 832.76s  Review   1.83s · wait_for_update
+ 842.72s  Review   1.69s · wait_for_update
+ 853.08s  Review   1.92s · wait_for_update
+ 862.92s  Review   1.64s · wait_for_update
+ 876.02s  Review   4.62s · update_priorities
+ 876.02s  Parent   Directive: Blue Terran vs Red on Automaton LE, home upper right, Red lower left. Win before 18:00. Own all live execution and micro using visible game and keyboard/mouse only. No scripts/API, F4–F12, speed, fog or pause changes. Continue until Victory, Defeat or session end; report major threats, scouting, blockers and visible result. Standing priorities (loop continuously; keep working): 1. Gather Tanks and Marines at the exit now, clearing Depot obstructions. Keep forward siege cover while rear Tanks join. Use air sight or scan to check the western approach. 2. Take the clearest route southwest as one force. Bypass entrenched Tanks or leapfrog under cover; protect Tanks against air. Siege Red natural and push into production as soon as guns clear. 3. Transfer idle miners to safe southeast CC, MULE fresh minerals, spend income on Marines and Vikings and monitor supply without delaying attack.
+ 876.04s  Receipt  24 ms for message at 876.02s
+ 882.21s  Skydive  Western approach: Red infantry, siege tanks and air spotted near our exit.
+ 884.71s  Review   3.19s · wait_for_update
+ 886.95s  Skydive  Red army threatening exit; Viking lost and Marines taking losses.
+ 888.06s  Review   1.49s · wait_for_update
+ 894.85s  Review   3.21s · override_now · Stop the exposed advance now. Establish siege cover on our high ground outside enemy Tank fire, pull Marines under cover to kill air spotters, and scan the western siege line if in range.
+ 894.85s  Parent   OVERRIDE NOW (do this immediately, then resume your standing priorities): Stop the exposed advance now. Establish siege cover on our high ground outside enemy Tank fire, pull Marines under cover to kill air spotters, and scan the western siege line if in range.
+ 894.89s  Receipt  37 ms for message at 894.85s
+ 903.68s  Review   1.94s · wait_for_update
